@@ -1,0 +1,205 @@
+{
+ "requests": 34,
+ "errors": [],
+ "raw": {
+  "amazon": 332,
+  "la3eb": 267,
+  "total": 599
+ },
+ "raw_by_category": {
+  "amazon|gaming headset": 94,
+  "amazon|gaming keyboard": 96,
+  "amazon|gaming mouse": 94,
+  "amazon|gaming monitor": 48,
+  "la3eb|gaming headset": 48,
+  "la3eb|gaming keyboard": 48,
+  "la3eb|gaming mouse": 48,
+  "la3eb|gaming monitor": 41,
+  "la3eb|gaming chair": 34,
+  "la3eb|controller": 48
+ },
+ "excluded": {
+  "amazon_rating_below_3.8": 24,
+  "amazon_no_rating": 13
+ },
+ "after_filters": {
+  "amazon": 295,
+  "la3eb": 272,
+  "total": 567
+ },
+ "matches": 10,
+ "match_examples": [
+  {
+   "product": "Mad Catz The Authentic S.T.R.I.K.E. 2 Membrane RGB Gaming Keyboard Black",
+   "category": "gaming keyboard",
+   "la3eb_price": 65.0,
+   "amazon_price": 35.18,
+   "amazon_title": "Mad Catz The Authentic S.T.R.I.K.E. 2 RGB Membrane Wired Gaming Keyboard, Black - KS13MRUSBL000-0",
+   "amazon_rating": 4.8,
+   "score": 1.0,
+   "cheaper": "amazon"
+  },
+  {
+   "product": "SteelSeries Arctis Nova 7 Gen 2 Wireless Gaming Headset | Wireless | Black | SS-61730",
+   "category": "gaming headset",
+   "la3eb_price": 999.01,
+   "amazon_price": 602.37,
+   "amazon_title": "SteelSeries Arctis Nova 7 Gen 2 Wireless Gaming Headset, Black",
+   "amazon_rating": 4.2,
+   "score": 1.0,
+   "cheaper": "amazon",
+   "source": "targeted_amazon_to_la3eb",
+   "query": "steelseries arctis nova 7"
+  },
+  {
+   "product": "Logitech G203 LIGHTSYNC RGB 6-Button Wired Gaming Mouse",
+   "category": "gaming mouse",
+   "la3eb_price": 55.0,
+   "amazon_price": 68.0,
+   "amazon_title": "Logitech G203 2nd Gen Wired Gaming Mouse, 8,000 DPI, Rainbow Optical Effect LIGHTSYNC RGB, 6 Programmable Buttons, On-Boar...",
+   "amazon_rating": 4.4,
+   "score": 0.8,
+   "cheaper": "la3eb"
+  },
+  {
+   "product": "Razer Kraken X Lite Ultralight Wired Gaming Headset | 7.1 Surround Sound | Black | RZ04-02950100-R381",
+   "category": "gaming headset",
+   "la3eb_price": 69.0,
+   "amazon_price": 97.02,
+   "amazon_title": "Razer Kraken X Lite Ultralight Gaming Headset: 7.1 Surround Sound, Lightweight Aluminum Frame, Bendable Cardioid Microphon...",
+   "amazon_rating": 4.1,
+   "score": 0.75,
+   "cheaper": "la3eb"
+  },
+  {
+   "product": "Redragon Kumara Compact 87-Key Wired Mechanical Keyboard | USB Wired | White",
+   "category": "gaming keyboard",
+   "la3eb_price": 125.01,
+   "amazon_price": 119.0,
+   "amazon_title": "Redragon KUMARA K552-RGB Arabic & English Tenkeyless Compact Mechanical Gaming Keyboard with Tactile Blue Switches - 87 An...",
+   "amazon_rating": 4.4,
+   "score": 0.71,
+   "cheaper": "amazon"
+  },
+  {
+   "product": "Redragon Kumara Mechanical Gaming Keyboard |USB Wired |LED Backlit |Black",
+   "category": "gaming keyboard",
+   "la3eb_price": 130.0,
+   "amazon_price": 139.22,
+   "amazon_title": "Redragon K552 Mechanical Gaming Keyboard RGB LED Backlit Wired with Anti-Dust Proof Switches for Windows PC (Black, 87 Key...",
+   "amazon_rating": 4.4,
+   "score": 0.67,
+   "cheaper": "la3eb"
+  },
+  {
+   "product": "Logitech G Astro A50 X | Lightspeed Wireless Gaming Over-Ear Headset with Base Station | Console \\u0026 PC Compatible | Black",
+   "category": "gaming headset",
+   "la3eb_price": 1699.0,
+   "amazon_price": 1339.0,
+   "amazon_title": "Logitech G Astro A50 X LIGHTSPEED Wireless Gaming Headset + Base Station, PRO-G GRAPHENE, PLAYSYNC across Xbox Series X|S...",
+   "amazon_rating": 3.9,
+   "score": 0.67,
+   "cheaper": "amazon",
+   "source": "targeted_amazon_to_la3eb",
+   "query": "logitech a50 astro lightspeed"
+  },
+  {
+   "product": "SteelSeries Arctis Nova 1 Gaming Headset | Wired | Black | SS-61606",
+   "category": "gaming headset",
+   "la3eb_price": 309.01,
+   "amazon_price": 198.0,
+   "amazon_title": "SteelSeries Arctis Nova 1 — Multi-System Gaming Headset — Hi-Fi Drivers — 360° Spatial Audio — AirWeave Memory Foam Ear Cu...",
+   "amazon_rating": 4.1,
+   "score": 0.67,
+   "cheaper": "amazon",
+   "source": "targeted_amazon_to_la3eb",
+   "query": "steelseries arctis nova 1"
+  },
+  {
+   "product": "SteelSeries Arctis Nova 3 Gaming Headset | Wired | Black | SS-61631",
+   "category": "gaming headset",
+   "la3eb_price": 489.0,
+   "amazon_price": 249.0,
+   "amazon_title": "SteelSeries Arctis Nova 3 Multi-System Gaming Headset — Hi-Fi Drivers — 360° Spatial Audio — RGB Lights — AirWeave Memory ...",
+   "amazon_rating": 4.2,
+   "score": 0.67,
+   "cheaper": "amazon",
+   "source": "targeted_amazon_to_la3eb",
+   "query": "steelseries arctis nova 3"
+  },
+  {
+   "product": "SteelSeries Arctis Nova 7P Gen 2 Wireless Gaming Headset | PlayStation Edition | Magenta | SS-61746",
+   "category": "gaming headset",
+   "la3eb_price": 999.01,
+   "amazon_price": 1099.0,
+   "amazon_title": "SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset for PC and PlayStation, Black",
+   "amazon_rating": 4.2,
+   "score": 0.67,
+   "cheaper": "la3eb",
+   "source": "targeted_amazon_to_la3eb",
+   "query": "steelseries arctis nova"
+  }
+ ],
+ "note_amazon_block": "amazon returned empty/blocked pages for monitor p2, chair, controller in final run (after ~7 pages); collector now stops amazon on empty page",
+ "targeted": {
+  "amazon_searches": 6,
+  "amazon_searches_no_match": 5,
+  "amazon_empty_pages": 1,
+  "amazon_blocked": 1,
+  "la3eb_searches": 160,
+  "la3eb_searches_no_match": 160,
+  "duplicate_queries_skipped": 11
+ },
+ "targeted_rejection_reasons": {
+  "brand_mismatch": 913,
+  "model_number_conflict": 193,
+  "no_shared_model_or_name": 70,
+  "price_ratio_over_2.2": 56,
+  "score_below_0.65": 38,
+  "amazon_rating_below_3.8_or_none": 17,
+  "variant_conflict": 9
+ },
+ "targeted_runs": [
+  {
+   "stats": {
+    "amazon_searches": 1,
+    "amazon_empty_pages": 1,
+    "amazon_blocked": 1,
+    "la3eb_searches": 100,
+    "la3eb_searches_no_match": 95,
+    "duplicate_queries_skipped": 6,
+    "la3eb_products_added": 5
+   },
+   "rejection_reasons": {
+    "brand_mismatch": 452,
+    "model_number_conflict": 76,
+    "no_shared_model_or_name": 55,
+    "score_below_0.65": 40,
+    "price_ratio_over_2.2": 27,
+    "variant_conflict": 2
+   },
+   "new_matches": 5
+  },
+  {
+   "stats": {
+    "amazon_searches": 6,
+    "amazon_searches_no_match": 5,
+    "amazon_empty_pages": 1,
+    "amazon_blocked": 1,
+    "la3eb_searches": 160,
+    "la3eb_searches_no_match": 160,
+    "duplicate_queries_skipped": 11
+   },
+   "rejection_reasons": {
+    "brand_mismatch": 913,
+    "model_number_conflict": 193,
+    "no_shared_model_or_name": 70,
+    "price_ratio_over_2.2": 56,
+    "score_below_0.65": 38,
+    "amazon_rating_below_3.8_or_none": 17,
+    "variant_conflict": 9
+   },
+   "new_matches": 0
+  }
+ ]
+}

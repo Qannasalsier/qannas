@@ -1,0 +1,85 @@
+{
+  "_comment": "منتجات مختارة يدويًا للقراءة المحدودة. أضف روابط صفحات منتجات نظيفة فقط (بلا باراميترات بحث).",
+  "extra": [
+    {
+      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/headset/logitech-g332-gaming-headset-3-2mm-black/p/100074871",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/headset/logitech-g432-gaming-headset-usb-black/p/100074873",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.extra.com/ar-sa/computer/monitors/gaming/samsung-g5-odyssey-gaming-monitor-34-inch-curved-1000r-wqhd-va-black/p/100253855",
+      "category": "gaming monitor"
+    },
+    {
+      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/headset/datazone-g9000-gaming-headset-with-mic-black-blue/p/100254856",
+      "category": "gaming headset"
+    }
+  ],
+  "jarir": [
+    {
+      "url": "https://www.jarir.com/bose-sport-headsets-556399.html",
+      "category": "gaming headset"
+    }
+  ],
+  "cazasouq": [
+    {
+      "url": "https://www.cazasouq.com/product/devo-gaming-keyboard-sp60-black-blue-switch",
+      "category": "gaming keyboard"
+    },
+    {
+      "url": "https://www.cazasouq.com/product/logitech-g335-pc-gaming-headset-mint",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.cazasouq.com/product/steelseries-arctis-gamebuds-white",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.cazasouq.com/product/logitech-g713-gaming-keyboard-off-white",
+      "category": "gaming keyboard"
+    }
+  ],
+  "infiniarc": [
+    {
+      "url": "https://www.infiniarc.com/shop/headset/ca-9011377-na-corsair-hs35-v2-multiplatform-wired-gaming-headset-na-9467",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.infiniarc.com/shop/mouse/90mp02w0-bmua10-asus-rog-harpe-ace-aim-lab-edition-wireless-white-gaming-mouse-9092",
+      "category": "gaming mouse"
+    }
+  ],
+  "feeh": [
+    {
+      "url": "https://www.feeh.sa/shop/hyperx-cloud-iii-wired-red-black-headset-454",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://www.feeh.sa/shop/gameon-gok901-nightfall-wired-black-headset-455",
+      "category": "gaming headset"
+    }
+  ],
+  "kanaa": [
+    {
+      "url": "https://thekanaa.com/en-sa/sony-dual-sense-remix-green-ps5-wireless-controller.html",
+      "category": "controller"
+    },
+    {
+      "url": "https://thekanaa.com/en-sa/sandberg-6400-azazinator-wired-gaming-mouse.html",
+      "category": "gaming mouse"
+    }
+  ],
+  "microless": [
+    {
+      "url": "https://saudi.microless.com/product/logitech-g335-wired-gaming-headset-40mm-drivers-integrated-boom-mic-soft-breathable-memory-ear-cups-adjustable-suspension-headband-compatible-with-pc-ps-xbox-switch-white-981-001018",
+      "category": "gaming headset"
+    },
+    {
+      "url": "https://saudi.microless.com/product/logitech-astro-a20-x-lightspeed-wireless-gaming-headset-with-playsync-audio-lightsync-rgb-40mm-biocellulose-driver-boom-microphone-type-omni-pick-up-pattern-black-939-002247",
+      "category": "gaming headset"
+    }
+  ]
+}
