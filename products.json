@@ -8016,7 +8016,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:01.322312+00:00",
+   "fetched_at": "2026-12-18T06:32:44.840996+00:00",
    "price_sar": 86.0
   },
   {
@@ -8642,7 +8642,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:09.847010+00:00",
+   "fetched_at": "2026-12-18T06:32:31.997296+00:00",
    "price_sar": 249.0
   },
   {
@@ -8912,7 +8912,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:55.234471+00:00",
+   "fetched_at": "2026-12-18T06:32:35.015789+00:00",
    "price_sar": 549.0
   },
   {
@@ -9178,11 +9178,11 @@
    "sku": "FH-HDS-HYPERX-CLOUD-III-WIRD-RED-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/hyperx-cloud-iii-wired-red-black-headset-454",
-   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=855457d",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:08.219974+00:00",
+   "fetched_at": "2026-12-18T06:32:36.740556+00:00",
    "price_sar": 378.0
   },
   {
@@ -9808,11 +9808,11 @@
    "sku": "FH-HDS-GAMEON-GOK901-NIGHTFALL-WIRD-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/gameon-gok901-nightfall-wired-black-headset-455",
-   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=855457d",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:56.271002+00:00",
+   "fetched_at": "2026-12-18T06:32:40.312409+00:00",
    "price_sar": 173.91
   },
   {
@@ -10532,7 +10532,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:02.449326+00:00",
+   "fetched_at": "2026-12-18T06:32:12.702163+00:00",
    "price_sar": 310.0
   },
   {
@@ -10550,7 +10550,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:05.134035+00:00",
+   "fetched_at": "2026-12-18T06:32:15.176357+00:00",
    "price_sar": 349.0
   },
   {
@@ -10558,7 +10558,7 @@
    "category": "gaming monitor",
    "title": "سامسونج جي5 أوديسي، شاشة منحنية 34 بوصة، فائق الوضوح، أسود",
    "brand": "سامسونج",
-   "price": 1999.0,
+   "price": 1479.0,
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "100253855",
@@ -10568,8 +10568,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:08.861846+00:00",
-   "price_sar": 1999.0
+   "fetched_at": "2026-12-18T06:32:20.720018+00:00",
+   "price_sar": 1479.0
   },
   {
    "store": "extra",
@@ -10586,7 +10586,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:12.007413+00:00",
+   "fetched_at": "2026-12-18T06:32:21.717738+00:00",
    "price_sar": 69.0
   },
   {
@@ -11364,7 +11364,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:54.424761+00:00",
+   "fetched_at": "2026-12-18T06:32:22.383140+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 186.44
   },
@@ -11383,7 +11383,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:57.379547+00:00",
+   "fetched_at": "2026-12-18T06:32:24.953683+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 307.08
   },
@@ -11402,7 +11402,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:00.274617+00:00",
+   "fetched_at": "2026-12-18T06:32:27.965291+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 767.69
   },
@@ -11421,7 +11421,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:03.577020+00:00",
+   "fetched_at": "2026-12-18T06:32:30.981828+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 568.29
   },
@@ -11819,7 +11819,8 @@
    "reviews": null,
    "source_method": "json-ld",
    "fetched_at": "2026-12-17T09:13:58.192015+00:00",
-   "model": "SS-62516"
+   "model": "SS-62516",
+   "price_sar": 169.0
   },
   {
    "store": "extra",
@@ -11836,7 +11837,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:15:30.464090+00:00"
+   "fetched_at": "2026-12-17T09:15:30.464090+00:00",
+   "price_sar": 429.0
   },
   {
    "store": "kanaa",
@@ -11853,7 +11855,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:15:24.365034+00:00"
+   "fetched_at": "2026-12-17T09:15:24.365034+00:00",
+   "price_sar": 699.0
   },
   {
    "store": "infiniarc",
@@ -11870,7 +11873,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:15:27.047875+00:00"
+   "fetched_at": "2026-12-17T09:15:27.047875+00:00",
+   "price_sar": 499.0
   },
   {
    "store": "kanaa",
@@ -11887,7 +11891,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:15:32.843733+00:00"
+   "fetched_at": "2026-12-17T09:15:32.843733+00:00",
+   "price_sar": 449.0
   },
   {
    "store": "kanaa",
@@ -11904,7 +11909,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:15:35.864339+00:00"
+   "fetched_at": "2026-12-17T09:15:35.864339+00:00",
+   "price_sar": 329.0
   },
   {
    "store": "la3eb",
@@ -11916,7 +11922,8 @@
    "image": "https://m.media-amazon.com/images/I/61jnQYtkv0L._AC_UL320_.jpg",
    "rating": null,
    "reviews": null,
-   "model": "SS-61522"
+   "model": "SS-61522",
+   "price_sar": 1749.0
   },
   {
    "store": "la3eb",
@@ -11928,7 +11935,8 @@
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/s/t/steelseries_black_rival_3_gen2_gaming_mouse_1_1.jpg",
    "rating": null,
    "reviews": null,
-   "model": "SS-62515"
+   "model": "SS-62515",
+   "price_sar": 189.0
   },
   {
    "store": "kanaa",
@@ -11946,7 +11954,8 @@
    "reviews": null,
    "source_method": "json-ld",
    "fetched_at": "2026-12-17T09:16:07.707441+00:00",
-   "model": "SS-62515"
+   "model": "SS-62515",
+   "price_sar": 169.0
   },
   {
    "store": "la3eb",
@@ -11957,7 +11966,8 @@
    "url": "https://la3eb.com/en-sa/microsoft-xbox-wireless-controller-pulse-red",
    "image": "https://prod.thekanaa.com/static/version1796983037/frontend/Magento/luma/en_US/Magento_Catalog/images/product/placeholder/small_image.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 299.0
   },
   {
    "store": "la3eb",
@@ -11968,7 +11978,8 @@
    "url": "https://la3eb.com/en-sa/dualsense-wireless-controller-alpine-green",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1016778_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 389.0
   },
   {
    "store": "extra",
@@ -11985,7 +11996,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:21.376175+00:00"
+   "fetched_at": "2026-12-17T09:16:21.376175+00:00",
+   "price_sar": 559.0
   },
   {
    "store": "kanaa",
@@ -12002,7 +12014,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:23.284168+00:00"
+   "fetched_at": "2026-12-17T09:16:23.284168+00:00",
+   "price_sar": 879.0
   },
   {
    "store": "kanaa",
@@ -12019,7 +12032,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:26.279497+00:00"
+   "fetched_at": "2026-12-17T09:16:26.279497+00:00",
+   "price_sar": 249.0
   },
   {
    "store": "kanaa",
@@ -12036,7 +12050,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:29.211715+00:00"
+   "fetched_at": "2026-12-17T09:16:29.211715+00:00",
+   "price_sar": 269.0
   },
   {
    "store": "extra",
@@ -12053,7 +12068,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:33.362737+00:00"
+   "fetched_at": "2026-12-17T09:16:33.362737+00:00",
+   "price_sar": 899.0
   },
   {
    "store": "extra",
@@ -12070,7 +12086,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:16:37.188560+00:00"
+   "fetched_at": "2026-12-17T09:16:37.188560+00:00",
+   "price_sar": 274.0
   },
   {
    "store": "la3eb",
@@ -12081,7 +12098,8 @@
    "url": "https://la3eb.com/en-sa/microsoft-xbox-wireless-controller-velocity-green",
    "image": "https://prod.thekanaa.com/static/version1796983037/frontend/Magento/luma/en_US/Magento_Catalog/images/product/placeholder/small_image.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 299.0
   },
   {
    "store": "la3eb",
@@ -12092,7 +12110,8 @@
    "url": "https://la3eb.com/en-sa/sony-dualsense-wireless-controller-for-playstation-5-galactic-purple",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1012840_10.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 369.0
   },
   {
    "store": "la3eb",
@@ -12103,7 +12122,8 @@
    "url": "https://la3eb.com/en-sa/sony-dualsense-wireless-controller-techno-red",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/d/u/dual_sense_wireless_controller_remix_green_ps5_controller_1_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 399.0
   },
   {
    "store": "la3eb",
@@ -12114,7 +12134,8 @@
    "url": "https://la3eb.com/en-sa/sony-dualsense-wireless-controller-hyperpop-collection-remix-green",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/d/u/dual_sense_wireless_controller_remix_green_ps5_controller_1_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 399.0
   },
   {
    "store": "extra",
@@ -12131,7 +12152,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:16.725540+00:00"
+   "fetched_at": "2026-12-17T09:20:16.725540+00:00",
+   "price_sar": 239.0
   },
   {
    "store": "kanaa",
@@ -12148,7 +12170,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:19.578592+00:00"
+   "fetched_at": "2026-12-17T09:20:19.578592+00:00",
+   "price_sar": 299.0
   },
   {
    "store": "kanaa",
@@ -12165,7 +12188,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:26.890341+00:00"
+   "fetched_at": "2026-12-17T09:20:26.890341+00:00",
+   "price_sar": 263.0
   },
   {
    "store": "kanaa",
@@ -12182,12 +12206,13 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:30.041536+00:00"
+   "fetched_at": "2026-12-17T09:20:30.041536+00:00",
+   "price_sar": 349.0
   },
   {
    "store": "kanaa",
    "category": "controller",
-   "title": "Sony DualSense Wireless Controller — Remix Green",
+   "title": "Sony Dual Sense PS5 Wireless Controller",
    "brand": "Sony",
    "price": 349.0,
    "currency": "SAR",
@@ -12199,7 +12224,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:33.667796+00:00"
+   "fetched_at": "2026-12-18T06:32:40.648869+00:00",
+   "price_sar": 349.0
   },
   {
    "store": "extra",
@@ -12216,7 +12242,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:25.886166+00:00"
+   "fetched_at": "2026-12-17T09:20:25.886166+00:00",
+   "price_sar": 289.0
   },
   {
    "store": "kanaa",
@@ -12233,7 +12260,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:20:36.013335+00:00"
+   "fetched_at": "2026-12-17T09:20:36.013335+00:00",
+   "price_sar": 301.0
   },
   {
    "store": "kanaa",
@@ -12250,7 +12278,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:22:08.519856+00:00"
+   "fetched_at": "2026-12-17T09:22:08.519856+00:00",
+   "price_sar": 202.0
   },
   {
    "store": "infiniarc",
@@ -12267,7 +12296,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:23:51.841585+00:00"
+   "fetched_at": "2026-12-17T09:23:51.841585+00:00",
+   "price_sar": 699.0
   },
   {
    "store": "kanaa",
@@ -12284,7 +12314,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:23:54.860072+00:00"
+   "fetched_at": "2026-12-17T09:23:54.860072+00:00",
+   "price_sar": 339.0
   },
   {
    "store": "kanaa",
@@ -12301,7 +12332,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:01.101161+00:00"
+   "fetched_at": "2026-12-17T09:24:01.101161+00:00",
+   "price_sar": 149.0
   },
   {
    "store": "extra",
@@ -12318,7 +12350,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:04.000862+00:00"
+   "fetched_at": "2026-12-17T09:24:04.000862+00:00",
+   "price_sar": 109.0
   },
   {
    "store": "extra",
@@ -12335,7 +12368,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:10.530960+00:00"
+   "fetched_at": "2026-12-17T09:24:10.530960+00:00",
+   "price_sar": 109.0
   },
   {
    "store": "extra",
@@ -12352,7 +12386,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:23:59.105346+00:00"
+   "fetched_at": "2026-12-17T09:23:59.105346+00:00",
+   "price_sar": 429.0
   },
   {
    "store": "kanaa",
@@ -12369,7 +12404,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:12.991434+00:00"
+   "fetched_at": "2026-12-17T09:24:12.991434+00:00",
+   "price_sar": 276.0
   },
   {
    "store": "kanaa",
@@ -12386,7 +12422,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:15.556610+00:00"
+   "fetched_at": "2026-12-17T09:24:15.556610+00:00",
+   "price_sar": 449.0
   },
   {
    "store": "kanaa",
@@ -12403,7 +12440,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:19.467281+00:00"
+   "fetched_at": "2026-12-17T09:24:19.467281+00:00",
+   "price_sar": 459.0
   },
   {
    "store": "la3eb",
@@ -12414,7 +12452,8 @@
    "url": "https://la3eb.com/en-sa/sony-dualsense-wireless-controller-for-playstation-5-starlight-blue",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1013031_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 369.0
   },
   {
    "store": "kanaa",
@@ -12431,7 +12470,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:46.465281+00:00"
+   "fetched_at": "2026-12-17T09:24:46.465281+00:00",
+   "price_sar": 265.0
   },
   {
    "store": "la3eb",
@@ -12442,7 +12482,8 @@
    "url": "https://la3eb.com/en-sa/dualsense-wireless-controller-for-ps5-chroma-teal",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1015489.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 389.0
   },
   {
    "store": "kanaa",
@@ -12459,7 +12500,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:49.234384+00:00"
+   "fetched_at": "2026-12-17T09:24:49.234384+00:00",
+   "price_sar": 299.0
   },
   {
    "store": "la3eb",
@@ -12470,7 +12512,8 @@
    "url": "https://la3eb.com/en-sa/dualsense-wireless-controller-icon-blue-special-edition",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/s/o/sony_dual_sense_icon_blue_special_edition_controller_for_ps5_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 399.0
   },
   {
    "store": "kanaa",
@@ -12487,7 +12530,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:24:52.079998+00:00"
+   "fetched_at": "2026-12-17T09:24:52.079998+00:00",
+   "price_sar": 399.0
   },
   {
    "store": "infiniarc",
@@ -12499,7 +12543,8 @@
    "image": "https://m.media-amazon.com/images/I/61LkYBvvChL._AC_UL320_.jpg",
    "rating": null,
    "reviews": null,
-   "availability": "in_stock"
+   "availability": "in_stock",
+   "price_sar": 849.0
   },
   {
    "store": "la3eb",
@@ -12510,7 +12555,8 @@
    "url": "https://la3eb.com/en-sa/gameon-goa27fhd360ips-artic-pro-series-27-inch-gaming-monitor-support-ps5-white",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/g/a/gameon_white_27inch_goa27fhd360ips_artic_pro_series_fhd_360hz_fast_ips_gaming_monitor_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 1598.99
   },
   {
    "store": "la3eb",
@@ -12521,7 +12567,8 @@
    "url": "https://la3eb.com/en-sa/twisted-minds-frost-series-tma27fhd360ips-27-inch-gaming-monitor-white",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/t/w/twisted_minds_27_tma27fhd360ips_fhd_360hz_0_5ms_ips_gaming_monitor_1.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 1598.99
   },
   {
    "store": "la3eb",
@@ -12532,7 +12579,8 @@
    "url": "https://la3eb.com/en-sa/gameon-goap27qhd380ips-artic-pro-series-27-inch-gaming-monitor-white",
    "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171281142gme1019529.jpg",
    "rating": null,
-   "reviews": null
+   "reviews": null,
+   "price_sar": 1859.0
   },
   {
    "store": "kanaa",
@@ -12549,7 +12597,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:30:10.907148+00:00"
+   "fetched_at": "2026-12-17T09:30:10.907148+00:00",
+   "price_sar": 1799.0
   },
   {
    "store": "kanaa",
@@ -12566,7 +12615,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:30:14.167707+00:00"
+   "fetched_at": "2026-12-17T09:30:14.167707+00:00",
+   "price_sar": 1755.0
   },
   {
    "store": "kanaa",
@@ -12583,7 +12633,8 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T09:30:17.225459+00:00"
+   "fetched_at": "2026-12-17T09:30:17.225459+00:00",
+   "price_sar": 2199.0
   },
   {
    "store": "infiniarc",
@@ -15024,7 +15075,8 @@
    "model": null,
    "url": "https://la3eb.com/en-sa/sony-dualsense-wireless-controller-hyperpop-collection-rhythm-blue",
    "image": null,
-   "price_sar": 399.0
+   "price_sar": 399.0,
+   "currency": "SAR"
   },
   {
    "store": "extra",
@@ -15715,6 +15767,76 @@
    "score_below_0.65": 38,
    "amazon_rating_below_3.8_or_none": 17,
    "variant_conflict": 9
+  },
+  "daily": {
+   "updated_at": "2026-12-18T06:32:44.974891+00:00",
+   "stores": {
+    "extra": {
+     "requests": 4,
+     "items": 4,
+     "errors": []
+    },
+    "cazasouq": {
+     "requests": 4,
+     "items": 4,
+     "errors": []
+    },
+    "infiniarc": {
+     "requests": 2,
+     "items": 2,
+     "errors": []
+    },
+    "feeh": {
+     "requests": 2,
+     "items": 2,
+     "errors": []
+    },
+    "kanaa": {
+     "requests": 2,
+     "items": 2,
+     "errors": []
+    },
+    "microless": {
+     "requests": 1,
+     "items": 0,
+     "errors": [
+      "HTTP 403 from https://saudi.microless.com/product/logitech-g335-wired-gaming-headset-40mm-drivers-integrated-boom-mic-soft-breathable-memory-ear-cups-adjustable-suspension-headband-compatible-with-pc-ps-xbox-switch-white-981-001018 — stopping this store"
+     ]
+    },
+    "noon": {
+     "requests": 0,
+     "items": 0,
+     "errors": [
+      "ADMITAD_NOON_FEED_URL not set — connector idle"
+     ]
+    },
+    "sharafdg": {
+     "requests": 0,
+     "items": 0,
+     "errors": [
+      "ADMITAD_SHARAFDG_FEED_URL not set — connector idle"
+     ]
+    },
+    "aliexpress": {
+     "requests": 0,
+     "items": 0,
+     "errors": [
+      "ALIEXPRESS_APP_KEY/SECRET/TRACKING_ID not set — connector idle"
+     ]
+    }
+   },
+   "products_by_store": {
+    "amazon": 295,
+    "la3eb": 291,
+    "kanaa": 146,
+    "microless": 25,
+    "infiniarc": 44,
+    "feeh": 40,
+    "extra": 138,
+    "cazasouq": 44
+   },
+   "total_products": 1023,
+   "confirmed_matches": 191
   }
  },
  "matches_v2": [
@@ -20282,7 +20404,7 @@
    "offers": [
     {
      "store": "kanaa",
-     "title": "Sony DualSense Wireless Controller — Remix Green",
+     "title": "Sony Dual Sense PS5 Wireless Controller",
      "price": 349.0,
      "currency": "SAR",
      "price_sar": 349.0,
@@ -23755,7 +23877,7 @@
    "source": "find_match + manual strict audit"
   }
  ],
- "updated_at": "2026-12-17T10:55:13.628175+00:00",
+ "updated_at": "2026-12-18T06:32:44.974891+00:00",
  "affiliate_disclosure": "روابط الشراء قد تكون روابط أفلييت: قد نحصل على عمولة عند الشراء عبرها دون أي تكلفة إضافية عليك. الأسعار كما رُصدت من المتاجر وقد تتغير؛ السعر النهائي عند إتمام الشراء.",
  "manual_match_review": {
   "date": "2026-12-17",
