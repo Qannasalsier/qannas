@@ -47,58 +47,74 @@
   "variant_conflict": 9
  },
  "daily": {
-  "updated_at": "2026-12-18T16:05:52.038666+00:00",
+  "updated_at": "2026-12-18T16:11:47.531850+00:00",
   "stores": {
    "extra": {
     "requests": 4,
     "items": 4,
-    "errors": []
+    "errors": [],
+    "diagnostics": []
    },
    "cazasouq": {
     "requests": 3,
     "items": 4,
-    "errors": []
+    "errors": [],
+    "diagnostics": []
    },
    "infiniarc": {
     "requests": 2,
     "items": 2,
-    "errors": []
+    "errors": [],
+    "diagnostics": []
    },
    "feeh": {
     "requests": 2,
     "items": 2,
-    "errors": []
+    "errors": [],
+    "diagnostics": []
    },
    "kanaa": {
     "requests": 2,
     "items": 2,
-    "errors": []
+    "errors": [],
+    "diagnostics": []
    },
    "microless": {
     "requests": 1,
     "items": 0,
     "errors": [
      "HTTP 403 from https://saudi.microless.com/product/logitech-g335-wired-gaming-headset-40mm-drivers-integrated-boom-mic-soft-breathable-memory-ear-cups-adjustable-suspension-headband-compatible-with-pc-ps-xbox-switch-white-981-001018 — stopping this store"
-    ]
+    ],
+    "diagnostics": []
    },
    "noon": {
     "requests": 0,
     "items": 0,
     "errors": [
      "ADMITAD_NOON_FEED_URL not set — connector idle"
-    ]
+    ],
+    "diagnostics": []
    },
    "sharafdg": {
     "requests": 0,
     "items": 0,
     "errors": [
      "ADMITAD_SHARAFDG_FEED_URL not set — connector idle"
-    ]
+    ],
+    "diagnostics": []
    },
    "aliexpress": {
     "requests": 1,
     "items": 0,
-    "errors": []
+    "errors": [],
+    "diagnostics": [
+     {
+      "keywords": "gaming headset",
+      "resp_code": 402,
+      "resp_msg": "TrackingId input parameter error",
+      "request_id": "0bb4a9a517976103069358330"
+     }
+    ]
    }
   },
   "products_by_store": {

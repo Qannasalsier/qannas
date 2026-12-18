@@ -8618,7 +8618,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:50.669175+00:00",
+   "fetched_at": "2026-12-18T16:11:45.118523+00:00",
    "price_sar": 86.0,
    "tax_included": true,
    "mpn": null
@@ -9276,7 +9276,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:39.236074+00:00",
+   "fetched_at": "2026-12-18T16:11:34.671530+00:00",
    "price_sar": 249.0,
    "tax_included": true,
    "mpn": null
@@ -9562,7 +9562,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:42.019856+00:00",
+   "fetched_at": "2026-12-18T16:11:37.647316+00:00",
    "price_sar": 549.0,
    "tax_included": true,
    "mpn": null
@@ -9848,7 +9848,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:43.992358+00:00",
+   "fetched_at": "2026-12-18T16:11:39.066054+00:00",
    "price_sar": 378.0,
    "tax_included": true,
    "mpn": null
@@ -10514,7 +10514,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:47.267780+00:00",
+   "fetched_at": "2026-12-18T16:11:41.924059+00:00",
    "price_sar": 173.91,
    "tax_included": true,
    "mpn": null
@@ -11275,7 +11275,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:24.236564+00:00",
+   "fetched_at": "2026-12-18T16:11:18.823779+00:00",
    "price_sar": 310.0,
    "tax_included": true,
    "mpn": "981-000757"
@@ -11295,7 +11295,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:25.965613+00:00",
+   "fetched_at": "2026-12-18T16:11:20.602039+00:00",
    "price_sar": 349.0,
    "tax_included": true,
    "mpn": "981-000770"
@@ -11315,7 +11315,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:28.870610+00:00",
+   "fetched_at": "2026-12-18T16:11:23.904312+00:00",
    "price_sar": 1479.0,
    "tax_included": true,
    "mpn": "LC34G55TWWMXUE"
@@ -11335,7 +11335,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:31.896268+00:00",
+   "fetched_at": "2026-12-18T16:11:27.303808+00:00",
    "price_sar": 69.0,
    "tax_included": true,
    "mpn": "G9000B"
@@ -12235,7 +12235,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T16:05:38.076287+00:00",
+   "fetched_at": "2026-12-18T16:11:33.975729+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 170.0,
    "price_bhd_ex_vat": 17.0,
@@ -12257,7 +12257,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T16:05:38.076311+00:00",
+   "fetched_at": "2026-12-18T16:11:33.975749+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 280.0,
    "price_bhd_ex_vat": 28.0,
@@ -12279,7 +12279,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T16:05:38.076331+00:00",
+   "fetched_at": "2026-12-18T16:11:33.975763+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 700.0,
    "price_bhd_ex_vat": 70.0,
@@ -12301,7 +12301,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T16:05:38.076342+00:00",
+   "fetched_at": "2026-12-18T16:11:33.975771+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 518.18,
    "price_bhd_ex_vat": 51.818,
@@ -13153,7 +13153,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T16:05:49.143826+00:00",
+   "fetched_at": "2026-12-18T16:11:42.136840+00:00",
    "price_sar": 349.0,
    "tax_included": true,
    "mpn": null
@@ -16890,58 +16890,74 @@
    "variant_conflict": 9
   },
   "daily": {
-   "updated_at": "2026-12-18T16:05:52.038666+00:00",
+   "updated_at": "2026-12-18T16:11:47.531850+00:00",
    "stores": {
     "extra": {
      "requests": 4,
      "items": 4,
-     "errors": []
+     "errors": [],
+     "diagnostics": []
     },
     "cazasouq": {
      "requests": 3,
      "items": 4,
-     "errors": []
+     "errors": [],
+     "diagnostics": []
     },
     "infiniarc": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": []
     },
     "feeh": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": []
     },
     "kanaa": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": []
     },
     "microless": {
      "requests": 1,
      "items": 0,
      "errors": [
       "HTTP 403 from https://saudi.microless.com/product/logitech-g335-wired-gaming-headset-40mm-drivers-integrated-boom-mic-soft-breathable-memory-ear-cups-adjustable-suspension-headband-compatible-with-pc-ps-xbox-switch-white-981-001018 — stopping this store"
-     ]
+     ],
+     "diagnostics": []
     },
     "noon": {
      "requests": 0,
      "items": 0,
      "errors": [
       "ADMITAD_NOON_FEED_URL not set — connector idle"
-     ]
+     ],
+     "diagnostics": []
     },
     "sharafdg": {
      "requests": 0,
      "items": 0,
      "errors": [
       "ADMITAD_SHARAFDG_FEED_URL not set — connector idle"
-     ]
+     ],
+     "diagnostics": []
     },
     "aliexpress": {
      "requests": 1,
      "items": 0,
-     "errors": []
+     "errors": [],
+     "diagnostics": [
+      {
+       "keywords": "gaming headset",
+       "resp_code": 402,
+       "resp_msg": "TrackingId input parameter error",
+       "request_id": "0bb4a9a517976103069358330"
+      }
+     ]
     }
    },
    "products_by_store": {
@@ -25408,7 +25424,7 @@
    "source": "find_match + manual strict audit"
   }
  ],
- "updated_at": "2026-12-18T16:05:52.038666+00:00",
+ "updated_at": "2026-12-18T16:11:47.531850+00:00",
  "affiliate_disclosure": "روابط الشراء قد تكون روابط أفلييت: قد نحصل على عمولة عند الشراء عبرها دون أي تكلفة إضافية عليك. الأسعار كما رُصدت من المتاجر وقد تتغير؛ السعر النهائي عند إتمام الشراء.",
  "manual_match_review": {
   "date": "2026-12-17",
