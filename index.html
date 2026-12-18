@@ -487,9 +487,6 @@ section{scroll-margin-top:22px}
 .search-box input{font-size:17px;min-height:56px}
 .search-box input::placeholder{color:#7A7C6E}
 select.sort{min-height:60px;border-radius:999px;padding:0 18px;box-shadow:0 8px 20px rgba(29,31,26,.08)}
-.quick-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;color:var(--ink-2);font-size:13.5px;font-weight:700}
-.quick-search button{border:1px solid var(--hair);background:rgba(255,255,255,.8);border-radius:999px;padding:6px 13px;font-weight:700;min-height:38px}
-.quick-search button:hover{border-color:var(--red);color:var(--red)}
 .cat-tabs{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:16px}
 .cat-tabs .chip{min-height:58px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:8px 6px;background:rgba(255,255,255,.82);box-shadow:0 6px 16px rgba(29,31,26,.07)}
 .cat-tabs .chip .n{font-size:12px}
@@ -647,7 +644,6 @@ section{scroll-margin-top:96px}
 .updated-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--hair);border-radius:999px;color:var(--ink-2);font-size:12.5px;font-weight:800;padding:4px 12px;white-space:nowrap}
 .updated-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px var(--green-bg)}
 .price-range{min-height:44px;border:2px solid var(--ink);border-radius:999px;background:#fff;font:inherit;font-weight:700;padding:6px 14px;color:var(--ink)}
-.quick-search button{min-height:44px}
 .ticker-btn{min-height:44px;min-width:44px}
 .clear-q{width:44px;height:44px}
 .search-box input::placeholder{color:#5F6257}
@@ -1185,7 +1181,7 @@ h1.logo{line-height:0}
     <label for="topSearchInput">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <span class="sr-only">ابحث عن منتج</span>
-      <input id="topSearchInput" type="search" list="searchSuggestions" placeholder="ابحث عن سماعة، ماوس، شاشة…" autocomplete="off">
+      <input id="topSearchInput" type="search" placeholder="ابحث عن منتج…" autocomplete="off">
     </label>
     <button type="submit">ابحث</button>
     <a class="fav-heart-btn" id="favHeartBtn" href="#saved-sec" aria-label="مفضلتي ومراقبة الأسعار" title="مفضلتي">
@@ -1284,7 +1280,7 @@ h1.logo{line-height:0}
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث عن منتج</span>
-          <input id="searchInput" type="search" list="searchSuggestions" placeholder="ابحث عن سماعة، ماوس، شاشة…" autocomplete="off">
+          <input id="searchInput" type="search" placeholder="ابحث عن منتج…" autocomplete="off">
           <button class="clear-q" id="clearSearch" type="button" aria-label="مسح البحث">×</button>
         </label>
         <label>
@@ -1298,15 +1294,7 @@ h1.logo{line-height:0}
           </select>
         </label>
       </div>
-      <div class="quick-search" aria-label="بحث سريع">
-        <span>جرّب:</span>
-        <button type="button" data-query="سماعة لوجيتك">سماعة لوجيتك</button>
-        <button type="button" data-query="يد بلايستيشن">يد بلايستيشن</button>
-        <button type="button" data-query="كيبورد">كيبورد</button>
-        <button type="button" data-query="شاشة">شاشة</button>
-      </div>
       <div class="recent-search" id="recentSearch" hidden></div>
-      <datalist id="searchSuggestions"></datalist>
       <div class="cat-tabs" id="catChips" role="group" aria-label="أقسام المنتجات حسب الفئة"></div>
       <div class="chips" id="optChips" role="group" aria-label="خيارات إضافية">
         <span class="chips-label">خيارات:</span>
@@ -1410,7 +1398,7 @@ h1.logo{line-height:0}
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث داخل هذه الفئة</span>
-          <input id="catSearch" type="search" list="searchSuggestions" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
+          <input id="catSearch" type="search" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
           <button class="clear-q" id="catClearSearch" type="button" aria-label="مسح بحث الفئة">×</button>
         </label>
         <label>
@@ -2245,13 +2233,7 @@ function renderRecent(){
   let r=lsGet(LS_RECENT,[]);if(!Array.isArray(r))r=[];
   if(recentOff())r=[];
   box.hidden=!r.length;
-  box.innerHTML=r.length?'<span>آخر بحثك:</span>'+r.map(q=>'<button type="button" data-recent="'+esc(q)+'">'+esc(q)+'</button>').join("")+'<button type="button" data-recent-clear="1">مسح</button>':"";
-}
-function renderSuggestions(){
-  const dl=$("searchSuggestions");if(!dl)return;
-  const vals=new Set(["سماعة لوجيتك","يد بلايستيشن","كيبورد","شاشة","ماوس لاسلكي"]);
-  for(const p of state.products){if(p.model)vals.add(String(p.model));const first=String(p.title||"").split(/\s+/).slice(0,3).join(" ");if(first)vals.add(first);if(vals.size>=220)break;}
-  dl.innerHTML=[...vals].map(v=>'<option value="'+esc(v)+'"></option>').join("");
+  box.innerHTML=r.length?'<span>بحثك الأخير على هذا الجهاز:</span>'+r.map(q=>'<button type="button" data-recent="'+esc(q)+'">'+esc(q)+'</button>').join("")+'<button type="button" data-recent-clear="1">مسح</button><button type="button" data-recent-toggle="1">إيقاف الحفظ</button>':"";
 }
 /* كلمة البحث والفئة والترتيب في الـhash فقط حتى لا تدخل سجلات الخادم */
 function homeHashParams(hash){
@@ -3024,7 +3006,7 @@ function applyData(data){
   state.matches=matches;
   state.products=dedupe(Array.isArray(data.products)?data.products:[]);
   attachMatches(state.products,matches);
-  renderTicker();renderStats();renderLead();renderMatches();renderCheapest();renderChips();renderGrid();renderDrawer();renderSaved();renderRecent();renderSuggestions();
+  renderTicker();renderStats();renderLead();renderMatches();renderCheapest();renderChips();renderGrid();renderDrawer();renderSaved();renderRecent();
   const updated=data.updated_at?new Date(data.updated_at):null;
   state.updatedAt=updated;
   const leadUpdated=$("leadUpdated");
@@ -3166,10 +3148,6 @@ function init(){
     input.value="";$("topSearchInput").value="";state.query="";state.shown=18;state.catShown={};
     $("clearSearch").classList.remove("show");renderGrid();syncUrl();input.focus();
   });
-  document.querySelectorAll("[data-query]").forEach(btn=>btn.addEventListener("click",()=>{
-    input.value=btn.getAttribute("data-query");$("topSearchInput").value=input.value;state.query=input.value;state.shown=18;state.catShown={};state.catShown={};
-    $("clearSearch").classList.add("show");rememberSearch(input.value);renderGrid();syncUrl();
-  }));
   $("sortSelect").addEventListener("change",e=>{state.sort=e.target.value;state.shown=18;state.catShown={};renderGrid();syncUrl();});
   $("catChips").addEventListener("click",e=>{
     const btn=e.target.closest("[data-cat]");if(!btn)return;
