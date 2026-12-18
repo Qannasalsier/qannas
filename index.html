@@ -1125,6 +1125,299 @@ h1.logo{line-height:0}
 .fav-count[hidden]{display:none}
 @media(max-width:640px){.logo-img{width:min(80vw,305px)}.fav-heart-btn{width:44px;height:44px;min-height:44px}.fav-heart-btn svg{width:21px;height:21px}}
 @media(prefers-reduced-motion:reduce){.fav-heart-btn{transition:none!important}}
+
+/* ===== صقل جوال Mobile-First 2026-12-18 =====
+   كتلة واحدة أخيرة في التتالي: تختصر الترويسة والضوابط على الجوال،
+   تمنع أي تجاوز أفقي، وترفع أهداف اللمس إلى 44px، دون حذف أي وظيفة
+   ودون تغيير الهوية أو البيانات. الحاسوب (>980px) لا يُلمس إلا إصلاح
+   تجاوز الشبكات (min-width:0) وهو غير مرئي على المقاسات السليمة. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.grid,.window-grid{grid-template-columns:repeat(auto-fill,minmax(min(264px,100%),1fr))}
+.versus-grid{grid-template-columns:repeat(auto-fill,minmax(min(350px,100%),1fr))}
+.vs-card,.card,.cheap,.saved-card,.how-card,.controls,.cat-group{min-width:0}
+.controls select{max-width:100%}
+
+/* لوحي: ترويسة أخف ومقارنتان جنبًا إلى جنب بدل بطاقة عملاقة واحدة */
+@media(max-width:980px){
+  .mast-main{gap:10px;padding:18px 22px 14px}
+  .logo-img{width:min(46vw,280px)}
+  .mast-intro{font-size:14.5px;line-height:1.75}
+  .mast-seal-box{flex-direction:row;justify-content:center;gap:14px}
+  .mast-seal{width:92px;height:92px}
+  .seal-line{font-size:15px!important}
+  .versus-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .vs-card{padding:16px 14px 14px}
+  .vs-img{width:96px;height:96px;padding:6px}
+  .vs-img img{max-width:84px;max-height:84px}
+  .vs-name{font-size:14.5px}
+  .offer .o-price{font-size:20px}
+  /* تدقيق 2026-12-18: بعمودين لوحيًا كان اسم المتجر وملاحظته يُقصّان بعلامة حذف؛ يلتفان بدل القص */
+  .offer .o-store,.offer .o-note{white-space:normal;overflow-wrap:break-word;line-height:1.5}
+  .cat-group-head h3 a{display:inline-flex;align-items:center;min-height:44px}
+}
+
+@media(max-width:640px){
+  a,button,select,input,label{-webkit-tap-highlight-color:rgba(138,100,20,.18)}
+  button,a,select{touch-action:manipulation}
+  .wrap{padding-inline:14px}
+  section{margin-top:26px;scroll-margin-top:82px}
+
+  /* الترويسة: شعار أصغر، مقدمة سطرين، ختم بجانب عبارته، تنقل منزلق بتلميح تلاشٍ */
+  .masthead{padding-top:10px}
+  .mast-panel{border-radius:18px;box-shadow:0 10px 26px rgba(29,31,26,.14),3px 3px 0 rgba(29,31,26,.85)}
+  .mast-panel::before{inset:6px;border-radius:13px}
+  .mast-main{padding:14px 14px 10px;gap:8px}
+  .logo-img{width:min(60vw,228px)}
+  .mast-slogan{font-size:15px;margin-top:4px}
+  .mast-slogan::before,.mast-slogan::after{width:26px}
+  .mast-intro{font-size:13.5px;line-height:1.7}
+  .mast-steps{gap:6px;margin-top:8px;flex-wrap:nowrap}
+  .mast-step{font-size:12.5px;padding:4px 9px 4px 6px;gap:5px}
+  .mast-step .n{width:22px;height:22px;font-size:11.5px}
+  .mast-seal-box{gap:10px;padding:2px 0 0}
+  .mast-seal{width:56px;height:56px}
+  .seal-line{font-size:14px!important;text-align:start}
+  .mast-nav{margin:0 8px 10px;padding:5px;border-radius:14px;scroll-padding-inline:12px;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+  .mast-nav a{font-size:13px;padding:6px 11px;min-height:44px}
+
+  /* بحث لاصق: مساحة أكبر لحقل البحث، بلا blur مكلف، ومراعاة منطقة الأمان */
+  .sticky-search{top:calc(6px + env(safe-area-inset-top,0px));margin-top:10px;padding:5px;border-radius:18px;backdrop-filter:none;background:rgba(252,250,242,.98)}
+  .sticky-search form{gap:6px}
+  .menu-btn{min-width:44px;min-height:44px;padding:6px 10px;justify-content:center}
+  .sticky-search label{gap:6px;padding-inline-start:6px}
+  .sticky-search input{font-size:16px;min-height:44px}
+  .sticky-search button[type="submit"]{min-height:44px;padding:6px 14px}
+  .fav-heart-btn{width:44px;height:44px;min-height:44px}
+
+  /* عناوين الأقسام */
+  .sec-head{gap:6px 10px;margin-bottom:4px}
+  .sec-head .kicker{font-size:12.5px}
+  .sec-head h2{font-size:26px}
+  .updated-badge{font-size:12px;padding:3px 10px;white-space:normal;line-height:1.6}
+  .sec-sub{font-size:14px;line-height:1.75;margin-bottom:12px}
+  .more-wrap{margin-top:14px}
+  .more-wrap .btn{min-height:48px;padding-inline:22px}
+
+  /* صيدات اليوم: شريحة أقصر، سعر أبرز، ختم لا يزاحم اسم المتجر */
+  .lead-text{padding:16px 14px 14px}
+  .lead-slide h3{font-size:24px;min-height:0;line-height:1.45;margin:6px 0 8px}
+  .lead .dek,.lead-slide .dek{font-size:14.5px;line-height:1.75;min-height:0;-webkit-line-clamp:3}
+  .lead .duel{margin-top:30px;gap:8px}
+  .lead-slide .duel{min-height:0}
+  .side{padding:12px 6px 10px}
+  .side.win{padding-inline-start:42px;padding-inline-end:4px}
+  .side .q-seal-sm{width:56px;height:56px;top:-24px;inset-inline-start:-6px}
+  .lead-slide .side .store{font-size:12.5px}
+  .lead-slide .side .price{font-size:21px}
+  .lead-slide .side .cur{font-size:11.5px}
+  .vs-badge{width:40px;height:40px;font-size:15px}
+  .lead-slide .lead-btns{min-height:0;margin-top:12px;gap:8px}
+  .lead-slide .lead-btns .btn,.lead-slide .lead-btns .buy{min-height:48px;font-size:13px;padding-inline:6px}
+  .lead-img{padding:14px 14px 10px}
+  .lead-slide .lead-img .frame{height:196px;min-height:196px;padding:12px}
+  .lead-slide .lead-img .frame img{max-height:168px;max-width:100%}
+  .save-ribbon{font-size:13.5px;padding:3px 12px;margin-bottom:10px}
+  .lead-slide .lead-img figcaption{height:auto;min-height:1.55em;font-size:12px;margin-top:10px}
+  .lead-controls{gap:2px 4px;min-height:0;margin-top:8px}
+  .lead-dot{width:44px;height:44px}
+  .lead-pause{min-width:76px;min-height:44px}
+  .lead-progress{margin-top:6px}
+
+  /* المقارنات المؤكدة: عمود واحد بلا تجاوز، متجر يلتف بدل القص */
+  .versus-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .vs-card{padding:14px 12px 12px}
+  .vs-top{gap:10px}
+  .vs-img{width:88px;height:88px}
+  .vs-img img{max-width:76px;max-height:76px}
+  .vs-name{font-size:14px}
+  .vs-diff{font-size:13.5px;padding:8px 11px;min-height:44px}
+  .offer{min-height:0;padding:10px 11px;column-gap:8px}
+  .offer.cheapest{margin-top:32px;padding-inline-start:56px}
+  .offer .q-seal-sm{width:60px;height:60px;top:-26px;inset-inline-start:-8px}
+  .offer .o-store{font-size:13.5px;white-space:normal;line-height:1.5;overflow-wrap:break-word}
+  .offer .o-price{font-size:21px}
+  .offer .o-note{font-size:12.5px}
+  .offer .buy{min-width:84px;min-height:44px;font-size:13.5px}
+  .vs-actions .btn{min-height:48px;white-space:normal;font-size:14px}
+
+  /* أرخص كل فئة */
+  .cheap-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .cheap{padding:12px 10px}
+  .cheap .ph{height:102px;padding:8px;margin-bottom:8px}
+  .cheap .ph img{max-width:88px;max-height:84px}
+  .cheap .c-price{font-size:21px}
+  .cheap .buy{font-size:13px;padding-inline:6px;min-height:46px}
+  .cheap .match-open-btn{font-size:12px}
+
+  /* ضوابط التصفح: بحث وفرز بعرض كامل، فئات شريط منزلق، خيارات مضغوطة */
+  .controls{padding:12px;border-radius:18px;margin-bottom:16px}
+  .search-row{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  .search-box{min-height:52px;padding:0 14px;min-width:0}
+  .search-box input{font-size:16px;min-height:48px}
+  .search-row>label{display:block;min-width:0}
+  select.sort{width:100%;min-height:50px;font-size:15px}
+  .cat-tabs{display:flex;gap:8px;margin-top:12px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 8px;
+    scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 16px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 16px),transparent)}
+  .cat-tabs::-webkit-scrollbar{display:none}
+  .cat-tabs .chip{flex:0 0 auto;flex-direction:row;gap:7px;min-height:48px;padding:8px 16px;border-radius:999px;scroll-snap-align:start;font-size:14.5px}
+  .cat-tabs .chip .n{font-size:12.5px}
+  #optChips{margin-top:10px;padding-top:10px;gap:7px}
+  .chips-label{font-size:13px}
+  .chip{min-height:44px;padding:6px 13px;font-size:13.5px}
+  .price-range{min-height:44px;width:auto;flex:1 1 132px;font-size:14px}
+  #optChips>label{flex:1 1 132px;display:flex;min-width:0}
+  #optChips>label .price-range{width:100%}
+  .reset-btn{min-height:44px;padding:6px 13px;font-size:13.5px}
+  .recent-search{gap:7px;font-size:13px}
+  .recent-search button{min-height:44px}
+  .result-line{font-size:13px;margin-top:9px}
+
+  /* بطاقات المنتجات والأشرطة: لمحة من البطاقة التالية تلمّح للانزلاق */
+  .cat-groups{gap:22px}
+  .cat-group-head{gap:6px 9px;margin-bottom:8px}
+  .cat-group-head h3{font-size:22px}
+  .cat-group-head h3 a{display:inline-flex;align-items:center;min-height:44px}
+  .cat-group-head span{font-size:12px}
+  .cat-actions{gap:7px}
+  .cat-actions button,.cat-actions a.all-btn{min-height:44px;padding:6px 12px;font-size:12.5px}
+  .cat-rail{gap:10px;padding:10px 2px 16px}
+  .cat-rail>.card{flex:0 0 min(168px,47vw);min-width:0}
+  .rail-hint{font-size:12px}
+  .grid,.window-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card .ph{height:110px;padding:10px}
+  .card .ph img{max-width:100%;max-height:88px}
+  .badges{height:32px;min-height:32px;padding:8px 10px 0}
+  .card .body{padding:6px 10px 11px;gap:4px}
+  .card .title{font-size:13px}
+  .card .price{font-size:20px}
+  .card .price-row{min-height:48px}
+  .match-slot{height:46px;min-height:46px;margin-bottom:7px}
+  .match-open-btn{height:46px;min-height:46px;font-size:12px;padding-inline:4px}
+  .foot-btns{gap:6px}
+  .foot-btns .buy{min-height:46px;font-size:13px;padding-inline:4px}
+  .foot-btns .cmp-btn,.foot-btns .fav-btn{min-height:44px;font-size:12px;padding-inline:2px}
+
+  /* المفضلة والخصوصية والنصائح */
+  .privacy-box{padding:12px 13px;font-size:13.5px;line-height:1.75}
+  .privacy-actions button{flex:1 1 44%;min-height:48px;font-size:13.5px;padding-inline:8px}
+  .saved-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .saved-card{padding:14px}
+  .watch-row label{min-width:0}
+  .watch-row input{min-height:48px;font-size:16px;width:100%}
+  .watch-row .btn{min-height:48px}
+  .saved-actions .buy,.saved-actions .share-btn,.saved-actions .fav-btn{flex:1 1 44%;min-height:46px}
+  .how-card{padding:16px}
+  .how-card h3{font-size:21px}
+  .tips{padding:16px;gap:10px}
+  .tips h3{font-size:24px;white-space:normal}
+  .tips ul{gap:7px;font-size:14px}
+
+  /* صفحة الفئة */
+  .cat-hero{padding:16px 14px 14px}
+  .cat-hero-top{gap:10px}
+  .cat-hero-ico{width:50px;height:50px}
+  .cat-hero-ico svg{width:26px;height:26px}
+  .cat-hero h1{font-size:34px}
+  .cat-hero-sub{font-size:13.5px;line-height:1.75}
+  .cat-hero-seal{width:60px;height:60px}
+  .cat-stats{gap:8px;margin-top:12px}
+  .cat-stat{padding:8px 5px 7px}
+  .cat-stat .big{font-size:20px}
+  .cat-hero-actions{gap:8px;margin-top:12px}
+  .cat-hero-actions .btn{flex:1 1 44%;min-height:48px;padding-inline:10px;font-size:13.5px}
+  .cat-other{gap:7px;margin:14px 0 2px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 16px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 16px),transparent)}
+  .cat-other::-webkit-scrollbar{display:none}
+  .cat-other a{flex:0 0 auto;min-height:44px}
+  .crumb a,.crumb button{min-height:44px}
+
+  /* القائمة الجانبية والنوافذ وسلة المقارنة */
+  .drawer{width:min(340px,92vw)}
+  .drawer-head{padding:13px 15px 11px}
+  .drawer-link{min-height:52px}
+  .brand-btn{min-height:44px}
+  .window-bg{padding:8px;backdrop-filter:none}
+  .window{max-height:94dvh;border-radius:18px}
+  .window-head{padding:12px 14px 10px;gap:10px}
+  .window-head h3{font-size:25px}
+  .window-body{padding:12px 12px 16px}
+  .detail-img{min-height:190px;padding:14px}
+  .detail-img img{max-height:220px}
+  .detail-price{font-size:34px}
+  .detail-btns{gap:8px}
+  .detail-btns .buy,.detail-btns .cmp-btn,.detail-btns .btn,.detail-btns .fav-btn,.detail-btns .share-btn{flex:1 1 44%;min-height:48px;padding-inline:10px}
+  .match-summary{gap:7px}
+  .modal-bg{padding:10px}
+  .modal{padding:16px 14px;max-height:92dvh}
+  .modal h3{font-size:25px}
+  .cmp-col{padding:13px}
+  .cmp-col .ph{height:124px}
+  .cmp-price{font-size:26px}
+  .tray{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  .tray-in{gap:8px}
+  .tray .t-label{font-size:17px}
+  .tray-items{flex-basis:100%;order:3}
+  .tray-item{max-width:100%}
+  .tray-item .tn{max-width:96px}
+  .tray .btn{flex:1;min-height:48px;padding-inline:10px}
+  .toast{bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+  .to-top{width:46px;height:46px;inset-inline-start:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+  body.tray-on .to-top{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+  footer{margin-top:36px;padding:22px 0 calc(36px + env(safe-area-inset-bottom,0px))}
+  footer .fname{font-size:28px}
+}
+
+/* شاشات ضيقة جدًا: لا قص ولا تداخل عند 320px */
+@media(max-width:380px){
+  .logo-img{width:min(64vw,208px)}
+  .mast-step{font-size:12px;padding:4px 7px 4px 5px}
+  .mast-seal{width:50px;height:50px}
+  .seal-line{font-size:13px!important}
+  .sec-head h2{font-size:24px}
+  .lead-slide h3{font-size:22px}
+  .lead-slide .side .price{font-size:19px}
+  .side.win{padding-inline-start:38px}
+  .offer.cheapest{padding-inline-start:50px}
+  .offer .o-price{font-size:19px}
+  .offer .buy{min-width:76px;padding-inline:8px}
+  .cat-rail>.card{flex-basis:min(156px,48vw)}
+  .card .price{font-size:18px}
+  .cheap .c-price{font-size:19px}
+}
+
+@media(max-width:980px){.mast-step small{margin-inline-start:5px}}
+@media(max-width:640px){
+  .sticky-search input::placeholder{font-size:14.5px}
+  .price-range{flex-basis:108px}
+  #optChips>label{flex-basis:108px}
+  .chip{padding-inline:11px}
+}
+@media(max-width:380px){
+  .sticky-search label svg{display:none}
+  .sticky-search label{padding-inline-start:2px}
+  .sticky-search button[type="submit"]{padding-inline:11px;font-size:14px}
+}
+
+@media(max-width:640px){
+  body.tray-on{padding-bottom:158px}
+  .tray-items{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding-bottom:4px;scrollbar-width:none}
+  .tray-items::-webkit-scrollbar{display:none}
+  .tray-item{flex:0 0 auto;max-width:82vw}
+}
+
+@media(max-width:640px){.modal-bg,.window-bg{z-index:97}}
+
+@media(max-width:640px){
+  body.tray-on .toast{bottom:calc(168px + env(safe-area-inset-bottom,0px))}
+  .cat-other .lbl{flex:0 0 auto;white-space:nowrap}
+  .foot-btns{grid-template-columns:1.18fr .82fr}
+  .foot-btns .cmp-btn,.foot-btns .fav-btn{font-size:11.5px;letter-spacing:-.2px}
+}
 </style>
 </head>
 <body>
@@ -1181,7 +1474,7 @@ h1.logo{line-height:0}
     <label for="topSearchInput">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <span class="sr-only">ابحث عن منتج</span>
-      <input id="topSearchInput" type="search" placeholder="ابحث عن منتج…" autocomplete="off">
+      <input id="topSearchInput" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
     </label>
     <button type="submit">ابحث</button>
     <a class="fav-heart-btn" id="favHeartBtn" href="#saved-sec" aria-label="مفضلتي ومراقبة الأسعار" title="مفضلتي">
@@ -1280,7 +1573,7 @@ h1.logo{line-height:0}
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث عن منتج</span>
-          <input id="searchInput" type="search" placeholder="ابحث عن منتج…" autocomplete="off">
+          <input id="searchInput" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
           <button class="clear-q" id="clearSearch" type="button" aria-label="مسح البحث">×</button>
         </label>
         <label>
@@ -1398,7 +1691,7 @@ h1.logo{line-height:0}
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث داخل هذه الفئة</span>
-          <input id="catSearch" type="search" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
+          <input id="catSearch" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
           <button class="clear-q" id="catClearSearch" type="button" aria-label="مسح بحث الفئة">×</button>
         </label>
         <label>
@@ -2540,7 +2833,7 @@ function showView(view){
   $("skipLink").setAttribute("href",isCat?"#categoryMain":"#main");
   const top=$("topSearchInput");
   top.value=isCat?state.page.query:state.query;
-  top.placeholder=isCat?("ابحث داخل "+catName(state.page.cat)+"…"):"ابحث عن سماعة، ماوس، شاشة…";
+  top.placeholder=isCat?("ابحث داخل "+catName(state.page.cat)+"…"):(window.innerWidth<=640?"ابحث عن منتج…":"ابحث عن سماعة، ماوس، شاشة…");
   if(isCat){updateSeo(state.page.cat,true);renderCategoryPage();}
   else updateSeo(state.cat);
 }
