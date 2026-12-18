@@ -14,7 +14,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-from .base import USER_AGENT
+from .base import USER_AGENT, fetch_bytes_https
 
 STORE = "noon"
 
@@ -38,6 +38,8 @@ def parse_feed(body):
     text = body.decode("utf-8", "replace") if isinstance(body, bytes) else body
     items = []
     if text.lstrip().startswith("<"):
+        if "<!ENTITY" in text.upper():
+            raise ValueError("XML feed with ENTITY declarations refused")
         root = ET.fromstring(text)
         for offer in root.iter("offer"):
             def val(tag):
@@ -66,7 +68,6 @@ def collect(fetcher=None):
     if not feed_url:
         return [], {"store": STORE, "requests": 0, "items": 0,
                     "errors": ["ADMITAD_NOON_FEED_URL not set — connector idle"]}
-    req = urllib.request.Request(feed_url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        items = parse_feed(resp.read())
+    _, raw = fetch_bytes_https(feed_url, headers={"User-Agent": USER_AGENT}, timeout=60)
+    items = parse_feed(raw)
     return items, {"store": STORE, "requests": 1, "items": len(items), "errors": []}

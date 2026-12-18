@@ -8,7 +8,7 @@
 import os
 import urllib.request
 
-from .base import USER_AGENT
+from .base import USER_AGENT, fetch_bytes_https
 from .noon_admitad import parse_feed
 
 STORE = "sharafdg"
@@ -19,9 +19,8 @@ def collect(fetcher=None):
     if not feed_url:
         return [], {"store": STORE, "requests": 0, "items": 0,
                     "errors": ["ADMITAD_SHARAFDG_FEED_URL not set — connector idle"]}
-    req = urllib.request.Request(feed_url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        items = parse_feed(resp.read())
+    _, raw = fetch_bytes_https(feed_url, headers={"User-Agent": USER_AGENT}, timeout=60)
+    items = parse_feed(raw)
     for it in items:
         it["store"] = STORE
     return items, {"store": STORE, "requests": 1, "items": len(items), "errors": []}

@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-from .base import USER_AGENT
+from .base import USER_AGENT, fetch_bytes_https
 
 STORE = "aliexpress"
 GATEWAY = "https://api-sg.aliexpress.com/sync"
@@ -48,10 +48,9 @@ def build_request(method, business_params, app_key, secret):
 def _call(method, business_params, app_key, secret):
     params = build_request(method, business_params, app_key, secret)
     data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(GATEWAY, data=data,
-                                 headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8", "replace"))
+    _, raw = fetch_bytes_https(GATEWAY, headers={"User-Agent": USER_AGENT},
+                               timeout=60, data=data)
+    return json.loads(raw.decode("utf-8", "replace"))
 
 
 def parse_products(payload):
