@@ -1625,6 +1625,103 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .sticky-search button[type="submit"]{padding-inline:9px;font-size:13px}
   .match-open-btn{font-size:11px;padding-inline:2px}
 }
+
+/* ===== جوال مدمج أفقي 2026-12-18: إفصاح تدريجي وبطاقات أفقية (≤640 فقط) =====
+   بطلب مساعد مدير المشروع: ازدحام وطول وتمرير على الجوال.
+   الحاسوب واللوحي (>640) مطابقان تمامًا؛ زر «قارن باقي المتاجر»
+   مخفي خارج الجوال، وعلى الجوال يفتح باقي العروض داخل البطاقة. */
+.vs-more-btn{display:none}
+@media(max-width:640px){
+  .mast-intro{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .lead-slide .lead-img .frame{height:118px;min-height:118px}
+  .lead-slide .lead-img .frame img{max-height:98px}
+  .lead-text{padding:10px 11px 9px}
+  /* مقارنة: أرخص عرض فقط ظاهر، والباقي بإفصاح تدريجي */
+  .vs-card{gap:8px}
+  .vs-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .vs-diff{min-height:0}
+  .vs-card:not(.offers-open) .offer:not(.cheapest),
+  .vs-card:not(.offers-open) .vs-foot{display:none}
+  .vs-actions{display:flex;gap:8px}
+  .vs-actions .btn{flex:1 1 0;min-width:0;min-height:44px;font-size:12.5px;line-height:1.35;padding-inline:6px;white-space:normal}
+  .vs-more-btn{display:inline-flex;align-items:center;justify-content:center}
+  /* أرخص كل فئة أقصر */
+  .cheap .ph{height:64px}
+  .cheap .ph img{max-width:58px;max-height:52px}
+  .cheap .c-name{min-height:0}
+  .cheap .match-slot{height:auto;min-height:0;margin-bottom:6px}
+  .cheap .match-open-btn{height:40px;min-height:40px}
+  .cheap .buy{min-height:40px}
+  /* ضوابط: بحث وفرز في سطر، خيارات شريط منزلق واحد */
+  .search-row{grid-template-columns:minmax(0,1fr) 146px}
+  select.sort{font-size:14px;padding-inline:8px}
+  #optChips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  #optChips::-webkit-scrollbar{display:none}
+  #optChips>*{flex:0 0 auto}
+  #optChips>label{flex:0 0 auto}
+  .price-range{width:auto}
+  /* بطاقة منتج أفقية مدمجة: صورة ثابتة بجانب التفاصيل */
+  .grid,.window-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .cat-rail>.card{flex:0 0 min(308px,88vw)}
+  .card{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto 1fr}
+  .card .ph{grid-row:1/3;height:auto;min-height:100%;padding:8px;border-bottom:none;border-inline-end:2px solid var(--ink)}
+  .card .ph img{max-width:80px;max-height:110px}
+  .badges{height:auto;min-height:0;padding:8px 10px 0}
+  .badges:empty{display:none}
+  .card .body{padding:6px 10px 10px;gap:2px;min-width:0}
+  .card .title{font-size:13.5px;line-height:1.45;min-height:0}
+  .card .model-line{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .meta{height:auto;min-height:0;font-size:12px}
+  .card .match-note{height:auto;min-height:0;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .foot{padding-top:6px}
+  .card .price{font-size:19px}
+  .card .ship{margin:0 0 6px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .match-slot{height:auto;min-height:0;margin-bottom:6px}
+  .card .match-open-btn{height:40px;min-height:40px;font-size:12px}
+  .foot-btns{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:6px}
+  .foot-btns .buy{grid-column:auto;min-height:42px;font-size:12.5px}
+  .foot-btns .cmp-btn,.foot-btns .fav-btn{min-height:42px;font-size:12px}
+}
+@media(max-width:380px){
+  .card{grid-template-columns:84px minmax(0,1fr)}
+  .card .ph img{max-width:68px}
+  .search-row{grid-template-columns:minmax(0,1fr) 128px}
+  .foot-btns .buy,.foot-btns .cmp-btn,.foot-btns .fav-btn{font-size:11.5px;padding-inline:2px}
+}
+
+@media(max-width:640px){
+  .card .is-empty{display:none}
+  .search-row{align-items:start}
+  .search-box{height:46px;min-height:46px}
+  select.sort{height:46px;min-height:46px}
+  .card .price-row{flex-wrap:nowrap;overflow:hidden}
+  .card .price{flex:none}
+  .card .store-name{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .foot-btns{grid-template-columns:1.6fr .68fr .68fr}
+  .foot-btns .buy{font-size:11.5px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden}
+  .foot-btns .cmp-btn,.foot-btns .fav-btn{font-size:11.5px;white-space:nowrap;overflow:hidden}
+  .lead .dek,.lead-slide .dek{-webkit-line-clamp:1}
+  .lead-slide .lead-img figcaption{display:none}
+}
+
+@media(max-width:640px){
+  .search-box input{height:40px;min-height:40px}
+  .foot-btns{grid-template-columns:1.45fr .62fr .88fr}
+}
+@media(max-width:640px){.search-box input{line-height:1.2;padding:0}}
+@media(max-width:640px){.search-box{height:52px;min-height:52px}.search-box input{height:48px;min-height:48px}select.sort{height:52px;min-height:52px}}
+@media(max-width:640px){.search-box input::placeholder{font-size:13px}}
+@media(max-width:640px){.search-row>label.search-box{display:flex;align-items:center}}
+
+@media(max-width:640px){
+  /* تدقيق مستقل: «في المقارنة ✓» يُقصّ في عمود ضيق؛ شراء بسطر وزرّان بسطر */
+  .foot-btns{grid-template-columns:1fr 1fr;grid-template-areas:"buy buy" "cmp fav"}
+  .foot-btns .buy{grid-area:buy;font-size:12.5px}
+  .foot-btns .cmp-btn{grid-area:cmp}
+  .foot-btns .fav-btn{grid-area:fav}
+  .badges{grid-column:2;grid-row:1}
+  .card .body{grid-column:2;grid-row:2}
+}
 </style>
 </head>
 <body>
@@ -2514,7 +2611,7 @@ function matchCard(m,idx){
     '<div class="save-bar" aria-hidden="true"><i style="width:'+barPct+'%"></i></div>'+
     offers.map((o,i)=>offerHtml(o,i,offers)).join("")+
     '<p class="vs-foot">نفس المنتج والموديل واللون في كل عرض. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك.</p>'+
-    '<div class="vs-actions"><button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض وقارن الأسعار</button></div></article>';
+    '<div class="vs-actions">'+(offers.length>1?'<button class="btn vs-more-btn" type="button" data-vs-more="'+fmt(offers.length-1)+'" aria-expanded="false">قارن باقي المتاجر ('+fmt(offers.length-1)+')</button>':"")+'<button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض وقارن الأسعار</button></div></article>';
 }
 function renderMatches(){
   const grid=$("versusGrid");
@@ -2624,9 +2721,9 @@ function productCard(p){
     '<button class="ph ph-btn" type="button" '+openAttr+'>'+imgHtml(p,p.title)+'</button>'+
     '<div class="badges">'+badges+'</div><div class="body">'+
     '<button class="title-btn" type="button" '+openAttr+'><span class="title">'+esc(p.title)+'</span></button>'+
-    '<p class="model-line"'+(model?"":' aria-hidden="true"')+'>'+esc(model||"\u00a0")+'</p>'+
-    '<p class="meta">'+ratingHtml(p)+'</p>'+
-    '<p class="match-note">'+esc(note||(p._dupDiff?"توجد نسخة أخرى بسعر مختلف في المتجر، وعرضنا الأرخص.":"\u00a0"))+'</p>'+
+    '<p class="model-line'+(model?"":" is-empty")+'"'+(model?"":' aria-hidden="true"')+'>'+esc(model||"\u00a0")+'</p>'+
+    '<p class="meta'+(ratingHtml(p)?"":" is-empty")+'">'+ratingHtml(p)+'</p>'+
+    '<p class="match-note'+((note||p._dupDiff)?"":" is-empty")+'">'+esc(note||(p._dupDiff?"توجد نسخة أخرى بسعر مختلف في المتجر، وعرضنا الأرخص.":"\u00a0"))+'</p>'+
     '<div class="foot"><div class="price-row"><span class="price num">'+fmt(priceOf(p))+' <span class="cur">ر.س</span></span>'+
     '<span class="store-name">في '+esc(storeName(p.store))+'</span></div>'+
     '<p class="ship">'+esc(availabilityShort(p))+(origPriceText(p)?' · <span class="orig-price">'+esc(origPriceText(p))+'</span>':"")+' · '+esc(shipNote(p.store))+'</p>'+
@@ -3680,6 +3777,10 @@ function init(){
   });
   $("versusGrid").addEventListener("click",e=>{
     if(e.target.closest("a.buy"))return;
+    const more=e.target.closest("[data-vs-more]");
+    if(more){const card=more.closest(".vs-card");const open=card.classList.toggle("offers-open");
+      more.setAttribute("aria-expanded",String(open));
+      more.textContent=open?"إخفاء باقي المتاجر":"قارن باقي المتاجر ("+more.getAttribute("data-vs-more")+")";return;}
     const btn=e.target.closest("[data-match-detail]");if(!btn)return;
     openMatchDetail(state.matches[Number(btn.getAttribute("data-match-detail"))]);
   });
