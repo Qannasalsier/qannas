@@ -47,7 +47,7 @@
   "variant_conflict": 9
  },
  "daily": {
-  "updated_at": "2026-12-18T16:11:47.531850+00:00",
+  "updated_at": "2026-12-18T16:16:52.035249+00:00",
   "stores": {
    "extra": {
     "requests": 4,
@@ -105,14 +105,14 @@
    },
    "aliexpress": {
     "requests": 1,
-    "items": 0,
+    "items": 48,
     "errors": [],
     "diagnostics": [
      {
       "keywords": "gaming headset",
-      "resp_code": 402,
-      "resp_msg": "TrackingId input parameter error",
-      "request_id": "0bb4a9a517976103069358330"
+      "resp_code": 200,
+      "resp_msg": "Call succeeds",
+      "request_id": "2140c5a217976106104091642"
      }
     ]
    }
@@ -130,9 +130,80 @@
   "total_products": 1023,
   "confirmed_matches": 191,
   "aliexpress_preview": {
-   "count": 0,
+   "count": 48,
    "merged": false,
-   "sample": []
+   "sample": [
+    {
+     "title": "حزام يد قابل للتعديل للهاتف والكاميرا، حبل USB، حزام يدوي لأجهزة Wii U وPSV وPSP وPS4 وSwitch وGBC وMP3 وأجهزة التحكم بالألعاب.",
+     "price": 0.12,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZD2ArL3zMkQOAje5s3miJHvUfuB02ZX3qlhV6Q3Lyim1eItTHJayltvkHJpUtHiDZBgaVvawfoaayZ28Jewh8STCIO642GWKADplyw6hOFnFM7xROVOu200JAO53fsS5uwTaOeLmYolfFj9lSj59CMk1WluclaPLCzoD6YDZ4VWXq52A4M5vdfyn506z6P7GaLu6SZiKhp5kGcoRRnu14oheFSkFESgjUkuIRJ9rlzs7eyxbVU0UinvV9Z0VmO9RXZidA6QrHYL91kQFcvd4HqENx6h2G11WUKs18qUlOv6cQvEi6FUtT9bcc9RmEcN7eQBDcYBKXepwZRc4n8IL2Ggd9dYISEjLzdWaE1MRDlXKm0ivbLGVaDTzmoOdOJd6xUv8Y2fi0g0SUHEIjvhHsYjIeWusbL3CsjYOkzJKevtNrDR7QHLJw2uf8fNPGDMdwRjrLvUdnUrMzZ2BKZSgz91ZjLfDJmIxsRiwv8Y70oZUGLRJI3EbjTNA134Sl6mdCzk24QKqgNpfCqSaJjOHGQhcr3eWyOpMClYMebNYAy76gK041bfSVUWqlCIE720QoDi2SAzhQyAsK6IsaX34JNkzqpFNgAODN2iKABU8RE1YNB38DKa8dd6mxa6DEchXaCZzzHxcQkos6MmtCY4ky496yH2R9VAk9ZDGa434kJYIuff6DNZ",
+     "rating": "95.1%"
+    },
+    {
+     "title": "حامل سماعات رأس عالمي لاصق، يمكن تثبيته على الحائط لتوفير المساحة، وخطاف لتعليق سماعات الرأس، ورف عرض للمكتب، مصمم خصيصًا لسماعات الرأس المستخدمة في الألعاب.",
+     "price": 0.71,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDgCCSclA42Uyjz5KmHdNRnSbgITfzT2WkllJOV9jJ3c3IMZ0kHGsMtx32H4rXYJRXjAXqz4y4S71KlNfPgn0VH6lWBlECt3UAfUgBfm1f9hH58hdDq4OT0WHQeeOIhuzzgozlIUT98oHouGnpoJT36BApmlFujF7iHUs8GANhaMPvMbJXCHutLS9zLRh9DdgIKp6r7P6e2xLkFyg6UPch2LRXIJpFPRfQ0YHCsQDfpiYyZFjL3qsWuk8x2ZcwGsAcPM7lcZGcg3a8ISZ2HC2BsPtwaCqUkN6egwsz2y25xIf5k2hIPrsdkZgsNRD6UNV4cd0UuVoCvQ8wAMH1pXUzXqGmOUZyeQaL96b8BTEZk8OeYhxagGrtj1UgHUqZa34Kglutmz2BCDeI56Rh72loOKPUvQ7ceJsVqMek4bmhDE4piJK4Jys8324B3NqhAoWmgXZGKOt3OgvQ3FyE3xSFbNEwSWvbr8axj2X4OCuyuI0ZnwJ6aqQJONZBOvzi1pxXuW6UFvQT5G1N5NP8xQRawPbIxdri81tSUHkG2gIstTAdQ2PoQITgSpglt9E7yFgiH2asBdYecRNfOABcA6HHYZMuH3z6vuMTkFpufPf1Na8LZJe0lktlfzrLJ6apD06WCfkRuDof2PXbCBDLWYHPZLJoCFEKDnsYtLTjK2jCMdPMcazNZ",
+     "rating": null
+    },
+    {
+     "title": "سماعات رأس سلكية للألعاب، سماعة رياضية سلكية مع ميكروفون، مقبس 3.5 مم/منفذ Type-C، سماعات أذن داخلية، صوت ستيريو، مثالية للألعاب والموسيقى والمكالمات.",
+     "price": 0.72,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDf5VOPeFXfIxNyPNw1WASnr4rKRPSwVqCR8m4HqaijKzAGyblcpnhzrvRujrWFh4PckGfbkQBtA06PxKPJJemOFczKBuwoHzHkNNLz3WvBpgAh73mO8DR2uEAyigCZtzQKBB3WOLqa3y8jtKYMdBlIqFwy5yBC2sZhTzR8GEyS9oxHkntcRn832I0Swv3QePJuZ1l1SMAwpDvYa7ZNhFwYGf2bHEqM7GDPiinReOPgshZ3Xl22LxaGzmVREUNYhRIPOL1TkBtNHlRzu6xSjPiGimxtFGbb3LHEos15C3IuqeQPVk5KvKBc0VfE64uaRmEIieGWLsRnKDduz6SgGTYymgQO5NqRcTmFqECwq4ZD2ussjXvQFn5T6TalgkwtY5ibC05iMR4ntpVhyKueqeuoOLvVOk0JGttPMgm4oI42YeWQ2V0J4OIF6jay3vQHKxCYSXvhz8hw7vJrInBmHxd6mXZY3zjhFGse39jRmqDxLu76YuBRD27XwqF3d9O3zGP4q575KYC3A3zGISlho2LHpQYc4QuZmX5H0lHC9Tf0CqZUm72o4j2ed6C43pQ6smBJaxmiWGqDNvqqD9zKayXfsenYHskZJHoxhzqbpx0xHhNmcPapzGxlcwT4FZsB1qBwOFCmmo5434OMvCTNzhcjGMxe6jBX9Wgi8hbI9jBBZJHqFAFD",
+     "rating": null
+    },
+    {
+     "title": "سماعة رأس رياضية لاسلكية بتقنية البلوتوث 5.3، سماعة أذن لاسلكية بتوصيل الهواء مع خطاف للأذن للجري والقيادة والألعاب",
+     "price": 0.24,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDrlII3TAZf1LJrYqEgnvD9N8I9wWslwVWZfGYYsnEw5GR9kFRMgFyUnA1JRZkX60EZ07RykNXGjbg0xc5xMjaRBKv9Ml51buDHtM7g9JqRS2vfEvvPiAlpZVwOGopZf57qFhW0hZ5STNsmZMZT6TEdnySeT8x3Q7EOtQyaXG2MW8uzhjBQHOYhUOTwwA83XBlhnBsqAlrKs9e2RP5F2c5z53POPJnSfIP8atIBaBiYFx62dfEIfg5jRuxt5yA5wZX46BBVChUi2awxWBLpcdwqKVexov1gs84LUQ1Uede9JNxovMsZAwTmZsslH7DucIaRXcsASMnUvgrukbHuNAnpeO3othh5WhPXRDhpLIi05FNdW0abPI8JtasEjfuUTLqtVzl6eSF0ekBYHto7gFdspd5863qKAjdYIyFks84Sf2zBcdevryXAcECwpRsmp0D1Q7V7pRVkyJifYXghrYo0qKQnAc2jNGaMk4NXQeMiUTcXkEyqhzskapXKjr8AB1F1NkY6exU1WZN6P5IFQjDUAj2XkEFBx2vb5T0d3LOF0KSpFyrTwnSfxpvdTJwB5lnLwfAUjIZ2jutYauXq015NYLs8oVu7YovpCLGJ5zxpanJJPvOQKJWSpScBQfzgYPnVoknJwyVCCC6yE5s4vdX4KJB8zasbkrVBQfpOUAPMqcIkq0Wn",
+     "rating": null
+    },
+    {
+     "title": "1 قطعة العالمي 3.5 مللي متر السلكية سماعة الكمبيوتر لا ميكروفون سماعة الألعاب إلغاء الضوضاء الرياضة MP3 سماعة سلكية ستيريو",
+     "price": 0.48,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZD3U8w3l60tUV2KXNnZOCzziReshOKFL8MANVG80HM8Zud73ody0ktblaNNY2pWgLz8lnKyBPlHh9ETYIA4eFJlx8A7kYO1T9lfeiVgd7rojO1VBenYd2LelMoFBlVduYLBxOcrrUsbAKmlAuSZ94sLMm318E91Eat5aSdBlipvtUqoSMHtysbjwmMjEpZK1CZCed5cvDMuJQnPoJwydRKK605gdnbnz1fMlWyOJLN4L02GE3JLasQ1e2OBXoKOu9B9zu0eeFWC9NlbH1yCoE1F01dIZdJPgPti5ckqfIH5xFfNuKFp7byMYFgv9KqjpDJrIYkMiIxPoLecugnKoX1Pahrd9OjIe1oszyryKzJAAk3pZg2zkmbTcHwRVhcEgNytF9fc0OYmXNTWVUAqdTmGavi9hwY9lutlWKDqQavcQnFxj0Hs61Dzv29bGbB8OiFZ8xI9DTlGpzaEln0rx98iNNt3Hx3YVcNo9mSLSozF3fzQ168dKlWdaPzKF35S5ph8kqCgqoo3qDRKrMn3E4FAM4kzSH9cPVCAYuOqUThGHONeQzTMK9JuiFitSdjswDGF8VvBoF09BvcE3201dIYVE2dJ3IVHaWC7wOs67dvzpRCOnDUkIz8lErlneT9J7HAYjQRsoG2ws1s2ETh1lEPJ5TNyLhBzvpT8QnUnBgOcIygq4VF5",
+     "rating": "94.8%"
+    },
+    {
+     "title": "محول شحن وصوت مزدوج من نوع C، 2 في 1، مقسم USB C للألعاب، سماعة رأس للهاتف، شحن سريع، عالمي لأجهزة أندرويد",
+     "price": 0.43,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZeXsA7VKk716cj0KsP8JYK8OxSaJ4hEpCJJE5RieZFc5TXCmVDsgmYTfOYdjg6wtwnk54Czr03reV7TBymVIhJrlw8rPPqSBmkoOA479AmWoAbYz7stEDRpRdUHJR4lQxqofaBpfBIgcPqWeBa7zuaReF7TjttTSW8h6LIp8jYRKHVtDxM6S19rOURzNGu5pdI2zBE52sxxj9y9vtSPJjMZ3ONSPtpju89uDfzLZ1ws4iPZzDYWVSEJqdSqcbZQMtdTqGeWfCf1XwM735wuYb6DANScZMzZmvJ42z8bwLiGwpDq3Fr6WmPcxXByPrd784L29jtEixMBR6syj99wvyQrQ24cH7L1007PaSE4LABtK8K0IGKMGclK1x9ThMleSIry3NAcnzqOoLfu12WXIaQoOrmTYqf1ZplMYhKtJ1hWBszSpC9eH5HpUhstdydaTgVC6tNzvmqFjlogPlPU80R0Q1rLVxGZsjc67kLTQl9A5Xp0rNlx2Y3xfOlfj1zTyxy05fU24p7VvRx2KqeEb1sJikC5psT8PQzLItKlZFoDH8QkUUFD1qzxHIav73bCdMBXxjEcIOEjSBNowZumfRCImL40rXuyijl4tmCvQjpFVG15x8ASSTeiQZIRsqWVc7Su5MGn9cG7frZ5Q59eyCZuIXmUZbbamuiF51OckexQKpzzrMbh",
+     "rating": null
+    },
+    {
+     "title": "قطعة واحدة من كابل تقسيم الصوت 3.5 مم ذكر إلى مزدوج أنثى، بموصلات مطلية بالذهب، لتوصيل سماعات الألعاب والميكروفونات مع أجهزة الكمبيوتر واللابتوب",
+     "price": 0.35,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQHnl2NTZT2irGiLJ8yvqxtzoyvYxqLh0Yd0wxlFNVp6BeKo9enseeCFujI8lwxCXszhk93KIQkdlF9zuUnfNpgSdcoBcgKkugxBdz07jmpBYfrdawZgwU6fgGqdFIquBsw6GXLckci5DzDFpaXMYP1xQJ0JvIbFWI2Op9NzIvQpK5TpVpgWut23k4sptldz9NNUp3l5AG1WdktK9p2MLJoIv79j0HgR5kB6PPu8mHxrvT5FCensoCiuZLMmUw15oqn6JVF8bLLWxI4xx6qgqrRpvO6Qb42kOOtjM9foWG0x0Ljvz9xxuXl08Dg9jlX80zpQZaocet2xaGnE6kCDXTIx24ln6oHpn3GBa7tReLK4PZGqMrIuKMq2mJ24ZgoKWNs1WmZSxs8IPHGMfmjNLAqoY5l6Rq1l7kJzwti06NvjXsE6QbOanivNjveAG6ftll7OWbYwTa6XMrR1CD5ixxoqxUJucOxFPC8bxZI5y2mPHdiX6J2br5w8XyYvt5QfK71jDY8rTbZF4QcFRpMDgly6JgTDNW2OSi2ZiTEL3HzzeMsPmkcxuj8WxszsbbR7wluMCxnC8kygHNflDrJnLyNBVbYgnOkttWzEYTKsbXAb8jy5z3aciwTF7RCvIEChZXNDgRooQ0yqFGzN18zMEqq0heaKce9OQmKY0ID2RXlVubCVXzv",
+     "rating": null
+    },
+    {
+     "title": "100 قطعة من أغطية سماعات الرأس للاستعمال مرة واحدة، واقيات وسائد الأذن المصنوعة من القماش غير المحبوك، أغطية وسائد الأذن المقاومة للغبار والعرق، مصممة لسماعات الرأس المخصصة للألعاب.",
+     "price": 0.78,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZeFPe9Q9inkXn1MF5f6WVBxIhlQNOmEPVSmbqzfZNb3eljoTKCwuyutp2QOv3PekNAXUUqblHK9NQiKeH660G4hmvxx49Yr8087GLnVArRtFrbx8ZCBNrd9iGUTeyxQrcVINmcckxRKlUCf7V1q5s4TEwVIxHf0ophZieDPBCfuats7lWv1jXaYT5P6DTW17kivjvHgXohI6OTYLeCpkgEy2zSHB37FAvq5eT9CKkc9Ub3EgxWH5Qkxpg497ZUsI2ucF0Hp7Imeq4H7EcfqMljTTx8yQiQm2qsTemRxsEA6UASAlrhNOXDFPzyOHRFNzbCOxk4I5DGcSA0OvO0EOaDFo4dIDfZlgCOKFsqNS9GtX48x1rq2cnTPychrv4qSy22BrNKpgQUxw19U6rmLhE1XkGk3bVMtF73wSlU2Hkib0222v9ze2TFThcL9hZOyAnyrCxIMFCvur3enkVMVhQjbmyTcAyfWXtyx0GROcwG5xsbE7QctD27P8T5COaMl5l4W5d425pAanXPj89lVZOO52zFy7uNCHHqOSvrC9CWlIkIPQqAMFEySESSRR0fbzHqtAZiECEoJ8u9dJVzzXgl8dQpcaeDzSczBWPzsfU36mqLJ7hVIDuJvhdjDz1hYsbKxOSVFIZZO0qyEAVJQl6wJOnIY6RIjpqMq9Top9Fyaqhvne1Fd",
+     "rating": null
+    },
+    {
+     "title": "كابل مقسم صوتي 3.5 ملم، ذكر إلى أنثى، محول سماعة رأس وميكروفون، مناسب لأجهزة الكمبيوتر المحمولة وألعاب الكمبيوتر وسماعات الرأس.",
+     "price": 0.34,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZbK5u3dCHrWdPKqCnOjknTx1OIqTHE5rFTEuTC67mQsWV6XMma3vQVJ1ZKge1TWe3LZpk2EebX5k4HWkLqmkvoRGD6UkidsopXx46WfZnXORkjPGBKmLwWQkF2uFDfzF0veEwhbL8JvaJNZUHGwcGGGdmbTFmlswcov00Al3Op1g0mulpQ4yHpg50zvr469VQ160Cecpds1RSTxfCp0FMx4BUk8YyMv5WAXp6EeFg9v0dZ5mnByxyVFtQpEG81NxFB3BcYE682f1NjrPx8iEkCmlcSVLiDlGtzyn17o4c4TtROpcs0rvW6bS4E67kMXmPA7MVtAdZrIHKtUMD6zp7P9MYS0O602rxT7kYbzUd6LGAOcYGWpZG2F1iPp7SmETBa65JrUm6yoVrTX9xFdslQSj1TPa3jeesQnNR4uBzpbJhReFSsaaUci3ZEfz7fZnyYEQP8Nn5dKXP7BMfBT3Z8SVVuTKdfe91CDwKWEJhHEcAHIoPKF0M78l0tKZvDl47jeay0QMKZbhWjjibSzdRzJeAMi7sQRu474RWdvTFGMmhmgvJcOHw6uazSJQHzuEzifyqmEowNVFU3n2CcML38EBb4HRjhd9096DOFvzXO2VMZfMQCfZca8bqd4L8hyXYc9YIsmBgeVZrYrkKVW8vTZbYeTMay54t5dBqrrF3OZrN1yoPPH",
+     "rating": null
+    },
+    {
+     "title": "حامل سماعات رأس عالمي، مصنوع من البلاستيك اللاصق، يمكن تثبيته على الحائط أو أسفل المكتب، ويوفر دعامة لسماعات الرأس، ومناسب للاستخدام مع سماعات الألعاب.",
+     "price": 0.45,
+     "currency": "USD",
+     "url": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDuWDMuunXVamRI00eZ5kXLhfwkTqfpCF3rqL2bargT5fvYXMzv8bIDGttfhDHFMSpO5zhjGcB4dRq6ijwey1ciMaZeNBNtRUb2vvjIY6528hxby3IDyFw81erZdEtA4EXE7bt2e3yF83stLHOp7WLDaTvQ0GDlwqOhTyKgYeHTed5fiaC2BJI256YTQHbwKHtZRuvYwOTv8MQ0mAgxpaYE9WC34QnTvPOv1TiVg0R2QLSEHvxOJ4bMcsJdoGHBLOfemxZTCRxQErOSScsP6Pgz5Tu0vp32f4PMiWH0LUAQV0NQYeQJoU5IUrOMYVIcwypPWdo4THfVlndIDA6tjwIS76CzYDzC21rj6mMZhGX86Y1MAgFORtI5tEfDBJBynGQCBv8yJ8T0bKnYeFqdmBI7qCJRqFKeDJxolvnzizZ5acWzJvB3DGWKkZObeNPE0U6JvXoW3SaZCJ25p2XWfQ8N9RgFDGcYWtfirJXc7XVdV9hPckDGgNYgAKLSKInJ8nUxaV72fRnBNsZDbWVTdeoq6biXO7s1URNB3FEtQs5HNKNiVc33XW5BvKm4iLiKqljzdIIrJAnjQnyj4oYtVtmLjudCi6UVNk2iSwM02b7JeiW8GOkotzwDaPWtGfEqdD1hl7LvGZL2VlgzBlGSH6A2rDc1YTBmJ5gzkI2ukeV1gdyaE803",
+     "rating": null
+    }
+   ]
   }
  }
 }
