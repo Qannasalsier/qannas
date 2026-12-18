@@ -1896,6 +1896,65 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
 
 @media(max-width:640px){.card .price-row{height:34px;min-height:34px}}
 @media(max-width:380px){.cheap .match-open-btn{font-size:10px;letter-spacing:-.5px}}
+
+/* ===== ملاحظات محمد 2026-12-18: بطاقات متساوية، مربع سعر مزخرف، صفحة نصائح ===== */
+/* 7) خطوات الترويسة: الكلمة وشرحها منفصلان لا متصلان */
+.mast-step{gap:7px}
+.mast-step small{margin-inline-start:7px;padding-inline-start:7px;border-inline-start:1.5px solid var(--hair)}
+@media(max-width:640px){.mast-step small{display:none}}
+/* 5) أقوى الصيدات: مربعا السعر بزوايا ناعمة ولمسات هوية */
+.duel .side{border-radius:16px;background:linear-gradient(180deg,#FFFDF6,#FBF6E9);box-shadow:0 6px 16px rgba(29,31,26,.07),inset 0 0 0 1px rgba(255,255,255,.7)}
+.duel .side.win{border-radius:16px;background:linear-gradient(180deg,#EFF7E9,#E2F0D8);box-shadow:0 8px 20px rgba(31,107,58,.14),inset 0 0 0 1px rgba(255,255,255,.8)}
+.duel .side::after{content:"";position:absolute;inset-inline:14px;bottom:7px;height:3px;border-radius:999px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55}
+.duel .side.win::after{background:linear-gradient(90deg,transparent,var(--green),transparent);opacity:.6}
+.duel .vs-badge{box-shadow:0 4px 10px rgba(29,31,26,.14)}
+/* 2) بطاقات متساوية تمامًا: شارة فوق الصورة، صفوف ثابتة، زر العروض بجانب الشراء */
+.card{position:relative}
+.card .badges{position:absolute;top:8px;inset-inline-start:8px;z-index:3;height:auto;min-height:0;padding:0;pointer-events:none;grid-column:auto;grid-row:auto}
+.card .badge.match{display:none}
+.card .body{gap:4px}
+.card .title-btn{display:block;height:calc(15px*1.55*2)}
+.card .title{height:calc(15px*1.55*2);min-height:0}
+.card .model-line{height:calc(13.5px*1.5);line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .meta{height:calc(13px*1.6);min-height:0;line-height:1.6;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+.card .match-note{height:calc(13px*1.55);line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.card .price-row,.card .ship{grid-column:1/-1}
+.card .price-row{height:36px;min-height:36px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.card .store-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .match-slot,.card .foot-btns{display:contents}
+.card .match-open-btn,.card .foot-btns .buy,.card .foot-btns .cmp-btn,.card .foot-btns .fav-btn{height:46px;min-height:46px;margin:0;width:100%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card:not(.has-match) .foot-btns .buy{grid-column:1/-1}
+.card.has-match .foot-btns .buy{grid-column:auto}
+@media(max-width:640px){
+  .card .title-btn{height:calc(13.5px*1.45*2)}
+  .card .title{height:calc(13.5px*1.45*2)}
+  .card .model-line{height:calc(12px*1.45);line-height:1.45}
+  .card .meta{height:calc(12px*1.45);line-height:1.45}
+  .card .match-note{display:none}
+  .card .price-row{height:34px;min-height:34px}
+  .card .match-open-btn,.card .foot-btns .buy,.card .foot-btns .cmp-btn,.card .foot-btns .fav-btn{height:42px;min-height:42px}
+}
+/* 3) خصوصية قصيرة جدًا في القائمة والتذييل فقط */
+.drawer-privacy{margin-top:8px;font-size:12px;color:var(--ink-2);font-weight:600}
+.drawer-privacy-btn{border:none;background:none;padding:0;color:var(--green);font:inherit;font-weight:800;text-decoration:underline;cursor:pointer}
+.colophon-privacy{margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink-2);font-weight:600}
+/* 6) صفحة نصائح قبل الشراء */
+.tips-page{padding-bottom:10px}
+.tips-hero{border:2px solid var(--ink);border-radius:18px;background:linear-gradient(180deg,#FFFDF6,var(--paper-2));box-shadow:var(--shadow);padding:26px 28px;margin:18px 0 22px}
+.tips-hero h1{font-family:Amiri,serif;font-size:clamp(32px,5vw,52px);line-height:1.3;margin:4px 0 8px}
+.tips-hero p{color:var(--ink-2);font-size:16px;line-height:1.85;max-width:760px}
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;align-items:stretch}
+.tip-card{border:2px solid var(--ink);border-radius:16px;background:var(--card);box-shadow:4px 4px 0 rgba(29,31,26,.8);padding:20px}
+.tip-ico{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);background:var(--gold-bg);margin-bottom:12px}
+.tip-ico svg{width:27px;height:27px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tip-card h2{font-size:19px;line-height:1.5;margin:0 0 8px}
+.tip-card p{color:var(--ink-2);font-size:14.5px;line-height:1.85;margin:0}
+@media(max-width:640px){
+  .tips-hero{padding:18px 16px;margin-top:12px}
+  .tips-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .tip-card{padding:16px}
+}
 </style>
 </head>
 <body>
@@ -1927,7 +1986,7 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
       <div class="mast-side">
         <div class="mast-seal-box" aria-label="ختم صيدة على الأرخص">
           <img class="q-seal mast-seal" src="qannas-seal.png" width="440" height="440" alt="ختم صيدة" fetchpriority="high" decoding="async">
-          <p class="seal-line">نختم <b>«صيدة»</b> على أرخص عرض فقط</p>
+          
         </div>
       </div>
     </div>
@@ -1938,7 +1997,7 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
       <a href="#browse-sec">تصفح المنتجات</a>
       <a href="#saved-sec">مفضلتي ومراقبة الأسعار</a>
       <a href="#how-sec">كيف يعمل قنّاص؟</a>
-      <a href="#tips-sec">نصائح قبل الشراء</a>
+      <a href="#/tips" data-tips-link>نصائح قبل الشراء</a>
     </nav>
   </div>
 </header>
@@ -1987,9 +2046,10 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
       <h3>اعرف قبل ما تشتري</h3>
       <div class="drawer-know">
         <a class="drawer-link" href="#how-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">؟</span><span class="d-txt">كيف يعمل قنّاص؟</span></a>
-        <a class="drawer-link gold" href="#tips-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">💡</span><span class="d-txt">نصائح الشراء</span></a>
+        <a class="drawer-link gold" href="#/tips" data-tips-link><span class="d-ico" aria-hidden="true">💡</span><span class="d-txt">نصائح الشراء</span></a>
       </div>
-      <p class="drawer-note">ختم «صيدة» على أرخص عرض مؤكد فقط. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وبعض روابط الشراء أفلييت دون زيادة عليك.</p>
+      <p class="drawer-note drawer-privacy">مفضلتك وبحثك على جهازك فقط. <button type="button" class="drawer-privacy-btn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button></p>
+      <p class="drawer-note">الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وبعض روابط الشراء أفلييت دون زيادة عليك.</p>
     </div>
   </nav>
 </aside>
@@ -2005,7 +2065,7 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
 
   <section id="versus-sec" aria-labelledby="vs-h">
     <div class="sec-head"><span class="kicker">مقارنات مؤكدة</span><h2 id="vs-h">نفس المنتج بأرخص سعر</h2></div>
-    <p class="sec-sub" id="vsIntro">منتجات تأكدنا أنها المنتج نفسه بالموديل واللون والإصدار، مرتبة من أكبر فرق سعر، وصيدات اليوم الخمس أعلاه أقواها فلا نكررها هنا. ختم «صيدة» على العرض الأرخص في كل مقارنة.</p>
+    <p class="sec-sub" id="vsIntro">منتجات تأكدنا أنها المنتج نفسه بالموديل واللون والإصدار، مرتبة من أكبر فرق سعر، وصيدات اليوم الخمس أعلاه أقواها فلا نكررها هنا.</p>
     <div class="versus-grid" id="versusGrid">
       <div class="skel" aria-hidden="true"><div class="bar tall"></div><div class="bar w60"></div><div class="bar w40"></div></div>
       <div class="skel" aria-hidden="true"><div class="bar tall"></div><div class="bar w60"></div><div class="bar w40"></div></div>
@@ -2077,21 +2137,14 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
 
 
   <section id="saved-sec" aria-labelledby="saved-h">
-    <div class="sec-head"><span class="kicker">على جهازك فقط</span><h2 id="saved-h">مفضلتي ومراقبة الأسعار</h2></div>
-    <p class="sec-sub">احفظ منتجًا بالنجمة وحدّد سعرًا مستهدفًا. لا نرسل إشعارات ولا نحفظ بياناتك عندنا؛ عند رجوعك للموقع نقارن السعر الحالي بالسعر عند الحفظ وبهدفك، فتعرف إن انخفض أو وصل لهدفك.</p>
-    <div class="privacy-box" aria-label="خصوصية بياناتك على هذا الجهاز">
-      <p><b>خصوصيتك:</b> مفضلتك وأسعارك المستهدفة وآخر عمليات بحثك تُحفظ في متصفح هذا الجهاز فقط، ولا تُرسل إلينا ولا توجد مزامنة بين الأجهزة. من يستخدم نفس المتصفح وملف التعريف نفسه على هذا الجهاز يستطيع رؤيتها، ومسح بيانات المتصفح يمسحها نهائيًا. صور المنتجات وخطوط الموقع تُحمّل من جهات خارجية قد ترى عنوان IP ومتصفحك وتوقيت زيارتك، دون مفضلتك أو سجل بحثك، ورابط الشراء ينقلك لمتجر له سياسته الخاصة.</p>
-      <div class="privacy-actions">
-        <button type="button" id="recentToggleBtn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button>
-        <button type="button" class="danger" data-clear-local="1">مسح كل بياناتي المحلية</button>
-      </div>
-    </div>
+    <div class="sec-head"><span class="kicker">راقب أسعارك</span><h2 id="saved-h">مفضلتي ومراقبة الأسعار</h2></div>
+    <p class="sec-sub">احفظ منتجًا بالنجمة وحدّد سعرًا مستهدفًا. لا نرسل إشعارات؛ عند رجوعك للموقع نقارن السعر الحالي بالسعر عند الحفظ وبهدفك، فتعرف إن انخفض أو وصل لهدفك.</p>
     <div class="saved-grid" id="savedGrid"></div>
   </section>
 
   <section id="how-sec" aria-labelledby="how-h">
     <div class="sec-head"><span class="kicker">الشفافية أولًا</span><h2 id="how-h">كيف يعمل قنّاص؟</h2></div>
-    <p class="sec-sub">لا نختم «صيدة» على أي سعر منخفض لمجرد أنه منخفض؛ الختم للأرخص فقط بعد التحقق أن العروض للمنتج نفسه.</p>
+    <p class="sec-sub">لا نرشّح أي سعر منخفض لمجرد أنه منخفض؛ الترشيح للأرخص فقط بعد التحقق أن العروض للمنتج نفسه.</p>
     <div class="how-grid">
       <article class="how-card"><h3>1. نطابق المنتج نفسه</h3><ul>
         <li>نقارن الموديل واللون والإصدار والسعة والاتصال متى ظهرت في بيانات المتجر.</li>
@@ -2133,7 +2186,7 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
       <div class="cat-hero-txt">
         <p class="kicker">صفحة فئة في قنّاص</p>
         <h1 id="catTitle" tabindex="-1">فئة</h1>
-        <p class="cat-hero-sub" id="catHeroSub">كل منتجات هذه الفئة، والمقارنات المؤكدة لنفس المنتج والموديل عليها ختم «صيدة» على أرخص عرض. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد.</p>
+        <p class="cat-hero-sub" id="catHeroSub">كل منتجات هذه الفئة، والمقارنات المؤكدة لنفس المنتج والموديل. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد.</p>
       </div>
       <img class="q-seal cat-hero-seal" src="qannas-seal.png" width="440" height="440" alt="ختم صيدة على أرخص عرض" decoding="async">
     </div>
@@ -2191,6 +2244,33 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
   </section>
 </main>
 
+<main class="wrap tips-page" id="tipsMain" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل">
+    <a href="#/" data-crumb-home>الرئيسية</a>
+    <span class="sep" aria-hidden="true">←</span>
+    <span aria-current="page">نصائح قبل الشراء</span>
+  </nav>
+  <div class="tips-hero">
+    <p class="kicker">اعرف قبل ما تشتري</p>
+    <h1 id="tipsTitle" tabindex="-1">نصائح قبل الشراء</h1>
+    <p>دقائق من التحقق قبل الدفع توفّر عليك فرق سعر، ورسومًا مفاجئة، وطلب إرجاع طويل. هذه أهم ما تراجعه في أي منتج قيمنق.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" id="tipsShareBtn">شارك رابط النصائح</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="tips-grid">
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="3"/></svg></span><h2>طابق الموديل واللون والإصدار</h2><p>تشابه الاسم لا يكفي. قارن رقم الموديل واللون والسعة ونوع الاتصال (سلكي/لاسلكي) وإصدار المنصة، فاختلاف واحد منها يعني منتجًا مختلفًا وسعرًا مختلفًا.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h13v8H3zM16 11h3l2 3v2h-5z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><h2>احسب السعر الواصل</h2><p>سعر المنتج وحده لا يحسم. أضف الشحن، وانتبه لما هو مكتوب بجانب كل عرض: شامل الضريبة وقبل الشحن، أو قبل الضريبة السعودية والجمارك في العروض العابرة للحدود.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h2>انتبه للشراء من خارج السعودية</h2><p>قد تضاف رسوم استيراد وجمارك وضريبة عند الدفع أو الاستلام، وقد يطول الشحن. قارن التكلفة النهائية كاملة بسعر المتجر المحلي قبل أن تنخدع بسعر المنتج وحده.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1-1 6"/><path d="M3 4v5h5"/></svg></span><h2>راجع الإرجاع والضمان</h2><p>سياسات الإرجاع والضمان تختلف حسب المتجر والمنتج والبائع. تأكد من مدة الإرجاع وحالة المنتج المطلوبة ومن يتحمل شحن الإرجاع، وهل الضمان محلي أم دولي.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.8 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"/></svg></span><h2>الأرخص لا يعني الأفضل</h2><p>قارن المواصفات والتقييم وعدد المراجعات مع السعر. منتج أرخص ببطارية أضعف أو خامة أردأ قد يكلّفك استبدالًا أسرع من فرق السعر الذي وفّرته.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 15c4-6 8 2 12-4l4 3"/><path d="M16 8h4v4"/></svg></span><h2>تأكد من السعر قبل الدفع</h2><p>الأسعار والتوفر يتغيران بسرعة، والعروض تنتهي. السعر المعتمد دائمًا هو سعر المتجر في صفحة الشراء لحظة إتمام الطلب، فراجعه قبل تأكيد الدفع.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="m8.5 12 2.5 2.5L15.5 9"/></svg></span><h2>تحقق من البائع نفسه</h2><p>في المتاجر الكبيرة قد يبيع بائعون خارجيون نفس المنتج. راجع تقييم البائع وعدد مبيعاته وبلد الشحن، ولا تعتمد على اسم المتجر وحده.</p></article>
+    <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7c0-2 10-2 10 1 0 4-10 2-10 6 0 3 10 3 10 1"/></svg></span><h2>لا تنخدع بسعر الشطب</h2><p>السعر قبل الخصم قد يكون مبالغًا فيه أصلًا. قارن السعر النهائي بأسعار نفس المنتج في متاجر أخرى، لا بنسبة الخصم المعلنة.</p></article>
+  </div>
+</main>
+
 <footer>
   <div class="wrap">
     <div class="cols">
@@ -2201,10 +2281,11 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
       </div>
       <div class="fcol">
         <p><b>إفصاح:</b> بعض روابط الشراء في هذا الموقع روابط تسويق بالعمولة (أفلييت)؛ قد نحصل على عمولة من المتجر عند الشراء عبرها دون أي تكلفة إضافية عليك، ولا يؤثر ذلك على ترتيب الأسعار المعروضة.</p>
-        <p>أسعار كازا سوق معروضة بالريال السعودي كما يعرضها المتجر عند تغيير العملة، وهي قبل الشحن والضريبة السعودية والجمارك. الأسعار في الموقع مقرّبة لأقرب ريال دون هلل، والترتيب وحساب الفرق من السعر الدقيق عند المتجر.</p>
+        <p>الأسعار في الموقع مقرّبة لأقرب ريال دون هلل، والترتيب وحساب الفرق من السعر الدقيق عند المتجر.</p>
         <p>الأسعار والتوفر قد يتغيران في أي وقت؛ السعر المعتمد هو سعر المتجر عند إتمام الشراء.</p>
       </div>
     </div>
+    <p class="colophon-privacy">مفضلتك وبحثك على جهازك فقط. <button type="button" class="drawer-privacy-btn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button></p>
     <p class="colophon">قنّاص — يصيد أرخص سعر · الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد</p>
   </div>
 </footer>
@@ -2222,7 +2303,7 @@ section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
 <div class="modal-bg" id="modalBg">
   <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <h3 id="modalTitle">مقارنة المنتجات</h3>
-    <p class="m-sub">هذه منتجات مختلفة اخترتها بنفسك، فلا يوجد ختم «صيدة» بينها. الأرخص لا يعني الأفضل؛ قارن المواصفات والتقييم والشحن قبل الشراء. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد.</p>
+    <p class="m-sub">هذه منتجات مختلفة اخترتها بنفسك. الأرخص لا يعني الأفضل؛ قارن المواصفات والتقييم والشحن قبل الشراء. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد.</p>
     <div class="cmp-grid" id="cmpGrid"></div>
     <button class="btn dark modal-close" id="closeCompare" type="button">إغلاق المقارنة</button>
   </div>
@@ -2754,7 +2835,7 @@ function offerHtml(o,i,offers,sourceKey){
     '<span class="o-store">'+esc(store)+' · '+esc(availabilityShort(o))+(isSource?'<span class="o-src">العرض الذي ضغطته</span>':'')+'</span>'+
     '<span class="o-price num">'+fmt(priceOf(o))+' <span class="cur">ر.س</span></span>'+
     buyBtn(o,"اشترِ")+
-    '<span class="o-note"><span class="o-diff">'+(i===0?'الأرخص — عليه ختم «صيدة»':'أغلى من الأرخص بـ <span class="num">'+fmtDiff(diff)+'</span> ر.س')+'</span>'+(origPriceText(o)?' · <span class="orig-price">'+esc(origPriceText(o))+'</span> قبل التحويل':"")+' · '+esc(shipNote(o.store,o.currency))+'</span></div>';
+    '<span class="o-note"><span class="o-diff">'+(i===0?'الأرخص':'أغلى من الأرخص بـ <span class="num">'+fmtDiff(diff)+'</span> ر.س')+'</span>'+(origPriceText(o)?' · <span class="orig-price">'+esc(origPriceText(o))+'</span> قبل التحويل':"")+' · '+esc(shipNote(o.store,o.currency))+'</span></div>';
 }
 function matchCard(m,idx){
   const offers=[...m.offers].sort((a,b)=>priceOf(a)-priceOf(b));
@@ -2777,7 +2858,7 @@ function matchCard(m,idx){
 function renderMatches(){
   const grid=$("versusGrid");
   const leadCount=leadMatches().length;
-  $("vsIntro").innerHTML="عندنا <b>"+fmt(state.matches.length)+"</b> مقارنة مؤكدة لنفس المنتج والموديل من أصل <b>"+fmt(state.products.length)+"</b> منتج مرصود، مرتبة من أكبر فرق سعر، وصيدات اليوم الخمس أعلاه أقواها فلا نكررها هنا. ختم «صيدة» على العرض الأرخص في كل مقارنة.";
+  $("vsIntro").innerHTML="عندنا <b>"+fmt(state.matches.length)+"</b> مقارنة مؤكدة لنفس المنتج والموديل من أصل <b>"+fmt(state.products.length)+"</b> منتج مرصود، مرتبة من أكبر فرق سعر، وصيدات اليوم الخمس أعلاه أقواها فلا نكررها هنا.";
   if(!state.matches.length){grid.innerHTML='<div class="empty"><p class="big">لا مقارنات مؤكدة اليوم</p><p>لم نطابق أي منتج بين المتاجر بثقة كافية اليوم، ولن نخترع مقارنة.</p></div>';$("vsMoreWrap").hidden=true;return;}
   grid.innerHTML=state.matches.slice(leadCount,leadCount+state.vsShown).map((m,i)=>matchCard(m,leadCount+i+1)).join("");
   const wrap=$("vsMoreWrap"),btn=$("vsMoreBtn");
@@ -2901,10 +2982,11 @@ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function lsRemove(k){try{localStorage.removeItem(k);}catch(e){}}
 function recentOff(){return lsGet(LS_RECENT_OFF,false)===true;}
 function renderPrivacyControls(){
-  const b=$("recentToggleBtn");if(!b)return;
   const off=recentOff();
-  b.setAttribute("aria-pressed",String(off));
-  b.textContent=off?"حفظ سجل البحث متوقف — اضغط للتشغيل":"إيقاف حفظ سجل البحث";
+  document.querySelectorAll("[data-recent-toggle]").forEach(b=>{
+    b.setAttribute("aria-pressed",String(off));
+    b.textContent=off?"تشغيل حفظ سجل البحث":"إيقاف حفظ سجل البحث";
+  });
 }
 function clearLocalData(){
   if(!window.confirm("سيُمسح من هذا المتصفح: المفضلة والأسعار المستهدفة وسجل البحث وسلة المقارنة والبحث الحالي من العنوان. يبقى اختيار إيقاف سجل البحث فقط إن كنت فعّلته، ولا تستطيع الصفحة مسح سجل تصفح المتصفح نفسه. متابعة؟"))return;
@@ -3269,6 +3351,7 @@ function parseHashRoute(hash){
     if(cat)return {view:"category",cat,params:new URLSearchParams(m[2]||"")};
     return {view:"home"};
   }
+  if(hash==="#/tips")return {view:"tips"};
   if(hash==="#/"||hash===""||hash==="#")return {view:"home"};
   return null; /* رابط قسم داخل الرئيسية مثل #browse-sec */
 }
@@ -3280,7 +3363,7 @@ function replaceCurrent(url){
 }
 function saveScrolls(){
   if(state.view==="home")lastHomeScroll=window.scrollY||0;
-  else lastPageScroll=window.scrollY||0;
+  else if(state.view==="category")lastPageScroll=window.scrollY||0;
 }
 function scrollToY(y){
   y=Math.max(0,Math.round(y||0));
@@ -3291,15 +3374,17 @@ function scrollToY(y){
 }
 function showView(view){
   state.view=view;
-  const isCat=view==="category";
-  $("masthead").hidden=isCat;
-  $("main").hidden=isCat;
+  const isCat=view==="category",isTips=view==="tips";
+  $("masthead").hidden=isCat||isTips;
+  $("main").hidden=isCat||isTips;
   $("categoryMain").hidden=!isCat;
-  $("skipLink").setAttribute("href",isCat?"#categoryMain":"#main");
+  $("tipsMain").hidden=!isTips;
+  $("skipLink").setAttribute("href",isCat?"#categoryMain":isTips?"#tipsMain":"#main");
   const top=$("topSearchInput");
   top.value=isCat?state.page.query:state.query;
   top.placeholder=isCat?("ابحث داخل "+catName(state.page.cat)+"…"):(window.innerWidth<=640?"ابحث عن منتج…":"ابحث عن سماعة، ماوس، شاشة…");
   if(isCat){updateSeo(state.page.cat,true);renderCategoryPage();}
+  else if(isTips){document.title="نصائح قبل الشراء — قنّاص";}
   else updateSeo(state.cat);
 }
 function navigateCategory(cat,opts){
@@ -3322,6 +3407,21 @@ function navigateCategory(cat,opts){
   showView("category");
   window.scrollTo(0,0);
   const t=$("catTitle");if(t)t.focus({preventScroll:true});
+}
+function navigateTips(opts){
+  opts=opts||{};
+  closeDrawer(false);
+  if(state.view==="tips"&&!opts.force){window.scrollTo({top:0,behavior:"smooth"});return;}
+  saveScrolls();
+  if(!opts.skipSave)replaceCurrent();
+  const entry={v:1,view:"tips",home:homeSnap(),page:pageSnap(),overlay:null,scroll:0};
+  try{
+    if(opts.replace)history.replaceState(entry,"",location.pathname+"#/tips");
+    else history.pushState(entry,"",location.pathname+"#/tips");
+  }catch(e){}
+  showView("tips");
+  window.scrollTo(0,0);
+  const t=$("tipsTitle");if(t)t.focus({preventScroll:true});
 }
 function homeUrl(section){
   const u=new URL(location.href);u.search="";
@@ -3397,6 +3497,12 @@ function applyEntry(entry){
      $("drawer").contains(document.activeElement))$("menuBtn").focus();
   if(!entry||entry.v!==1){
     const route=parseHashRoute();
+    if(route&&route.view==="tips"){
+      showView("tips");
+      try{history.replaceState({v:1,view:"tips",home:homeSnap(),page:pageSnap(),overlay:null,scroll:0},"",location.pathname+"#/tips");}catch(e){}
+      scrollToY(0);
+      return;
+    }
     if(route&&route.view==="category"){
       state.page=pageFromParams(route.cat,route.params);
       showView("category");
@@ -3651,7 +3757,7 @@ function openMatchDetail(m,sourceProduct,opts){
     '</div>'+
     '<p class="sec-sub" style="margin-top:14px">كل العروض مرتبة من الأرخص إلى الأغلى:</p>'+
     '<div class="match-detail-offers">'+offers.map((o,i)=>offerHtml(o,i,offers,sourceKey)).join("")+'</div>'+
-    '<p class="sec-sub" style="margin-top:14px">ختم «صيدة» على أرخص عرض. الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وروابط الشراء قد تكون أفلييت دون زيادة عليك.</p>'+
+    '<p class="sec-sub" style="margin-top:14px">الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وروابط الشراء قد تكون أفلييت دون زيادة عليك.</p>'+
     '<div class="detail-btns">'+shareBtn(cheap,"شارك أرخص عرض")+(windowReturnCat?'<button class="btn" type="button" data-window-back="1">عودة لكل '+esc(catName(windowReturnCat))+'</button>':"")+
     '<button class="btn dark" type="button" data-window-close="1">إغلاق</button></div></div></div>';
   showWindow();
@@ -3969,6 +4075,13 @@ function init(){
   $("catPriceRange").addEventListener("change",e=>{state.page.priceRange=e.target.value;categoryChanged(true);});
   $("catResetFilters").addEventListener("click",resetCategoryFilters);
   $("catShareBtn").addEventListener("click",shareCategory);
+  $("tipsShareBtn").addEventListener("click",async()=>{
+    const url=location.origin+location.pathname+"#/tips";
+    try{
+      if(navigator.share){await navigator.share({title:"نصائح قبل الشراء — قنّاص",url});return;}
+      await navigator.clipboard.writeText(url);toast("نسخنا رابط النصائح");
+    }catch(e){}
+  });
   $("catMoreBtn").addEventListener("click",()=>{
     const busyBtn=$("catMoreBtn");
     if(!Motion.guard(busyBtn,620))return; /* ضغطة واحدة = دفعة واحدة */
@@ -4056,6 +4169,11 @@ function init(){
       showView(entry.view);
       return;
     }
+    if(route&&route.view==="tips"){
+      showView("tips");
+      try{history.replaceState({v:1,view:"tips",home:homeSnap(),page:pageSnap(),overlay:null,scroll:0},"",location.pathname+"#/tips");}catch(e){}
+      return;
+    }
     if(route&&route.view==="category"){
       /* رابط قديم ?q= مع فئة: لا ينتقل بحثه لحالة الرئيسية فيعود للعنوان عند الرجوع لها */
       state.query="";state.cat="";state.sort="featured";
@@ -4078,6 +4196,10 @@ function init(){
   addEventListener("hashchange",()=>{
     if(location.hash===ignoreHash){ignoreHash="";return;}
     const route=parseHashRoute();
+    if(route&&route.view==="tips"){
+      if(state.view!=="tips")navigateTips({replace:true,skipSave:true});
+      return;
+    }
     if(route&&route.view==="category"){
       if(state.view==="category"&&state.page.cat===route.cat){
         state.page=pageFromParams(route.cat,route.params);
@@ -4085,7 +4207,7 @@ function init(){
       }else navigateCategory(route.cat,{page:pageFromParams(route.cat,route.params),replace:true,skipSave:true});
       return;
     }
-    if(state.view==="category"){
+    if(state.view==="category"||state.view==="tips"){
       const id=homeHashParams().section;
       if(id&&document.getElementById(id)&&id!=="categoryMain")navigateHome({section:id,replace:true,skipSave:true});
       else navigateHome({replace:true,skipSave:true});
@@ -4108,6 +4230,8 @@ function init(){
     },350);
   },{passive:true});
   document.addEventListener("click",e=>{
+    const tipsLink=e.target.closest("a[data-tips-link]");
+    if(tipsLink){e.preventDefault();navigateTips();return;}
     const catLink=e.target.closest("a[data-cat-link]");
     if(catLink){
       e.preventDefault();
@@ -4115,7 +4239,7 @@ function init(){
       return;
     }
     const crumbHome=e.target.closest("a[data-crumb-home]");
-    if(crumbHome&&state.view==="category"){
+    if(crumbHome&&(state.view==="category"||state.view==="tips")){
       e.preventDefault();
       navigateHome({});
       return;
@@ -4129,7 +4253,7 @@ function init(){
       window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
       return;
     }
-    if(state.view==="category"&&id&&id!=="categoryMain"&&document.getElementById(id)){
+    if((state.view==="category"||state.view==="tips")&&id&&id!=="categoryMain"&&id!=="tipsMain"&&document.getElementById(id)){
       e.preventDefault();
       navigateHome(id==="main"?{scroll:0}:{section:id});
       return;
