@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from connectors import aliexpress_api, noon_admitad
+from connectors import aliexpress_api, cazasouq, noon_admitad
 from connectors.base import parse_jsonld_product
+from matching import amazon_affiliate_url, build_matches, pair_score
 
 HTML = """<html><head><script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":"Test Headset",
@@ -46,7 +47,37 @@ def test_noon_idle_without_env():
     assert items == [] and "not set" in report["errors"][0]
 
 
+def test_matching_strict():
+    a = {"store": "amazon", "category": "gaming headset", "price": 198,
+         "title": "SteelSeries Arctis Nova 1 Multi-System Gaming Headset",
+         "url": "https://www.amazon.sa/dp/X"}
+    b = {"store": "la3eb", "category": "gaming headset", "price": 309,
+         "title": "SteelSeries Arctis Nova 1 Gaming Headset | Wired | Black",
+         "url": "https://la3eb.com/en-sa/x"}
+    assert pair_score(a, b)
+    pro = dict(b, title="SteelSeries Arctis Nova Pro Gaming Headset")
+    assert pair_score(a, pro) is None  # Nova 1 != Nova Pro
+    matches = build_matches([a, b])
+    assert len(matches) == 1 and matches[0]["cheaper_store"] == "amazon"
+    assert "tag=qannasalsier-21" in matches[0]["offers"][0]["url"]
+    assert amazon_affiliate_url("https://www.amazon.sa/dp/X?tag=old-21").endswith("tag=qannasalsier-21")
+
+
+def test_cazasouq_sar_display_price():
+    row = {"name_en": "Astro A50", "slug": "astro-a50", "price": 119.0,
+           "discount_price": None, "stock_quantity": 0,
+           "reserved_quantity": 0, "stock_unlimited": False,
+           "preorder_enabled": False, "sku": "X1",
+           "brands": {"name_en": "Astro"},
+           "product_images": [{"url": "https://img/x.webp",
+                               "is_primary": True, "sort_order": 0}]}
+    it = cazasouq.row_to_item(row, {"url": "https://www.cazasouq.com/product/astro-a50",
+                                    "category": "gaming headset"}, 10.0, 1.0, 2)
+    assert it["price"] == 1190.0 and it["currency"] == "SAR"
+    assert it["availability"] == "out_of_stock"
+
+
 if __name__ == "__main__":
     test_jsonld(); test_noon_feed()
-    test_aliexpress_signing_and_idle(); test_noon_idle_without_env()
+    test_aliexpress_signing_and_idle(); test_noon_idle_without_env(); test_matching_strict(); test_cazasouq_sar_display_price()
     print("all offline tests passed")

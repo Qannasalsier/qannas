@@ -32,15 +32,18 @@ class PoliteFetcher:
         self._last_request_at = 0.0
         self.requests = 0
 
-    def fetch(self, url):
+    def fetch(self, url, headers=None):
         wait = self.delay - (time.monotonic() - self._last_request_at)
         if self._last_request_at and wait > 0:
             time.sleep(wait)
-        req = urllib.request.Request(url, headers={
+        hdrs = {
             "User-Agent": USER_AGENT,
             "Accept-Language": "ar-SA,ar;q=0.9,en;q=0.8",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        })
+        }
+        if headers:
+            hdrs.update(headers)
+        req = urllib.request.Request(url, headers=hdrs)
         self._last_request_at = time.monotonic()
         self.requests += 1
         try:
