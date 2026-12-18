@@ -20,6 +20,26 @@ MIN_DELAY_SECONDS = 3.0
 STOP_STATUSES = {403, 429}
 CAPTCHA_MARKERS = ("captcha", "are you a robot", "verify you are human",
                    "Enter the characters you see below")
+MAX_RESPONSE_BYTES = 25 * 1024 * 1024  # سقف حجم الرد: حماية من ردود ضخمة تستنزف الذاكرة
+
+
+def fetch_bytes_https(url, headers=None, timeout=40, data=None,
+                      max_bytes=MAX_RESPONSE_BYTES):
+    """جلب آمن: https فقط (قبل التحويل وبعده) وحجم رد محدود.
+
+    يرجع (status, body_bytes). أي رابط غير مشفر أو رد أكبر من السقف يُرفض.
+    """
+    if not str(url or "").lower().startswith("https://"):
+        raise ValueError(f"refusing non-https URL: {str(url)[:80]}")
+    req = urllib.request.Request(url, headers=headers or {}, data=data)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        final_url = resp.geturl() or ""
+        if not final_url.lower().startswith("https://"):
+            raise ValueError(f"redirect to non-https URL refused: {final_url[:80]}")
+        body = resp.read(max_bytes + 1)
+        if len(body) > max_bytes:
+            raise ValueError(f"response larger than {max_bytes} bytes refused: {url[:80]}")
+        return resp.status, body
 
 
 class BlockedError(RuntimeError):
@@ -32,21 +52,22 @@ class PoliteFetcher:
         self._last_request_at = 0.0
         self.requests = 0
 
-    def fetch(self, url):
+    def fetch(self, url, headers=None):
         wait = self.delay - (time.monotonic() - self._last_request_at)
         if self._last_request_at and wait > 0:
             time.sleep(wait)
-        req = urllib.request.Request(url, headers={
+        hdrs = {
             "User-Agent": USER_AGENT,
             "Accept-Language": "ar-SA,ar;q=0.9,en;q=0.8",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        })
+        }
+        if headers:
+            hdrs.update(headers)
         self._last_request_at = time.monotonic()
         self.requests += 1
         try:
-            with urllib.request.urlopen(req, timeout=40) as resp:
-                status = resp.status
-                body = resp.read().decode("utf-8", "replace")
+            status, raw = fetch_bytes_https(url, headers=hdrs, timeout=40)
+            body = raw.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code in STOP_STATUSES:
                 raise BlockedError(f"HTTP {e.code} from {url} — stopping this store") from e
@@ -110,8 +131,12 @@ def parse_jsonld_product(html_text, url, store, category=None):
             "availability": ("in_stock" if "InStock" in availability
                              else "out_of_stock" if "OutOfStock" in availability
                              else availability or None),
+            # MPN حقل مستقل إضافة لاحتياط SKU القديم (لا كسر للتوافق)
             "sku": node.get("sku") or node.get("mpn"),
-            "gtin": node.get("gtin13") or node.get("gtin") or node.get("gtin12"),
+            "mpn": node.get("mpn"),
+            "gtin": (node.get("gtin13") or node.get("gtin")
+                     or node.get("gtin12") or node.get("gtin14")
+                     or node.get("gtin8")),
             "url": url,
             "image": image,
             "rating": None,

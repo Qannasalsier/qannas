@@ -1,0 +1,10 @@
+# أسرار وملفات محلية — لا تدخل المستودع أبدًا
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+__pycache__/
+*.pyc
+.DS_Store

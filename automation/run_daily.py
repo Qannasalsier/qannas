@@ -45,8 +45,16 @@ def collect_all():
     return results
 
 
+# شمول ضريبة السعودية مدقق لكل متجر (2026-12-18): المحلي شامل،
+# والعابر للحدود (Microless/كازا سوق/علي إكسبريس) غير شامل.
+TAX_INCLUDED = {"amazon": True, "la3eb": True, "kanaa": True,
+                "extra": True, "infiniarc": True, "feeh": True,
+                "noon": True, "microless": False, "cazasouq": False,
+                "aliexpress": False, "sharafdg": None}
+
+
 def enrich(products):
-    """معرف أفلييت أمازون + سعر بالريال لكل منتج."""
+    """معرف أفلييت أمازون + سعر بالريال + شمول الضريبة لكل منتج."""
     for p in products:
         if p.get("store") == "amazon":
             p["url"] = amazon_affiliate_url(p.get("url"))
@@ -55,18 +63,18 @@ def enrich(products):
             p["price_sar"] = ps
         if not p.get("currency"):
             p["currency"] = "SAR"
+        p["tax_included"] = TAX_INCLUDED.get(p.get("store"))
     return products
 
 
 def merge(new_items, reports):
-    # الأساس هو products.json في الجذر (الذي تقرأه الصفحة الحية: 1023 منتجًا
-    # و191 مقارنة مدققة يدويًا)، لا نسخة collector القديمة (786/10).
-    # الدمج تحديث فقط: لا حذف لمنتجات لم تشملها عيّنة اليوم، ولا إعادة
-    # حساب للمقارنات (إعادة الحساب الآلي تخفضها 191 -> 108)؛ تُحدَّث
-    # أسعار عروض المقارنات القائمة بمفتاح (store, url) وتبقى بنيتها.
-    base_path = ROOT_PRODUCTS_JSON if ROOT_PRODUCTS_JSON.exists() else PRODUCTS_JSON
-    data = json.loads(base_path.read_text(encoding="utf-8"))
+    data = json.loads(PRODUCTS_JSON.read_text(encoding="utf-8"))
     products = data.get("products", [])
+    refreshed = {r["store"] for r in reports if r.get("items")}
+    new_keys = {(it["store"], it["url"]) for it in new_items}
+    products = [p for p in products
+                if p.get("store") not in refreshed
+                or (p.get("store"), p.get("url")) in new_keys]
     index = {(p.get("store"), p.get("url")): i for i, p in enumerate(products)}
     added = updated = 0
     seen_sku = {(p.get("store"), str(p.get("sku"))) for p in products if p.get("sku")}
@@ -85,23 +93,7 @@ def merge(new_items, reports):
                 seen_sku.add(sku_key)
             added += 1
     enrich(products)
-    by_key = {(p.get("store"), p.get("url")): p for p in products}
-    matches_v2 = []
-    for match in data.get("matches_v2", []):
-        offers = []
-        for offer in match.get("offers", []):
-            fresh = by_key.get((offer.get("store"), offer.get("url")))
-            if fresh:
-                offer = {**offer, **{k: fresh[k] for k in
-                         ("price", "currency", "price_sar", "availability",
-                          "title", "image", "rating", "reviews")
-                         if k in fresh}}
-            offers.append(offer)
-        offers.sort(key=lambda o: o.get("price_sar") or o.get("price") or 0)
-        if len(offers) >= 2:
-            matches_v2.append({**match, "offers": offers})
-    if not matches_v2:  # لا مقارنات قائمة أصلًا: ابنِ آليًا كحل أخير
-        matches_v2 = build_matches(products)
+    matches_v2 = build_matches(products)
     now = datetime.now(timezone.utc).isoformat()
     data["products"] = products
     data["matches_v2"] = matches_v2

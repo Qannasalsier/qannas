@@ -5,8 +5,8 @@
 درجة تشابه >= 0.65، ورفض تعارض رقم الموديل وHz والحجم واللون الصريح
 وكلمات الإصدار (lite/ultra/mini/pro/max/plus/elite/edge) ونسبة سعر > 2.2.
 اللون غير المذكور في أحد الطرفين ليس تعارضًا، بل حالة غير مؤكدة.
-سعر كازا سوق بالدينار البحريني يُحوَّل بسعر صرف ثابت معلن (ربط الدينار
-بالدولار: 1 BHD = 9.97 SAR تقريبًا) مع بقاء تنبيه الشحن/الضريبة.
+سعر كازا سوق يصل بالريال كما يعرضه المتجر؛ تحويل BHD هنا مسار سقوط
+احتياطي فقط عند تعذر API كازا سوق، مع إفصاح تحويل في الواجهة.
 """
 import re
 from collections import defaultdict
@@ -317,6 +317,7 @@ def build_matches(products):
                 "reviews": p.get("reviews"),
                 "availability": p.get("availability"),
                 "price_note": p.get("price_note"),
+                "tax_included": p.get("tax_included"),
             })
         cheapest, priciest = offers[0], offers[-1]
         scores = [s for (i, j), s in edge_scores.items()
