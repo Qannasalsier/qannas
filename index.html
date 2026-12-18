@@ -10,17 +10,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="color-scheme" content="light">
 <title>قنّاص — يصيد أرخص سعر | مقارنة أسعار القيمنق في السعودية</title>
-<meta name="description" content="قنّاص يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع مقارنات مؤكدة لنفس المنتج والموديل. الأسعار قبل الشحن والضريبة.">
+<meta name="description" content="قنّاص يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق في السعودية، مع مقارنات مؤكدة لنفس المنتج والموديل. الأسعار قبل الشحن والضريبة.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="قنّاص — يصيد أرخص سعر">
-<meta property="og:description" content="قارن أسعار القيمنق بين 8 متاجر في السعودية، وشاهد نفس المنتج بأرخص سعر. الأسعار قبل الشحن والضريبة.">
+<meta property="og:description" content="قارن أسعار القيمنق في السعودية، وشاهد نفس المنتج بأرخص سعر. الأسعار قبل الشحن والضريبة.">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="قنّاص">
 <meta property="og:url" content="https://qannas.alsier.workers.dev/">
 <meta property="og:image" content="https://qannas.alsier.workers.dev/qannas-seal.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="قنّاص — يصيد أرخص سعر">
-<meta name="twitter:description" content="قارن أسعار القيمنق بين 8 متاجر في السعودية، وشاهد نفس المنتج بأرخص سعر. الأسعار قبل الشحن والضريبة.">
+<meta name="twitter:description" content="قارن أسعار القيمنق في السعودية، وشاهد نفس المنتج بأرخص سعر. الأسعار قبل الشحن والضريبة.">
 <meta name="twitter:image" content="https://qannas.alsier.workers.dev/qannas-seal.png">
 <meta name="theme-color" content="#1D1F1A">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -34,7 +34,7 @@
 <link rel="icon" type="image/png" href="qannas-seal.png">
 <link rel="apple-touch-icon" href="qannas-seal.png">
 <link rel="preload" as="image" href="qannas-seal.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"قنّاص","alternateName":"Qannas","url":"https://qannas.alsier.workers.dev/","inLanguage":"ar-SA","description":"مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع ختم صيدة على أرخص عرض مؤكد لنفس المنتج والموديل واللون.","potentialAction":{"@type":"SearchAction","target":"https://qannas.alsier.workers.dev/#browse-sec?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"قنّاص","alternateName":"Qannas","url":"https://qannas.alsier.workers.dev/","inLanguage":"ar-SA","description":"مقارنة أسعار منتجات القيمنق في السعودية، مع ختم صيدة على أرخص عرض مؤكد لنفس المنتج والموديل واللون.","potentialAction":{"@type":"SearchAction","target":"https://qannas.alsier.workers.dev/#browse-sec?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف يعمل قنّاص؟","acceptedAnswer":{"@type":"Answer","text":"نطابق نفس المنتج والموديل واللون والإصدار بين المتاجر، ونختم صيدة على أرخص عرض مؤكد فقط."}},{"@type":"Question","name":"هل الأسعار تشمل الشحن والضريبة؟","acceptedAnswer":{"@type":"Answer","text":"الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك، والسعر المعتمد هو سعر المتجر عند الشراء."}}]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
 <style>
@@ -1722,6 +1722,60 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .badges{grid-column:2;grid-row:1}
   .card .body{grid-column:2;grid-row:2}
 }
+
+/* ===== إصلاحات عامة 2026-12-18: قائمة مختصرة وقياسات طبيعية ===== */
+.drawer{height:100dvh;max-height:100dvh}
+.drawer-head{padding:10px 14px 8px;gap:9px}
+.drawer-head img.q-seal{width:42px;height:42px}
+.drawer-head .d-name{font-size:27px;line-height:1.05}
+.drawer-head .d-slogan{font-size:12px;margin-top:0}
+.drawer-close{width:42px;height:42px}
+.drawer-body{overflow-y:auto;overflow-x:hidden;padding:10px 14px 12px;display:flex;flex-direction:column;gap:12px}
+.drawer-sec{margin-top:0}
+.drawer-sec>h3{font-size:12px;margin-bottom:6px}
+.drawer-shortcuts,.drawer-know{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.drawer-grid{grid-template-columns:repeat(3,1fr);gap:7px}
+.drawer-link{min-height:44px;margin-bottom:0;padding:7px 9px;border-radius:12px;font-size:13.5px;gap:7px;line-height:1.35}
+.drawer-link .d-ico{width:29px;height:29px;font-size:15px}
+.drawer-grid .drawer-link{flex-direction:column;justify-content:center;text-align:center;min-height:54px;padding:6px 4px;font-size:12.5px;gap:3px}
+.drawer-grid .d-ico{width:26px;height:26px}
+.drawer-grid .d-txt{text-align:center}
+.drawer-link .d-count{display:none}
+.drawer-note{margin-top:8px;padding:8px 10px;font-size:12px;line-height:1.55;border-radius:12px}
+@media(max-height:560px){
+  .drawer-head{padding:7px 12px 6px}.drawer-head img.q-seal{width:34px;height:34px}.drawer-head .d-name{font-size:23px}
+  .drawer-body{gap:8px;padding:8px 12px 9px}.drawer-link{min-height:38px}.drawer-grid .drawer-link{min-height:46px}
+  .drawer-note{display:none}
+}
+/* لا تمدد رأسي: البطاقة بارتفاع محتواها فقط في كل الشاشات */
+section:not(#lead-sec){content-visibility:visible;contain-intrinsic-size:none}
+.grid,.window-grid,.versus-grid,.cheap-grid{align-items:start}
+.cat-rail{align-items:flex-start}
+.card,.vs-card,.cheap{height:auto;align-self:start}
+.card .body{flex:none}
+.card .foot{margin-top:8px}
+.card .title{height:auto}
+.card .model-line,.card .meta,.card .match-note{height:auto;min-height:0}
+.card .match-slot,.cheap .match-slot{height:auto;min-height:0}
+.card .match-slot:empty,.cheap .match-slot:empty{display:none}
+.cheap .c-name,.cheap .c-store{min-height:0}
+.cheap .c-price{margin-top:8px}
+.vs-actions{margin-top:8px}
+@media(min-width:641px){
+  .card .ph{height:142px;padding:12px}.card .ph img{max-height:116px}
+  .badges{height:auto;min-height:0;padding-top:9px}.badges:empty{display:none}
+  .card .body{padding:7px 14px 13px;gap:4px}.card .title{min-height:0}
+  .card .match-note{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card .price{font-size:25px}.foot-btns .buy{min-height:44px}.foot-btns .cmp-btn,.foot-btns .fav-btn{min-height:42px}
+}
+@media(max-width:640px){
+  .drawer{width:min(330px,92vw)}
+  .card{grid-template-rows:auto auto;height:auto;align-self:start}
+  .card .ph{grid-row:1/3;height:auto;min-height:0;align-self:stretch}
+  .card .body{align-self:start}
+  .card .foot{margin-top:6px}
+  .cat-rail>.card{height:auto;align-self:flex-start}
+}
 </style>
 </head>
 <body>
@@ -1739,7 +1793,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   <div class="mast-panel">
     <div class="mast-main">
       <div class="mast-side">
-        <p class="mast-intro">نقارن أسعار القيمنق بين <b>8 متاجر</b>، ونطابق نفس المنتج والموديل واللون بينها حتى تختار الأرخص بثقة.</p>
+        <p class="mast-intro">نقارن أسعار القيمنق، ونطابق نفس المنتج والموديل واللون بينها حتى تختار الأرخص بثقة.</p>
         <div class="mast-steps" aria-label="كيف يعمل قنّاص">
           <span class="mast-step"><span class="n" aria-hidden="true">1</span><span>ابحث<small>بالعربي أو الإنجليزي</small></span></span>
           <span class="mast-step"><span class="n" aria-hidden="true">2</span><span>قارن<small>نفس المنتج بين المتاجر</small></span></span>
@@ -1798,42 +1852,26 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   </div>
   <nav class="drawer-body" aria-label="قائمة قنّاص">
     <div class="drawer-sec">
-      <h3>الصيدات</h3>
-      <a class="drawer-link hot" href="#lead-sec" data-drawer-nav>
-        <span class="d-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 1v6M12 17v6M1 12h6M17 12h6"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></span>
-        <span class="d-txt">صيدات اليوم<small id="drawerLeadNote">أقوى خمس صيدات مؤكدة اليوم</small></span><span class="d-go" aria-hidden="true">←</span></a>
-      <a class="drawer-link" href="#versus-sec" data-drawer-nav>
-        <span class="d-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M5 21h14M12 6H5m7 0h7M5 6l-2.5 6a3.6 3.6 0 0 0 5 0L5 6zm14 0l-2.5 6a3.6 3.6 0 0 0 5 0L19 6z"/></svg></span>
-        <span class="d-txt">المقارنات المؤكدة<small>نفس المنتج والموديل بين المتاجر</small></span>
-        <span class="d-count num" id="drawerMatchCount">…</span></a>
-      <a class="drawer-link gold" href="#cheap-sec" data-drawer-nav>
-        <span class="d-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/></svg></span>
-        <span class="d-txt">أرخص كل فئة<small>أقل سعر متاح من علامة معروفة</small></span><span class="d-go" aria-hidden="true">←</span></a>
+      <h3>اختصارات</h3>
+      <div class="drawer-shortcuts">
+        <a class="drawer-link hot" href="#lead-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">◎</span><span class="d-txt">صيدات اليوم</span></a>
+        <a class="drawer-link" href="#versus-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">⚖</span><span class="d-txt">المقارنات المؤكدة</span></a>
+        <a class="drawer-link gold" href="#cheap-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">⌖</span><span class="d-txt">أرخص كل فئة</span></a>
+        <a class="drawer-link" href="#saved-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">★</span><span class="d-txt">مفضلتي ومراقبة الأسعار</span></a>
+      </div>
     </div>
-    <div class="drawer-sec"><h3>صيداتي</h3><a class="drawer-link" href="#saved-sec" data-drawer-nav><span class="d-ico">★</span><span class="d-txt">مفضلتي ومراقبة الأسعار<small>محفوظة على هذا الجهاز فقط</small></span><span class="d-count num" id="drawerSavedCount">0</span></a></div>
     <div class="drawer-sec">
       <h3>الفئات</h3>
       <div class="drawer-grid" id="drawerCats"></div>
     </div>
     <div class="drawer-sec">
-      <h3>ماركات مميزة</h3>
-      <div class="brand-row" id="drawerBrands"></div>
-    </div>
-    <div class="drawer-sec">
-      <h3>متاجرنا الثمانية</h3>
-      <div class="store-row" id="drawerStores"></div>
-      <p class="drawer-note" style="margin-top:10px">هذه مصادر أسعارنا للمعلومات فقط، وليست فلترًا للمنتجات. اضغط أي متجر لتعرف كيف نجمع منه.</p>
-    </div>
-    <div class="drawer-sec">
       <h3>اعرف قبل ما تشتري</h3>
-      <a class="drawer-link" href="#how-sec" data-drawer-nav>
-        <span class="d-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
-        <span class="d-txt">كيف يعمل قنّاص؟<small>المطابقة والختم والشفافية</small></span><span class="d-go" aria-hidden="true">←</span></a>
-      <a class="drawer-link gold" href="#tips-sec" data-drawer-nav>
-        <span class="d-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1.1 2.1h-4.8c-.1-.9-.4-1.6-1.1-2.1A6 6 0 0 1 12 3z"/></svg></span>
-        <span class="d-txt">نصائح الشراء<small>الموديل والشحن والضمان قبل الدفع</small></span><span class="d-go" aria-hidden="true">←</span></a>
+      <div class="drawer-know">
+        <a class="drawer-link" href="#how-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">؟</span><span class="d-txt">كيف يعمل قنّاص؟</span></a>
+        <a class="drawer-link gold" href="#tips-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">💡</span><span class="d-txt">نصائح الشراء</span></a>
+      </div>
+      <p class="drawer-note">ختم «صيدة» على أرخص عرض مؤكد فقط. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك، وبعض روابط الشراء أفلييت دون زيادة عليك.</p>
     </div>
-    <p class="drawer-note">ختم «صيدة» على أرخص عرض فقط بعد التأكد أن العروض للمنتج نفسه. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك، وبعض روابط الشراء أفلييت دون زيادة عليك.</p>
   </nav>
 </aside>
 
@@ -1861,7 +1899,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
   <section id="cheap-sec" aria-labelledby="cheap-h">
     <div class="sec-head"><span class="kicker">أقل سعر متاح</span><h2 id="cheap-h">أرخص كل فئة</h2></div>
-    <p class="sec-sub">أرخص منتج متاح من علامة معروفة في كل فئة من المتاجر الثمانية، دون المنتجات النافدة والملحقات والأطقم ومنتجات الأطفال والمكتب والعناوين العامة بلا علامة. الأرخص لا يعني الأفضل دائمًا، فتأكد من المواصفات قبل الشراء.</p>
+    <p class="sec-sub">أرخص منتج متاح من علامة معروفة في كل فئة، دون المنتجات النافدة والملحقات والأطقم ومنتجات الأطفال والمكتب والعناوين العامة بلا علامة. الأرخص لا يعني الأفضل دائمًا، فتأكد من المواصفات قبل الشراء.</p>
     <div class="cheap-grid" id="cheapGrid">
       <div class="skel" aria-hidden="true"><div class="bar tall"></div><div class="bar w60"></div></div>
       <div class="skel" aria-hidden="true"><div class="bar tall"></div><div class="bar w60"></div></div>
@@ -1941,8 +1979,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
         <li>نستبعد المقارنة المشكوك فيها بدل تخمينها، حتى لو قلّ عدد المقارنات.</li>
         <li>المنتج بلا مقارنة مؤكدة يبقى في التصفح بسعره من متجر واحد.</li></ul></article>
       <article class="how-card"><h3>2. نجمع من المتاجر مباشرة</h3>
-        <p>مصادرنا الحالية ثمانية متاجر، وتُحدَّث الأسعار دوريًا من بياناتها. وقت آخر تحديث ظاهر بجانب صيدات اليوم وفي التذييل.</p>
-        <div class="store-list" aria-label="مصادر الأسعار"><span>أمازون السعودية</span><span>لاعب</span><span>كانا</span><span>ميكروليس</span><span>إنفيني آرك</span><span>فيه</span><span>إكسترا</span><span>كازا سوق</span></div></article>
+        <p>تُحدَّث الأسعار دوريًا من بيانات المتاجر مباشرة. وقت آخر تحديث ظاهر بجانب صيدات اليوم وفي التذييل.</p></article>
       <article class="how-card"><h3>3. تختار وتتحقق قبل الدفع</h3><ul>
         <li>الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك، وقد تضاف رسوم استيراد.</li>
         <li>الإرجاع والضمان يختلفان حسب المتجر والمنتج؛ تحقق منهما في صفحة الشراء قبل الدفع.</li>
@@ -1977,7 +2014,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
       <div class="cat-hero-txt">
         <p class="kicker">صفحة فئة في قنّاص</p>
         <h1 id="catTitle" tabindex="-1">فئة</h1>
-        <p class="cat-hero-sub" id="catHeroSub">كل منتجات هذه الفئة من متاجرنا الثمانية، والمقارنات المؤكدة لنفس المنتج والموديل عليها ختم «صيدة» على أرخص عرض. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك.</p>
+        <p class="cat-hero-sub" id="catHeroSub">كل منتجات هذه الفئة، والمقارنات المؤكدة لنفس المنتج والموديل عليها ختم «صيدة» على أرخص عرض. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك.</p>
       </div>
       <img class="q-seal cat-hero-seal" src="qannas-seal.png" width="440" height="440" alt="ختم صيدة على أرخص عرض" decoding="async">
     </div>
@@ -2040,7 +2077,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     <div class="cols">
       <div class="fcol">
         <p class="fname">قنّاص</p>
-        <p>يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية.</p>
+        <p>يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق في السعودية.</p>
         <p id="updatedLine">آخر تحديث للأسعار: جارٍ التحميل…</p>
       </div>
       <div class="fcol">
@@ -2603,7 +2640,7 @@ function matchCard(m,idx){
   const barPct=Number.isFinite(pct)&&pct>0?Math.min(100,Math.max(6,pct)):6;
   return '<article class="vs-card">'+(idx?'<span class="vs-rank">مقارنة '+fmt(idx)+'</span>':"")+
     '<div class="vs-top" data-match-detail="'+(idx-1)+'" title="شاهد كل العروض مرتبة من الأرخص"><div class="ph vs-img">'+imgHtml(cheap,m.name)+'</div>'+
-    '<div class="vs-head"><p class="vs-cat">'+esc(catName(m.category))+' · '+fmt(offers.length)+' متاجر</p>'+
+    '<div class="vs-head"><p class="vs-cat">'+esc(catName(m.category))+'</p>'+
     '<h3 class="vs-name">'+esc(m.name)+'</h3>'+
     '<p class="vs-model"'+(model?"":' aria-hidden="true"')+'>'+esc(model||"\u00a0")+'</p></div></div>'+
     '<p class="vs-diff"><span>توفّر <span class="num">'+fmt(m.saving_sar)+'</span> ر.س عن الأغلى</span>'+
@@ -2611,7 +2648,7 @@ function matchCard(m,idx){
     '<div class="save-bar" aria-hidden="true"><i style="width:'+barPct+'%"></i></div>'+
     offers.map((o,i)=>offerHtml(o,i,offers)).join("")+
     '<p class="vs-foot">نفس المنتج والموديل واللون في كل عرض. الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك.</p>'+
-    '<div class="vs-actions">'+(offers.length>1?'<button class="btn vs-more-btn" type="button" data-vs-more="'+fmt(offers.length-1)+'" aria-expanded="false">قارن باقي المتاجر ('+fmt(offers.length-1)+')</button>':"")+'<button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض وقارن الأسعار</button></div></article>';
+    '<div class="vs-actions">'+(offers.length>1?'<button class="btn vs-more-btn" type="button" data-vs-more="1" aria-expanded="false">قارن باقي المتاجر</button>':"")+'<button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض وقارن الأسعار</button></div></article>';
 }
 function renderMatches(){
   const grid=$("versusGrid");
@@ -3477,7 +3514,7 @@ function openMatchDetail(m,sourceProduct,opts){
   const pct=priceOf(expensive)>0?saving/priceOf(expensive)*100:0;
   const sourceKey=sourceProduct?productKey(sourceProduct):"";
   $("windowTitle").textContent="تفاصيل المقارنة";
-  $("windowCount").textContent=catName(m.category)+" · "+fmt(offers.length)+" متاجر · نفس المنتج والموديل واللون";
+  $("windowCount").textContent=catName(m.category)+" · نفس المنتج والموديل واللون";
   $("windowBody").innerHTML='<div class="detail-wrap">'+
     '<div class="detail-img">'+imgHtml(cheap,m.name)+'</div>'+
     '<div class="detail-info"><p class="kicker">'+esc(catName(m.category))+'</p><h4>'+esc(m.name)+'</h4>'+
@@ -3514,34 +3551,12 @@ const CAT_ICONS={
   "all":'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'
 };
 const catIcon=c=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(CAT_ICONS[c]||CAT_ICONS.all)+'</svg>';
-const DRAWER_BRANDS=[
-  {label:"Razer ريزر",q:"Razer"},{label:"Logitech لوجيتك",q:"Logitech"},
-  {label:"SteelSeries",q:"SteelSeries"},{label:"HyperX",q:"HyperX"},
-  {label:"ASUS",q:"ASUS"},{label:"Sony سوني",q:"Sony"},
-  {label:"Redragon",q:"Redragon"},{label:"LG",q:"LG"},
-  {label:"Corsair",q:"Corsair"},{label:"Turtle Beach",q:"Turtle Beach"},
-  {label:"Mad Catz",q:"Mad Catz"},{label:"Glorious",q:"Glorious"}
-];
 let drawerLastFocus=null;
 function renderDrawer(){
-  const mc=$("drawerMatchCount");if(mc)mc.textContent=fmt(state.matches.length);
-  const lead=$("drawerLeadNote");
-  if(lead)lead.textContent=state.matches.length
-    ?"أكبر فرق اليوم: وفّر "+fmt(state.matches[0].saving_sar)+" ر.س"
-    :"أكبر فرق سعر مؤكد اليوم";
   const cats=$("drawerCats");
   if(cats)cats.innerHTML=
-    '<a class="drawer-link" href="#browse-sec" data-drawer-all="1"><span class="d-ico">'+catIcon("all")+'</span><span class="d-txt">كل المنتجات</span><span class="d-count num">'+fmt(state.products.length)+'</span></a>'+
-    CAT_ORDER.map(c=>'<a class="drawer-link" href="#/category/'+catSlug(c)+'" data-cat-link="'+esc(c)+'"><span class="d-ico">'+catIcon(c)+'</span><span class="d-txt">'+esc(catName(c))+'</span><span class="d-count num">'+fmt(state.products.filter(p=>p.category===c).length)+'</span></a>').join("");
-  const brands=$("drawerBrands");
-  if(brands){
-    const counted=DRAWER_BRANDS.map(b=>({b,n:state.products.filter(p=>String(p.title||"").toLowerCase().includes(b.q.toLowerCase())).length}))
-      .filter(x=>x.n>0).sort((a,b)=>b.n-a.n).slice(0,8);
-    brands.innerHTML=counted.map(x=>'<button class="brand-btn" type="button" data-drawer-brand="'+esc(x.b.q)+'">'+esc(x.b.label)+' <span class="n num">'+fmt(x.n)+'</span></button>').join("");
-  }
-  const stores=$("drawerStores");
-  if(stores)stores.innerHTML=Object.keys(STORES).map(k=>
-    '<a class="store-link" href="#how-sec" data-drawer-nav><span>'+esc(STORES[k])+'</span><span class="n num">'+fmt(state.products.filter(p=>p.store===k).length)+' منتج</span></a>').join("");
+    '<a class="drawer-link" href="#browse-sec" data-drawer-all="1"><span class="d-ico">'+catIcon("all")+'</span><span class="d-txt">كل المنتجات</span></a>'+
+    CAT_ORDER.map(c=>'<a class="drawer-link" href="#/category/'+catSlug(c)+'" data-cat-link="'+esc(c)+'"><span class="d-ico">'+catIcon(c)+'</span><span class="d-txt">'+esc(catName(c))+'</span></a>').join("");
 }
 function drawerIsOpen(){return $("drawer").classList.contains("open");}
 function openDrawer(opts){
@@ -3637,8 +3652,8 @@ function updateSeo(cat,isPage){
   const base="https://qannas.alsier.workers.dev/";
   const name=cat?catName(cat):"";
   document.title=cat?"أرخص "+name+" قيمنق في السعودية — قنّاص":"قنّاص — يصيد أرخص سعر | مقارنة أسعار القيمنق في السعودية";
-  const desc=cat?"قارن أسعار "+name+" القيمنق بين 8 متاجر في السعودية، وشاهد المقارنات المؤكدة وختم صيدة على أرخص عرض. الأسعار قبل الشحن والضريبة."
-    :"قنّاص يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع مقارنات مؤكدة لنفس المنتج والموديل. الأسعار قبل الشحن والضريبة.";
+  const desc=cat?"قارن أسعار "+name+" القيمنق في السعودية، وشاهد المقارنات المؤكدة وختم صيدة على أرخص عرض. الأسعار قبل الشحن والضريبة."
+    :"قنّاص يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق في السعودية، مع مقارنات مؤكدة لنفس المنتج والموديل. الأسعار قبل الشحن والضريبة.";
   const meta=document.querySelector('meta[name="description"]');if(meta)meta.setAttribute("content",desc);
   const og=document.querySelector('meta[property="og:title"]');if(og)og.setAttribute("content",document.title);
   const ogd=document.querySelector('meta[property="og:description"]');if(ogd)ogd.setAttribute("content",desc);
@@ -3780,7 +3795,7 @@ function init(){
     const more=e.target.closest("[data-vs-more]");
     if(more){const card=more.closest(".vs-card");const open=card.classList.toggle("offers-open");
       more.setAttribute("aria-expanded",String(open));
-      more.textContent=open?"إخفاء باقي المتاجر":"قارن باقي المتاجر ("+more.getAttribute("data-vs-more")+")";return;}
+      more.textContent=open?"إخفاء باقي المتاجر":"قارن باقي المتاجر";return;}
     const btn=e.target.closest("[data-match-detail]");if(!btn)return;
     openMatchDetail(state.matches[Number(btn.getAttribute("data-match-detail"))]);
   });
