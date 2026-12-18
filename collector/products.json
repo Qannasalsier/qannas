@@ -8618,9 +8618,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:44.840996+00:00",
+   "fetched_at": "2026-12-18T16:05:50.669175+00:00",
    "price_sar": 86.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "microless",
@@ -9275,9 +9276,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:31.997296+00:00",
+   "fetched_at": "2026-12-18T16:05:39.236074+00:00",
    "price_sar": 249.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "infiniarc",
@@ -9560,9 +9562,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:35.015789+00:00",
+   "fetched_at": "2026-12-18T16:05:42.019856+00:00",
    "price_sar": 549.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "infiniarc",
@@ -9845,9 +9848,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:36.740556+00:00",
+   "fetched_at": "2026-12-18T16:05:43.992358+00:00",
    "price_sar": 378.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "feeh",
@@ -10510,9 +10514,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:40.312409+00:00",
+   "fetched_at": "2026-12-18T16:05:47.267780+00:00",
    "price_sar": 173.91,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "extra",
@@ -11270,9 +11275,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:12.702163+00:00",
+   "fetched_at": "2026-12-18T16:05:24.236564+00:00",
    "price_sar": 310.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "981-000757"
   },
   {
    "store": "extra",
@@ -11289,9 +11295,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:15.176357+00:00",
+   "fetched_at": "2026-12-18T16:05:25.965613+00:00",
    "price_sar": 349.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "981-000770"
   },
   {
    "store": "extra",
@@ -11308,9 +11315,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:20.720018+00:00",
+   "fetched_at": "2026-12-18T16:05:28.870610+00:00",
    "price_sar": 1479.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "LC34G55TWWMXUE"
   },
   {
    "store": "extra",
@@ -11327,9 +11335,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:21.717738+00:00",
+   "fetched_at": "2026-12-18T16:05:31.896268+00:00",
    "price_sar": 69.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "G9000B"
   },
   {
    "store": "cazasouq",
@@ -12220,13 +12229,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "6084014212332",
-   "gtin": "6084014212332",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/devo-gaming-keyboard-sp60-black-blue-switch",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/f5bc89175b49c807f1d4b0080bcd43a4a274fe1a38eedc3140d7d41fe965d980.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032793+00:00",
+   "fetched_at": "2026-12-18T16:05:38.076287+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 170.0,
    "price_bhd_ex_vat": 17.0,
@@ -12242,13 +12251,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "5099206094802",
-   "gtin": "5099206094802",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/logitech-g335-pc-gaming-headset-mint",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/b5de6473607e7bc494ec98e5f59722dcf79992e710cab96983e49e8a76b20410.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032800+00:00",
+   "fetched_at": "2026-12-18T16:05:38.076311+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 280.0,
    "price_bhd_ex_vat": 28.0,
@@ -12264,13 +12273,13 @@
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "5707119059206",
-   "gtin": "5707119059206",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/steelseries-arctis-gamebuds-white",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/8c28c7a55abf7272f27f7f0103639858202487c80070299e3b3cb151a1511dd0.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032811+00:00",
+   "fetched_at": "2026-12-18T16:05:38.076331+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 700.0,
    "price_bhd_ex_vat": 70.0,
@@ -12286,13 +12295,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "5099206098657",
-   "gtin": "5099206098657",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/logitech-g713-gaming-keyboard-off-white",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/9d297761559098ac9e0a01c1e147f8a9342e89a62c13b2883a3e1742a306a16f.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032818+00:00",
+   "fetched_at": "2026-12-18T16:05:38.076342+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 518.18,
    "price_bhd_ex_vat": 51.818,
@@ -13144,9 +13153,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:40.648869+00:00",
+   "fetched_at": "2026-12-18T16:05:49.143826+00:00",
    "price_sar": 349.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "extra",
@@ -16880,7 +16890,7 @@
    "variant_conflict": 9
   },
   "daily": {
-   "updated_at": "2026-12-18T06:32:44.974891+00:00",
+   "updated_at": "2026-12-18T16:05:52.038666+00:00",
    "stores": {
     "extra": {
      "requests": 4,
@@ -16888,7 +16898,7 @@
      "errors": []
     },
     "cazasouq": {
-     "requests": 4,
+     "requests": 3,
      "items": 4,
      "errors": []
     },
@@ -16929,11 +16939,9 @@
      ]
     },
     "aliexpress": {
-     "requests": 0,
+     "requests": 1,
      "items": 0,
-     "errors": [
-      "ALIEXPRESS_APP_KEY/SECRET/TRACKING_ID not set — connector idle"
-     ]
+     "errors": []
     }
    },
    "products_by_store": {
@@ -16947,7 +16955,12 @@
     "cazasouq": 44
    },
    "total_products": 1023,
-   "confirmed_matches": 191
+   "confirmed_matches": 191,
+   "aliexpress_preview": {
+    "count": 0,
+    "merged": false,
+    "sample": []
+   }
   }
  },
  "matches_v2": [
@@ -25395,7 +25408,7 @@
    "source": "find_match + manual strict audit"
   }
  ],
- "updated_at": "2026-12-18T06:32:44.974891+00:00",
+ "updated_at": "2026-12-18T16:05:52.038666+00:00",
  "affiliate_disclosure": "روابط الشراء قد تكون روابط أفلييت: قد نحصل على عمولة عند الشراء عبرها دون أي تكلفة إضافية عليك. الأسعار كما رُصدت من المتاجر وقد تتغير؛ السعر النهائي عند إتمام الشراء.",
  "manual_match_review": {
   "date": "2026-12-17",

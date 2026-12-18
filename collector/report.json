@@ -47,7 +47,7 @@
   "variant_conflict": 9
  },
  "daily": {
-  "updated_at": "2026-12-18T06:32:44.974891+00:00",
+  "updated_at": "2026-12-18T16:05:52.038666+00:00",
   "stores": {
    "extra": {
     "requests": 4,
@@ -55,7 +55,7 @@
     "errors": []
    },
    "cazasouq": {
-    "requests": 4,
+    "requests": 3,
     "items": 4,
     "errors": []
    },
@@ -96,11 +96,9 @@
     ]
    },
    "aliexpress": {
-    "requests": 0,
+    "requests": 1,
     "items": 0,
-    "errors": [
-     "ALIEXPRESS_APP_KEY/SECRET/TRACKING_ID not set — connector idle"
-    ]
+    "errors": []
    }
   },
   "products_by_store": {
@@ -114,6 +112,11 @@
    "cazasouq": 44
   },
   "total_products": 1023,
-  "confirmed_matches": 191
+  "confirmed_matches": 191,
+  "aliexpress_preview": {
+   "count": 0,
+   "merged": false,
+   "sample": []
+  }
  }
 }
