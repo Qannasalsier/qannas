@@ -6252,7 +6252,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:40.950106+00:00"
+   "fetched_at": "2026-12-18T00:22:02.727346+00:00"
   },
   {
    "store": "extra",
@@ -6269,14 +6269,14 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:45.696365+00:00"
+   "fetched_at": "2026-12-18T00:22:05.655243+00:00"
   },
   {
    "store": "extra",
    "category": "gaming monitor",
    "title": "سامسونج جي5 أوديسي، شاشة منحنية 34 بوصة، فائق الوضوح، أسود",
    "brand": "سامسونج",
-   "price": 1999.0,
+   "price": 1479.0,
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "100253855",
@@ -6286,7 +6286,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:47.903612+00:00"
+   "fetched_at": "2026-12-18T00:22:08.707797+00:00"
   },
   {
    "store": "extra",
@@ -6303,7 +6303,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:50.237207+00:00"
+   "fetched_at": "2026-12-18T00:22:11.825487+00:00"
   },
   {
    "store": "jarir",
@@ -6320,7 +6320,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:50.601579+00:00"
+   "fetched_at": "2026-12-18T00:22:12.824443+00:00"
   },
   {
    "store": "cazasouq",
@@ -6337,7 +6337,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:51.176037+00:00",
+   "fetched_at": "2026-12-18T00:22:13.132637+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout"
   },
   {
@@ -6355,7 +6355,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:54.129846+00:00",
+   "fetched_at": "2026-12-18T00:22:16.495704+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout"
   },
   {
@@ -6373,7 +6373,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:28:56.871604+00:00",
+   "fetched_at": "2026-12-18T00:22:19.093451+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout"
   },
   {
@@ -6391,7 +6391,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:00.104709+00:00",
+   "fetched_at": "2026-12-18T00:22:22.097009+00:00",
    "price_note": "BHD; shipping and Saudi VAT/customs calculated at checkout"
   },
   {
@@ -6409,7 +6409,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:01.465395+00:00"
+   "fetched_at": "2026-12-18T00:22:22.738988+00:00"
   },
   {
    "store": "infiniarc",
@@ -6426,7 +6426,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:04.431071+00:00"
+   "fetched_at": "2026-12-18T00:22:25.798211+00:00"
   },
   {
    "store": "feeh",
@@ -6439,11 +6439,11 @@
    "sku": "FH-HDS-HYPERX-CLOUD-III-WIRD-RED-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/hyperx-cloud-iii-wired-red-black-headset-454",
-   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=855457d",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:06.075097+00:00"
+   "fetched_at": "2026-12-18T00:22:26.670027+00:00"
   },
   {
    "store": "feeh",
@@ -6456,11 +6456,11 @@
    "sku": "FH-HDS-GAMEON-GOK901-NIGHTFALL-WIRD-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/gameon-gok901-nightfall-wired-black-headset-455",
-   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=855457d",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:08.992312+00:00"
+   "fetched_at": "2026-12-18T00:22:29.621828+00:00"
   },
   {
    "store": "kanaa",
@@ -6477,7 +6477,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:09.350130+00:00"
+   "fetched_at": "2026-12-18T00:22:33.541303+00:00"
   },
   {
    "store": "kanaa",
@@ -6494,7 +6494,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T03:29:12.242730+00:00"
+   "fetched_at": "2026-12-18T00:22:35.110708+00:00"
   }
  ],
  "matches": [
