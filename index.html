@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="mitgo-verification" content="1dfcbe7e-6b79-420c-a1e9-1c7846faca97">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<!-- خصوصية: لا إحالة لأي جهة خارجية، ولا اتصالات إلا لنفس الأصل؛ الصور الخارجية للمنتجات فقط.
+     الخطوط ما زالت من Google (لا نسخة محلية مرخصة متاحة في المشروع) لكن بلا Referrer وبلا preconnect. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="color-scheme" content="light">
 <title>قنّاص — يصيد أرخص سعر | مقارنة أسعار القيمنق في السعودية</title>
 <meta name="description" content="قنّاص يصيد أرخص سعر: مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع مقارنات مؤكدة لنفس المنتج والموديل. الأسعار قبل الشحن والضريبة.">
@@ -30,15 +34,9 @@
 <link rel="icon" type="image/png" href="qannas-seal.png">
 <link rel="apple-touch-icon" href="qannas-seal.png">
 <link rel="preload" as="image" href="qannas-seal.png">
-<link rel="preconnect" href="https://m.media-amazon.com">
-<link rel="preconnect" href="https://bo.la3eb.com">
-<link rel="preconnect" href="https://media.thekanaa.com">
-<link rel="preconnect" href="https://media.extra.com">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"قنّاص","alternateName":"Qannas","url":"https://qannas.alsier.workers.dev/","inLanguage":"ar-SA","description":"مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع ختم صيدة على أرخص عرض مؤكد لنفس المنتج والموديل واللون.","potentialAction":{"@type":"SearchAction","target":"https://qannas.alsier.workers.dev/?q={search_term_string}#browse-sec","query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"قنّاص","alternateName":"Qannas","url":"https://qannas.alsier.workers.dev/","inLanguage":"ar-SA","description":"مقارنة أسعار منتجات القيمنق بين 8 متاجر في السعودية، مع ختم صيدة على أرخص عرض مؤكد لنفس المنتج والموديل واللون.","potentialAction":{"@type":"SearchAction","target":"https://qannas.alsier.workers.dev/#browse-sec?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف يعمل قنّاص؟","acceptedAnswer":{"@type":"Answer","text":"نطابق نفس المنتج والموديل واللون والإصدار بين المتاجر، ونختم صيدة على أرخص عرض مؤكد فقط."}},{"@type":"Question","name":"هل الأسعار تشمل الشحن والضريبة؟","acceptedAnswer":{"@type":"Answer","text":"الأسعار قبل الشحن والضريبة ما لم يُذكر غير ذلك، والسعر المعتمد هو سعر المتجر عند الشراء."}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
 <style>
 :root{
   --paper:#F6F1E2; --paper-2:#EFE7D2; --card:#FCFAF2; --ink:#1D1F1A; --ink-2:#47493F;
@@ -784,6 +782,12 @@ html,body{overflow-x:clip}
 .saved-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .recent-search{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;color:var(--ink-2);font-size:13.5px;font-weight:700}
 .recent-search button{border:1px dashed var(--hair);background:#fff;border-radius:999px;min-height:44px;padding:6px 13px;font-weight:700}
+.privacy-box{border:2px dashed var(--hair);background:var(--card);border-radius:14px;padding:14px 16px;margin:14px 0 18px;color:var(--ink-2);font-size:14.5px}
+.privacy-box p{margin:0 0 10px}
+.privacy-actions{display:flex;gap:8px;flex-wrap:wrap}
+.privacy-actions button{border:2px solid var(--ink);background:#fff;border-radius:999px;min-height:44px;padding:6px 14px;font-weight:800}
+.privacy-actions button[aria-pressed="true"]{background:var(--green-bg)}
+.privacy-actions .danger{color:var(--red);border-color:var(--red)}
 .toast{position:fixed;inset-inline:16px;bottom:18px;z-index:120;max-width:520px;margin:auto;background:var(--ink);color:#FFF6E6;border:2px solid var(--gold);border-radius:14px;padding:12px 16px;text-align:center;font-weight:800;box-shadow:0 16px 40px rgba(0,0,0,.28);opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s}
 .toast.show{opacity:1;transform:none}
 .to-top{visibility:hidden;position:fixed;inset-inline-start:16px;bottom:18px;z-index:70;width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:var(--card);font-size:22px;font-weight:900;box-shadow:3px 3px 0 rgba(29,31,26,.8);opacity:0;pointer-events:none;transition:.2s}
@@ -1333,6 +1337,13 @@ h1.logo{line-height:0}
   <section id="saved-sec" aria-labelledby="saved-h">
     <div class="sec-head"><span class="kicker">على جهازك فقط</span><h2 id="saved-h">مفضلتي ومراقبة الأسعار</h2></div>
     <p class="sec-sub">احفظ منتجًا بالنجمة وحدّد سعرًا مستهدفًا. لا نرسل إشعارات ولا نحفظ بياناتك عندنا؛ عند رجوعك للموقع نقارن السعر الحالي بالسعر عند الحفظ وبهدفك، فتعرف إن انخفض أو وصل لهدفك.</p>
+    <div class="privacy-box" aria-label="خصوصية بياناتك على هذا الجهاز">
+      <p><b>خصوصيتك:</b> مفضلتك وأسعارك المستهدفة وآخر عمليات بحثك تُحفظ في متصفح هذا الجهاز فقط، ولا تُرسل إلينا ولا توجد مزامنة بين الأجهزة. من يستخدم نفس المتصفح وملف التعريف نفسه على هذا الجهاز يستطيع رؤيتها، ومسح بيانات المتصفح يمسحها نهائيًا. صور المنتجات وخطوط الموقع تُحمّل من جهات خارجية قد ترى عنوان IP ومتصفحك وتوقيت زيارتك، دون مفضلتك أو سجل بحثك، ورابط الشراء ينقلك لمتجر له سياسته الخاصة.</p>
+      <div class="privacy-actions">
+        <button type="button" id="recentToggleBtn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button>
+        <button type="button" class="danger" data-clear-local="1">مسح كل بياناتي المحلية</button>
+      </div>
+    </div>
     <div class="saved-grid" id="savedGrid"></div>
   </section>
 
@@ -1600,7 +1611,8 @@ window.imgFail=function(el){
     let next="";
     if(tries===0&&src.includes("bo.la3eb.com/cdn-cgi/image/"))
       next=src.replace(/bo\.la3eb\.com\/cdn-cgi\/image\/[^/]+\//,"bo.la3eb.com/");
-    else next=src+(src.includes("?")?"&":"?")+"qannas-retry="+(tries+1);
+    else{const clean=src.replace(/([?&])qannas-retry=\d+&?/g,"$1").replace(/[?&]$/,"");
+      next=clean+(clean.includes("?")?"&":"?")+"qannas-retry="+(tries+1);}
     window.setTimeout(()=>{el.src=next;},350*(tries+1));
     return;
   }
@@ -1643,7 +1655,7 @@ function buyBtn(item,label){
   const url=safeUrl(item&&item.url);
   if(isOut(item))return '<span class="buy disabled" aria-disabled="true">نافد حاليًا</span>';
   if(!url)return '<span class="buy disabled" aria-disabled="true">رابط الشراء غير متاح</span>';
-  return '<a class="buy" href="'+esc(url)+'" target="_blank" rel="sponsored noopener">'+esc(label||"اشترِ من المتجر")+'</a>';
+  return '<a class="buy" href="'+esc(url)+'" target="_blank" rel="sponsored noopener noreferrer">'+esc(label||"اشترِ من المتجر")+'</a>';
 }
 
 /* إزالة تكرار نفس المتجر والعنوان: نبقي الأرخص ونعلّم وجود نسخة أخرى */
@@ -2137,9 +2149,29 @@ function productCard(p){
 }
 
 /* ===== مفضلة ومراقبة سعر محلية ومشاركة ===== */
-const LS_FAV="qannas:favorites:v1",LS_RECENT="qannas:recent-searches:v1";
+const LS_FAV="qannas:favorites:v1",LS_RECENT="qannas:recent-searches:v1",LS_RECENT_OFF="qannas:recent-searches-off:v1";
 function lsGet(k,f){try{const v=JSON.parse(localStorage.getItem(k));return v==null?f:v;}catch(e){return f;}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function lsRemove(k){try{localStorage.removeItem(k);}catch(e){}}
+function recentOff(){return lsGet(LS_RECENT_OFF,false)===true;}
+function renderPrivacyControls(){
+  const b=$("recentToggleBtn");if(!b)return;
+  const off=recentOff();
+  b.setAttribute("aria-pressed",String(off));
+  b.textContent=off?"حفظ سجل البحث متوقف — اضغط للتشغيل":"إيقاف حفظ سجل البحث";
+}
+function clearLocalData(){
+  if(!window.confirm("سيُمسح من هذا المتصفح: المفضلة والأسعار المستهدفة وسجل البحث وسلة المقارنة والبحث الحالي من العنوان. يبقى اختيار إيقاف سجل البحث فقط إن كنت فعّلته، ولا تستطيع الصفحة مسح سجل تصفح المتصفح نفسه. متابعة؟"))return;
+  favorites=[];lsRemove(LS_FAV);lsRemove(LS_RECENT);lsRemove(LS_TICKER);
+  state.query="";state.page.query="";$("searchInput").value="";$("topSearchInput").value="";
+  const cs=$("catSearch");if(cs)cs.value="";$("clearSearch").classList.remove("show");
+  if(state.view==="home"){renderGrid();syncUrl();}
+  else{renderCategoryGrid();replaceCurrent(categoryHash(state.page.cat));}
+  state.compare=[];renderTray();renderSaved();renderRecent();renderDrawer();syncFavButtons();renderPrivacyControls();
+  if(state.onlyFavorites)renderGrid();
+  if(state.view==="category"&&state.page.onlyFavorites)renderCategoryGrid();
+  toast("مسحنا بياناتك المحلية من هذا المتصفح");
+}
 let favorites=lsGet(LS_FAV,[]); if(!Array.isArray(favorites))favorites=[];
 const favMap=()=>new Map(favorites.map(f=>[f.key,f]));
 function isFavorite(p){return favorites.some(f=>f.key===productKey(p));}
@@ -2157,6 +2189,7 @@ function toggleFavorite(p){
 }
 function syncFavButtons(){document.querySelectorAll("[data-favorite]:not([data-fav-remove])").forEach(b=>{const on=favorites.some(f=>f.key===b.getAttribute("data-favorite"));b.setAttribute("aria-pressed",String(on));b.textContent=on?"★ محفوظ":"☆ احفظ";b.setAttribute("aria-label",(on?"إزالة من المفضلة: ":"حفظ في المفضلة: ")+b.getAttribute("data-favorite-title"));});}
 function renderSaved(){
+  renderPrivacyControls();
   const grid=$("savedGrid");if(!grid)return;
   const dc=$("drawerSavedCount");if(dc)dc.textContent=fmt(favorites.length);
   const fc=$("favCount"),fh=$("favHeartBtn");
@@ -2190,8 +2223,7 @@ async function shareProduct(p){
   const url=new URL(location.href);url.search="";
   url.hash=p.category&&CAT_SLUGS[p.category]
     ?"/category/"+catSlug(p.category)+"?q="+encodeURIComponent(shareTerm(p))
-    :"browse-sec";
-  if(!(p.category&&CAT_SLUGS[p.category]))url.searchParams.set("q",shareTerm(p));
+    :"browse-sec?q="+encodeURIComponent(shareTerm(p));
   const text="قنّاص: "+p.title+" بسعر "+fmt(priceOf(cheapest))+" ر.س في "+storeName(cheapest.store)+" (قبل الشحن والضريبة)";
   try{
     if(navigator.share){await navigator.share({title:"قنّاص — يصيد أرخص سعر",text,url:url.toString()});return;}
@@ -2199,17 +2231,19 @@ async function shareProduct(p){
   }catch(e){
     if(e&&e.name==="AbortError")return;
     try{await navigator.clipboard.writeText(text+"\n"+url.toString());toast("نسخنا رابط المنتج للمشاركة");}
-    catch(_){toast("تعذر النسخ تلقائيًا؛ انسخ رابط الصفحة من المتصفح");}
+    catch(_){toast("تعذر النسخ تلقائيًا؛ حاول المشاركة مرة أخرى");}
   }
 }
 function rememberSearch(q){
+  if(recentOff())return;
   q=String(q||"").trim();if(q.length<2)return;
   let r=lsGet(LS_RECENT,[]);if(!Array.isArray(r))r=[];
-  r=[q,...r.filter(x=>normalize(x)!==normalize(q))].slice(0,6);lsSet(LS_RECENT,r);renderRecent();
+  r=[q,...r.filter(x=>normalize(x)!==normalize(q))].slice(0,4);lsSet(LS_RECENT,r);renderRecent();
 }
 function renderRecent(){
   const box=$("recentSearch");if(!box)return;
   let r=lsGet(LS_RECENT,[]);if(!Array.isArray(r))r=[];
+  if(recentOff())r=[];
   box.hidden=!r.length;
   box.innerHTML=r.length?'<span>آخر بحثك:</span>'+r.map(q=>'<button type="button" data-recent="'+esc(q)+'">'+esc(q)+'</button>').join("")+'<button type="button" data-recent-clear="1">مسح</button>':"";
 }
@@ -2219,13 +2253,37 @@ function renderSuggestions(){
   for(const p of state.products){if(p.model)vals.add(String(p.model));const first=String(p.title||"").split(/\s+/).slice(0,3).join(" ");if(first)vals.add(first);if(vals.size>=220)break;}
   dl.innerHTML=[...vals].map(v=>'<option value="'+esc(v)+'"></option>').join("");
 }
+/* كلمة البحث والفئة والترتيب في الـhash فقط حتى لا تدخل سجلات الخادم */
+function homeHashParams(hash){
+  const h=String(hash===undefined?location.hash:hash||"");
+  const m=h.match(/^#([^/?#]*)(?:\?(.*))?$/);
+  if(!m||h.startsWith("#/"))return {section:"",params:new URLSearchParams()};
+  return {section:m[1]||"",params:new URLSearchParams(m[2]||"")};
+}
+function homeHash(section){
+  const q=new URLSearchParams();
+  if(state.query)q.set("q",state.query);
+  if(state.cat)q.set("cat",state.cat);
+  if(state.sort&&state.sort!=="featured")q.set("sort",state.sort);
+  const qs=q.toString();
+  const sec=section||(qs?"browse-sec":"");
+  return sec?"#"+sec+(qs?"?"+qs:""):"";
+}
+function applyHomeParams(params){
+  state.query=params.get("q")||"";
+  state.cat=params.get("cat")&&CATS[params.get("cat")]?params.get("cat"):"";
+  state.sort=SORTS.includes(params.get("sort"))?params.get("sort"):"featured";
+  state.shown=18;state.catShown={};
+  $("searchInput").value=state.query;$("topSearchInput").value=state.query;
+  $("clearSearch").classList.toggle("show",!!state.query);
+  $("sortSelect").value=state.sort;
+  updateSeo(state.cat);renderChips();renderGrid();
+}
 function syncUrl(){
   if(state.view!=="home")return;
   if(history.state&&history.state.overlay)return;
-  try{const u=new URL(location.href);
-    state.query?u.searchParams.set("q",state.query):u.searchParams.delete("q");
-    state.cat?u.searchParams.set("cat",state.cat):u.searchParams.delete("cat");
-    state.sort!=="featured"?u.searchParams.set("sort",state.sort):u.searchParams.delete("sort");
+  try{const u=new URL(location.href);u.search="";
+    u.hash=homeHash(homeHashParams().section).slice(1);
     history.replaceState(currentEntry(), "", u);}catch(e){}
 }
 function catLimit(c,total){
@@ -2368,7 +2426,7 @@ function renderTray(alertMsg){
   document.body.classList.toggle("tray-on",state.compare.length>0);
   $("trayItems").innerHTML=state.compare.map((p,i)=>{
     const src=safeUrl(p.image);
-    return '<span class="tray-item">'+(src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':"")+
+    return '<span class="tray-item">'+(src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">':"")+
       '<span class="tn">'+esc(p.title)+'</span><span class="tp num">'+fmt(priceOf(p))+' ر.س</span>'+
       '<button type="button" data-remove="'+i+'" aria-label="إزالة '+esc(p.title)+' من المقارنة">×</button></span>';
   }).join("");
@@ -2526,11 +2584,8 @@ function navigateCategory(cat,opts){
   const t=$("catTitle");if(t)t.focus({preventScroll:true});
 }
 function homeUrl(section){
-  const u=new URL(location.href);
-  state.query?u.searchParams.set("q",state.query):u.searchParams.delete("q");
-  state.cat?u.searchParams.set("cat",state.cat):u.searchParams.delete("cat");
-  state.sort!=="featured"?u.searchParams.set("sort",state.sort):u.searchParams.delete("sort");
-  u.hash=section||"";
+  const u=new URL(location.href);u.search="";
+  u.hash=homeHash(section).slice(1);
   return u;
 }
 function navigateHome(opts){
@@ -2612,11 +2667,22 @@ function applyEntry(entry){
     if(state.view!=="home")showView("home");
     if($("windowBg").classList.contains("show"))closeWindowUI(true);
     if($("modalBg").classList.contains("show"))closeModalUI(true);
-    const id=String(location.hash||"").slice(1);
+    const hp0=homeHashParams();
+    if(hp0.params.get("q")!==null||hp0.params.get("cat")!==null||hp0.params.get("sort")!==null)applyHomeParams(hp0.params);
+    const id=hp0.section;
     const el=id&&document.getElementById(id);
     if(el&&id!=="main")el.scrollIntoView();
     else if(!location.hash||location.hash==="#/")scrollToY(lastHomeScroll);
     return;
+  }
+  /* تعديل يدوي لمعاملات الـhash: الـhash أحدث من لقطة التاريخ الموروثة */
+  const hp=homeHashParams();
+  if(entry.view==="home"&&!entry.overlay&&(hp.params.get("q")!==null||hp.params.get("cat")!==null||hp.params.get("sort")!==null)){
+    const hq=hp.params.get("q")||"",hc=hp.params.get("cat")||"",hs=hp.params.get("sort")||"featured";
+    if(!entry.home||entry.home.query!==hq||entry.home.cat!==hc||entry.home.sort!==hs){
+      if(state.view!=="home")showView("home");
+      applyHomeParams(hp.params);replaceCurrent(homeUrl(hp.section));return;
+    }
   }
   const viewChanged=state.view!==entry.view||
     (entry.view==="category"&&state.page.cat!==(entry.page&&entry.page.cat));
@@ -3067,7 +3133,9 @@ function init(){
     else for(const c of cats)expandCategory(c,true);
   });
   const input=$("searchInput"),topInput=$("topSearchInput");
-  const params=new URLSearchParams(location.search);
+  const hashParams=homeHashParams().params;
+  const legacyParams=new URLSearchParams(location.search);
+  const params=(hashParams.get("q")||hashParams.get("cat")||hashParams.get("sort"))?hashParams:legacyParams;
   if(params.get("q")){input.value=params.get("q");topInput.value=params.get("q");state.query=params.get("q");$("clearSearch").classList.add("show");}
   input.addEventListener("input",()=>{
     state.query=input.value;topInput.value=input.value;state.shown=18;state.catShown={};
@@ -3257,7 +3325,7 @@ function init(){
   });
   if(params.get("cat")&&CATS[params.get("cat")]){state.cat=params.get("cat");updateSeo(state.cat);}
   if(params.get("sort")&&[...$("sortSelect").options].some(o=>o.value===params.get("sort"))){state.sort=params.get("sort");$("sortSelect").value=state.sort;}
-  renderRecent();
+  renderRecent();renderPrivacyControls();
   /* التوجيه: #/category/chairs صفحة فئة، وبقية الهاشات أقسام الرئيسية */
   try{history.scrollRestoration="manual";}catch(e){}
   (function initRoute(){
@@ -3271,15 +3339,19 @@ function init(){
       return;
     }
     if(route&&route.view==="category"){
+      /* رابط قديم ?q= مع فئة: لا ينتقل بحثه لحالة الرئيسية فيعود للعنوان عند الرجوع لها */
+      state.query="";state.cat="";state.sort="featured";
+      $("searchInput").value="";$("topSearchInput").value="";
+      $("clearSearch").classList.remove("show");$("sortSelect").value="featured";
       state.page=pageFromParams(route.cat,route.params);
       showView("category");
       try{history.replaceState({v:1,view:"category",home:homeSnap(),page:pageSnap(),overlay:null,scroll:0},"",categoryHash(route.cat));}catch(e){}
       return;
     }
     showView("home");
-    try{history.replaceState(currentEntry(null),"",location.href);}catch(e){}
-    const id=String(location.hash||"").slice(1);
-    if(id&&id!=="main"&&document.getElementById(id))pendingAnchor=id;
+    const sec=homeHashParams().section;
+    try{history.replaceState(currentEntry(null),"",homeUrl(sec));}catch(e){}
+    if(sec&&sec!=="main"&&document.getElementById(sec))pendingAnchor=sec;
   })();
   addEventListener("popstate",e=>{
     ignoreHash=location.hash;
@@ -3296,9 +3368,14 @@ function init(){
       return;
     }
     if(state.view==="category"){
-      const id=String(location.hash||"").slice(1);
+      const id=homeHashParams().section;
       if(id&&document.getElementById(id)&&id!=="categoryMain")navigateHome({section:id,replace:true,skipSave:true});
       else navigateHome({replace:true,skipSave:true});
+      return;
+    }
+    const hp=homeHashParams();
+    if(hp.params.get("q")!==null||hp.params.get("cat")!==null||hp.params.get("sort")!==null){
+      applyHomeParams(hp.params);syncUrl();
     }
   });
   let scrollSaveTimer=null;
@@ -3337,6 +3414,14 @@ function init(){
     if(state.view==="category"&&id&&id!=="categoryMain"&&document.getElementById(id)){
       e.preventDefault();
       navigateHome(id==="main"?{scroll:0}:{section:id});
+      return;
+    }
+    if(state.view==="home"&&id&&id!=="main"&&document.getElementById(id)&&!id.includes("?")){
+      e.preventDefault();closeDrawer(false);replaceCurrent();
+      try{history.pushState(currentEntry(null),"",homeUrl(id));}catch(_){}
+      const el=document.getElementById(id);
+      el.scrollIntoView({behavior:reduced?"auto":"smooth"});
+      const h=el.querySelector("h2,h3")||el;h.setAttribute("tabindex","-1");h.focus({preventScroll:true});
     }
   });
   document.addEventListener("click",e=>{
@@ -3348,7 +3433,13 @@ function init(){
     if(ws){const key=ws.getAttribute("data-watch-save");const input=document.querySelector('[data-watch-input="'+CSS.escape(key)+'"]');const f=favorites.find(x=>x.key===key);if(f&&input){const v=Number(input.value);f.target=v>0?v:"";lsSet(LS_FAV,favorites);renderSaved();toast(v>0?"حفظنا السعر المستهدف على جهازك":"مسحنا السعر المستهدف");}return;}
     const rec=e.target.closest("[data-recent]");
     if(rec){const q=rec.getAttribute("data-recent");input.value=q;topInput.value=q;state.query=q;state.shown=18;state.catShown={};$("clearSearch").classList.add("show");renderGrid();syncUrl();return;}
-    if(e.target.closest("[data-recent-clear]")){lsSet(LS_RECENT,[]);renderRecent();return;}
+    if(e.target.closest("[data-recent-clear]")){lsRemove(LS_RECENT);renderRecent();return;}
+    if(e.target.closest("[data-recent-toggle]")){
+      if(recentOff()){lsRemove(LS_RECENT_OFF);toast("رجع حفظ سجل البحث على هذا الجهاز");}
+      else{lsSet(LS_RECENT_OFF,true);lsRemove(LS_RECENT);toast("أوقفنا حفظ سجل البحث ومسحنا السابق");}
+      renderRecent();renderPrivacyControls();return;
+    }
+    if(e.target.closest("[data-clear-local]")){clearLocalData();return;}
   });
   const toTop=$("toTop");
   addEventListener("scroll",()=>toTop.classList.toggle("show",scrollY>700),{passive:true});
