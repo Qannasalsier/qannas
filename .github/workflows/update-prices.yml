@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "qannas-bot"
           git config user.email "bot@qannasalsier.com"
-          git add collector/products.json
+          git add products.json collector/products.json collector/report.json
           if git diff --cached --quiet; then
             echo "No price changes today."
           else
