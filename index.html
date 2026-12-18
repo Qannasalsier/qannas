@@ -2073,6 +2073,56 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
   .lead .duel{margin-top:42px}
   .duel .side .cur{font-size:11px;min-height:2.8em}
 }
+
+/* ===== صفحات الثقة + أماكن إعلانات تجريبية 2026-12-18 =====
+   صفحات داخلية بسيطة بروابط هاش قابلة للمشاركة والرجوع.
+   أماكن الإعلان تجريبية وغير مفعلة: لا كود إعلانات ولا تتبع ولا روابط،
+   وتُخفى كلها بقلب AD_SLOTS_ENABLED إلى false في السكربت. */
+.info-page{padding-bottom:10px}
+.info-body{display:grid;gap:14px;max-width:860px}
+.info-card{border:2px solid var(--ink);border-radius:16px;background:var(--card);box-shadow:4px 4px 0 rgba(29,31,26,.8);padding:20px 22px}
+.info-card h2{font-size:19px;line-height:1.5;margin:0 0 8px}
+.info-card p,.info-card li{color:var(--ink-2);font-size:15px;line-height:1.9}
+.info-card p+p{margin-top:8px}
+.info-card ul{padding-inline-start:20px;display:grid;gap:4px}
+.info-card a{color:var(--green);font-weight:800}
+.info-updated{color:var(--ink-2);font-size:13px;font-weight:700}
+.info-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;max-width:860px}
+.info-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--card);font-weight:800;font-size:14px;text-decoration:none}
+.info-nav a:hover{transform:translateY(-2px);box-shadow:3px 3px 0 var(--ink)}
+.info-nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;margin-top:22px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:1.5px solid var(--hair);border-radius:999px;background:var(--card);font-weight:800;font-size:14px;text-decoration:none}
+.foot-links a:hover{border-color:var(--red);color:var(--red)}
+.drawer-info{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.drawer-info a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:6px 8px;border:1.5px solid var(--hair);border-radius:12px;background:rgba(255,255,255,.72);font-weight:800;font-size:13.5px;color:var(--ink);text-decoration:none;line-height:1.4}
+.drawer-info a:hover,.drawer-info a:focus-visible{border-color:var(--ink)}
+.drawer-info a.wide{grid-column:1/-1}
+.ad-slot{margin-top:34px;border:2px dashed var(--hair);border-radius:16px;background:var(--paper-2);min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px}
+.ad-slot .ad-tag{display:inline-block;border:1.5px solid var(--gold);color:var(--gold);background:var(--gold-bg);border-radius:999px;padding:2px 14px;font-weight:800;font-size:13px}
+.ad-slot .ad-note{color:var(--ink-2);font-size:13px;font-weight:600;line-height:1.7;max-width:520px}
+html[data-theme="dark"] .info-card{border-color:#55564A;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+html[data-theme="dark"] .info-nav a,html[data-theme="dark"] .foot-links a{background:#26271F;border-color:#55564A;color:var(--ink)}
+html[data-theme="dark"] .info-nav a[aria-current="page"]{background:#EDE6D3;color:#171813}
+html[data-theme="dark"] .drawer-info a{background:#26271F;border-color:var(--hair);color:var(--ink)}
+html[data-theme="dark"] .ad-slot{background:#1E1F1A;border-color:#55564A}
+@media(max-width:640px){
+  .info-card{padding:16px}
+  .ad-slot{min-height:96px;margin-top:26px;padding:14px}
+  .foot-links a{padding:6px 13px;font-size:13.5px}
+}
+@media(prefers-reduced-motion:reduce){.info-nav a{transition:none}}
+/* القائمة تفتح كاملة دون سحب على الجوال: روابط عن قنّاص رقائق مختصرة بصفين،
+   وشدّ بسيط على الشاشات القصيرة فقط مع بقاء أهداف اللمس 44px فأكثر */
+.drawer-info{display:flex;flex-wrap:wrap}
+.drawer-info a{flex:1 1 auto;padding-inline:8px;font-size:12.5px}
+@media(max-height:920px){
+  .drawer-body{gap:9px}
+  .drawer-sec>h3{margin-bottom:4px}
+  .drawer-grid .drawer-link{min-height:46px}
+  .drawer-link{font-size:13px}
+  .drawer-note{padding:7px 10px}
+}
 </style>
 </head>
 <body>
@@ -2167,8 +2217,19 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
         <a class="drawer-link" href="#how-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">؟</span><span class="d-txt">كيف يعمل قنّاص؟</span></a>
         <a class="drawer-link gold" href="#/tips" data-tips-link><span class="d-ico" aria-hidden="true">💡</span><span class="d-txt">نصائح الشراء</span></a>
       </div>
+    </div>
+    <div class="drawer-sec">
+      <h3>عن قنّاص</h3>
+      <div class="drawer-info">
+        <a href="#/about" data-info-link>من نحن</a>
+        <a href="#/contact" data-info-link>اتصل بنا</a>
+        <a href="#/privacy" data-info-link>الخصوصية</a>
+        <a href="#/disclosure" data-info-link>الإفصاح</a>
+        <a class="wide" href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a>
+      </div>
+    </div>
+    <div class="drawer-sec">
       <p class="drawer-note drawer-privacy">مفضلتك وبحثك على جهازك فقط. <button type="button" class="drawer-privacy-btn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button></p>
-      <p class="drawer-note">الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وبعض روابط الشراء أفلييت دون زيادة عليك.</p>
     </div>
   </nav>
 </aside>
@@ -2181,6 +2242,11 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
       <p class="sr-only">جارٍ تحميل صيدات اليوم…</p>
     </div>
   </section>
+
+  <aside class="ad-slot" data-ad-slot aria-label="مكان إعلان مستقبلي غير مفعّل">
+    <span class="ad-tag">مكان إعلان مستقبلي</span>
+    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+  </aside>
 
   <section id="versus-sec" aria-labelledby="vs-h">
     <div class="sec-head"><span class="kicker">مقارنات مؤكدة</span><h2 id="vs-h">نفس المنتج بأرخص سعر</h2></div>
@@ -2204,6 +2270,11 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
       <div class="skel" aria-hidden="true"><div class="bar tall"></div><div class="bar w60"></div></div>
     </div>
   </section>
+
+  <aside class="ad-slot" data-ad-slot aria-label="مكان إعلان مستقبلي غير مفعّل">
+    <span class="ad-tag">مكان إعلان مستقبلي</span>
+    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+  </aside>
 
   <section id="browse-sec" aria-labelledby="browse-h">
     <div class="sec-head"><span class="kicker">كل المنتجات</span><h2 id="browse-h">تصفح المنتجات</h2></div>
@@ -2361,6 +2432,10 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
     </div>
     <p class="sec-sub" style="margin-top:18px">روابط الشراء قد تكون روابط أفلييت نحصل عبرها على عمولة دون زيادة عليك، ولا يؤثر ذلك على ترتيب الأرخص.</p>
   </section>
+  <aside class="ad-slot" data-ad-slot aria-label="مكان إعلان مستقبلي غير مفعّل">
+    <span class="ad-tag">مكان إعلان مستقبلي</span>
+    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+  </aside>
 </main>
 
 <main class="wrap tips-page" id="tipsMain" tabindex="-1" hidden>
@@ -2388,6 +2463,10 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
     <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="m8.5 12 2.5 2.5L15.5 9"/></svg></span><h2>تحقق من البائع نفسه</h2><p>في المتاجر الكبيرة قد يبيع بائعون خارجيون نفس المنتج. راجع تقييم البائع وعدد مبيعاته وبلد الشحن، ولا تعتمد على اسم المتجر وحده.</p></article>
     <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7c0-2 10-2 10 1 0 4-10 2-10 6 0 3 10 3 10 1"/></svg></span><h2>لا تنخدع بسعر الشطب</h2><p>السعر قبل الخصم قد يكون مبالغًا فيه أصلًا. قارن السعر النهائي بأسعار نفس المنتج في متاجر أخرى، لا بنسبة الخصم المعلنة.</p></article>
   </div>
+  <aside class="ad-slot" data-ad-slot aria-label="مكان إعلان مستقبلي غير مفعّل">
+    <span class="ad-tag">مكان إعلان مستقبلي</span>
+    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+  </aside>
 </main>
 
 <main class="wrap section-page" id="comparisonsMain" tabindex="-1" hidden>
@@ -2404,6 +2483,104 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
   <div class="more-wrap" id="productsMoreWrap" hidden><button class="btn" id="productsMoreBtn" type="button" aria-expanded="false">أظهر المزيد</button></div>
 </main>
 
+<main class="wrap info-page" id="info-about" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل"><a href="#/" data-crumb-home>الرئيسية</a><span class="sep" aria-hidden="true">←</span><span aria-current="page">من نحن</span></nav>
+  <div class="tips-hero">
+    <p class="kicker">عن قنّاص</p>
+    <h1 id="info-about-title" tabindex="-1">من نحن</h1>
+    <p>قنّاص موقع مقارنة أسعار لمنتجات القيمنق في السعودية: نجمع الأسعار من المتاجر، ونطابق نفس المنتج والموديل بينها، ونختم «صيدة» على أرخص عرض مؤكد.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" data-share-page="about">شارك رابط هذه الصفحة</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="info-body">
+    <article class="info-card"><h2>وش نسوي؟</h2><p>نرصد أسعار منتجات القيمنق — سماعات وماوسات وشاشات وكراسي وغيرها — من متاجر تبيع في السعودية، ونعرضها في مكان واحد حتى تقارن بسرعة بدل التنقل بين المتاجر.</p><p>الأهم عندنا أن تكون المقارنة عادلة: لا نقارن إلا المنتج نفسه بالموديل واللون والإصدار، وإذا شككنا في المطابقة نستبعد المقارنة بدل تخمينها. تفاصيل الطريقة في صفحة <a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a>.</p></article>
+    <article class="info-card"><h2>وش ما نسوي؟</h2><ul><li>لا نبيع منتجات، ولا نستلم أي مبلغ منك؛ الشراء والدفع والشحن والإرجاع والضمان كلها عند المتجر الذي تختاره.</li><li>لا نرشّح منتجًا لأنه دفع لنا؛ ترتيب الأرخص وختم «صيدة» بحسب السعر والمطابقة فقط.</li><li>لا نطلب حسابًا ولا بيانات شخصية لتصفح الموقع؛ مفضلتك وبحثك على جهازك فقط، كما في <a href="#/privacy" data-info-link>سياسة الخصوصية</a>.</li></ul></article>
+    <article class="info-card"><h2>كيف يستمر الموقع؟</h2><p>بعض روابط الشراء روابط تسويق بالعمولة (أفلييت): إذا اشتريت عبرها قد نحصل على عمولة من المتجر دون أي زيادة عليك. وقد تظهر إعلانات مستقبلًا في أماكن مخصصة وموسومة بوضوح. التفاصيل في <a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a>.</p><p>الأسعار تتحدث دوريًا ووقت آخر تحديث ظاهر في الموقع، لكنها قد تتغير في المتجر في أي لحظة؛ السعر المعتمد دائمًا هو سعر المتجر عند إتمام الشراء.</p></article>
+    <p class="info-updated">آخر تحديث لهذه الصفحة: 18 ديسمبر 2026.</p>
+  </div>
+  <nav class="info-nav" aria-label="صفحات قنّاص الأخرى"><a href="#/about" data-info-link aria-current="page">من نحن</a><a href="#/contact" data-info-link>اتصل بنا</a><a href="#/privacy" data-info-link>سياسة الخصوصية</a><a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a><a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a></nav>
+</main>
+<main class="wrap info-page" id="info-contact" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل"><a href="#/" data-crumb-home>الرئيسية</a><span class="sep" aria-hidden="true">←</span><span aria-current="page">اتصل بنا</span></nav>
+  <div class="tips-hero">
+    <p class="kicker">عن قنّاص</p>
+    <h1 id="info-contact-title" tabindex="-1">اتصل بنا</h1>
+    <p>قناة التواصل الرسمية لم تُفعَّل بعد؛ ستُفعَّل مع إطلاق الدومين الرسمي لقنّاص، وستظهر هنا مباشرة عند تفعيلها.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" data-share-page="contact">شارك رابط هذه الصفحة</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="info-body">
+    <article class="info-card"><h2>ليش ما فيه بريد أو نموذج الآن؟</h2><p>لا نريد نشر بريد غير رسمي أو نموذج يجمع بياناتك قبل أن تكون القناة جاهزة ومراقبة فعلًا. لذلك هذه الصفحة لا تجمع أي بيانات، ولا يوجد فيها نموذج إرسال.</p><p>احذر أي حساب أو بريد يدّعي أنه قنّاص ويطلب منك دفعًا أو بيانات بنكية أو رموز تحقق؛ قنّاص لا يبيع ولا يستلم دفعًا أصلًا.</p></article>
+    <article class="info-card"><h2>طلبك أو إرجاعك أو ضمانك؟</h2><p>الشراء يتم من المتجر مباشرة، فأي استفسار عن طلب أو شحن أو إرجاع أو ضمان يكون عند المتجر الذي اشتريت منه، عبر قنواته الرسمية في صفحة الشراء.</p></article>
+    <article class="info-card"><h2>لاحظت سعرًا مختلفًا؟</h2><p>الأسعار تتغير بسرعة وقد ينتهي عرض قبل تحديثنا التالي. تأكد من السعر والتوفر في صفحة المتجر قبل الدفع، فهو السعر المعتمد. وطريقة جمعنا ومطابقتنا موضحة في صفحة <a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a>.</p></article>
+    <p class="info-updated">آخر تحديث لهذه الصفحة: 18 ديسمبر 2026.</p>
+  </div>
+  <nav class="info-nav" aria-label="صفحات قنّاص الأخرى"><a href="#/about" data-info-link>من نحن</a><a href="#/contact" data-info-link aria-current="page">اتصل بنا</a><a href="#/privacy" data-info-link>سياسة الخصوصية</a><a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a><a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a></nav>
+</main>
+<main class="wrap info-page" id="info-privacy" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل"><a href="#/" data-crumb-home>الرئيسية</a><span class="sep" aria-hidden="true">←</span><span aria-current="page">سياسة الخصوصية</span></nav>
+  <div class="tips-hero">
+    <p class="kicker">عن قنّاص</p>
+    <h1 id="info-privacy-title" tabindex="-1">سياسة الخصوصية</h1>
+    <p>باختصار: لا حسابات، ولا قاعدة بيانات مستخدمين، ولا تتبّع إعلاني حاليًا. مفضلتك وبحثك يبقيان على جهازك فقط.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" data-share-page="privacy">شارك رابط هذه الصفحة</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="info-body">
+    <article class="info-card"><h2>وش ينحفظ على جهازك؟</h2><p>يحفظ متصفحك محليًا (localStorage) أشياء تخصك وحدك ولا تصلنا:</p><ul><li>مفضلتك والأسعار المستهدفة التي حددتها.</li><li>آخر بحثك (حتى 4 عمليات) لعرضه لك أنت فقط، وتقدر توقف حفظه نهائيًا.</li><li>اختيارك للوضع الفاتح أو الداكن.</li></ul><p><button type="button" class="drawer-privacy-btn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button> · <button type="button" class="drawer-privacy-btn" data-clear-local="1">مسح كل بياناتي المحلية من هذا المتصفح</button></p></article>
+    <article class="info-card"><h2>وش يظهر في رابط الصفحة؟</h2><p>كلمة بحثك والفئة والترتيب تظهر في جزء الرابط بعد علامة # فقط، وهذا الجزء لا يُرسل إلى الخادم أصلًا؛ فائدته أن تقدر تشارك الرابط أو ترجع له بنفس النتيجة. انتبه فقط إذا شاركت رابطًا فيه كلمة بحث لا تريد غيرك يراها.</p></article>
+    <article class="info-card"><h2>روابط المتاجر والجهات الخارجية</h2><p>عند ضغطك زر شراء تنتقل لموقع المتجر، وهناك تطبق سياسة خصوصيته هو. روابطنا الخارجية مضبوطة حتى لا نرسل معها عنوان الصفحة التي جئت منها (no-referrer).</p><p>صور المنتجات تُحمَّل من مواقع المتاجر، وخطوط الموقع من Google بلا إحالة وبلا اتصال مسبق؛ وكأي طلب ملف على الإنترنت، قد ترى تلك الجهات عنوان IP الخاص باتصالك وعنوان الملف المطلوب فقط.</p><p>جهة استضافة الموقع قد تحتفظ بسجلات تقنية أساسية لطلبات الصفحات (مثل الوقت وعنوان IP) لأغراض التشغيل والأمان، ولا نستخدمها لبناء ملفات تعريف عن الزوار.</p></article>
+    <article class="info-card"><h2>الإعلانات والأفلييت</h2><p>حاليًا لا توجد إعلانات مفعّلة ولا كود تتبّع إعلاني في الموقع؛ أماكن «مكان إعلان مستقبلي» فارغة وتجريبية فقط. روابط الأفلييت قد تحتوي معرّفًا يخبر المتجر أن الشراء جاء عبر قنّاص لحساب العمولة، دون اسمك أو بياناتك من عندنا.</p><p>إذا فعّلنا إعلانات لاحقًا سنحدّث هذه الصفحة قبلها، ونوضح أي ملفات تعريف ارتباط أو موافقات مطلوبة. راجع أيضًا <a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a>.</p></article>
+    <p class="info-updated">آخر تحديث لهذه الصفحة: 18 ديسمبر 2026.</p>
+  </div>
+  <nav class="info-nav" aria-label="صفحات قنّاص الأخرى"><a href="#/about" data-info-link>من نحن</a><a href="#/contact" data-info-link>اتصل بنا</a><a href="#/privacy" data-info-link aria-current="page">سياسة الخصوصية</a><a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a><a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a></nav>
+</main>
+<main class="wrap info-page" id="info-disclosure" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل"><a href="#/" data-crumb-home>الرئيسية</a><span class="sep" aria-hidden="true">←</span><span aria-current="page">إفصاح الإعلانات والأفلييت</span></nav>
+  <div class="tips-hero">
+    <p class="kicker">الشفافية أولًا</p>
+    <h1 id="info-disclosure-title" tabindex="-1">إفصاح الإعلانات والأفلييت</h1>
+    <p>بعض روابط الشراء روابط تسويق بالعمولة، وقد تظهر إعلانات مستقبلًا في أماكن موسومة. لا هذا ولا ذاك يغيّر ترتيب الأرخص عندنا.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" data-share-page="disclosure">شارك رابط هذه الصفحة</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="info-body">
+    <article class="info-card"><h2>روابط الأفلييت</h2><p>عند شرائك عبر بعض روابط الشراء في قنّاص، قد يدفع لنا المتجر عمولة مقابل الإحالة. السعر عليك هو نفسه سعر المتجر، دون أي تكلفة إضافية بسبب الرابط.</p><p>العمولة لا تشتري ترتيبًا: الأرخص يُرتَّب ويُختم بـ«صيدة» بحسب السعر والمطابقة المؤكدة فقط، سواء كان رابطه أفلييت أم لا.</p></article>
+    <article class="info-card"><h2>الإعلانات</h2><p>حاليًا لا توجد إعلانات مفعّلة في الموقع. الأماكن الموسومة «مكان إعلان مستقبلي» تجريبية وفارغة، بلا كود إعلانات وبلا تتبّع، وليست قريبة من أزرار الشراء حتى لا تلتبس عليك.</p><p>إذا فعّلنا الإعلانات لاحقًا ستكون موسومة بوضوح بأنها إعلان، ولن تُعرض على أنها ترشيح من قنّاص، وسنحدّث هذه الصفحة و<a href="#/privacy" data-info-link>سياسة الخصوصية</a> قبل التفعيل.</p></article>
+    <article class="info-card"><h2>الأسعار والمتجر</h2><p>الأسعار المعروضة شاملة الضريبة وقبل الشحن في المتاجر السعودية، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد. الأسعار مقرّبة لأقرب ريال في العرض، والترتيب من السعر الدقيق عند المتجر.</p><p>المتجر هو البائع: الدفع والشحن والإرجاع والضمان عنده، والسعر المعتمد هو سعره لحظة إتمام الشراء، فقد يتغير السعر أو ينفد المنتج قبل تحديثنا التالي.</p></article>
+    <p class="info-updated">آخر تحديث لهذه الصفحة: 18 ديسمبر 2026.</p>
+  </div>
+  <nav class="info-nav" aria-label="صفحات قنّاص الأخرى"><a href="#/about" data-info-link>من نحن</a><a href="#/contact" data-info-link>اتصل بنا</a><a href="#/privacy" data-info-link>سياسة الخصوصية</a><a href="#/disclosure" data-info-link aria-current="page">إفصاح الإعلانات والأفلييت</a><a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a></nav>
+</main>
+<main class="wrap info-page" id="info-methodology" tabindex="-1" hidden>
+  <nav class="crumb" aria-label="مسار التنقل"><a href="#/" data-crumb-home>الرئيسية</a><span class="sep" aria-hidden="true">←</span><span aria-current="page">كيف نجمع الأسعار ونطابقها</span></nav>
+  <div class="tips-hero">
+    <p class="kicker">الشفافية أولًا</p>
+    <h1 id="info-methodology-title" tabindex="-1">كيف نجمع الأسعار ونطابقها</h1>
+    <p>نجمع الأسعار دوريًا من بيانات المتاجر مباشرة، ولا نعلن «الأرخص» إلا بعد التأكد أن العروض للمنتج نفسه فعلًا.</p>
+    <div class="cat-hero-actions">
+      <button class="btn" type="button" data-share-page="methodology">شارك رابط هذه الصفحة</button>
+      <a class="btn dark" href="#/" data-crumb-home>عودة للرئيسية</a>
+    </div>
+  </div>
+  <div class="info-body">
+    <article class="info-card"><h2>من وين تجي الأسعار؟</h2><p>من بيانات المتاجر نفسها التي تبيع في السعودية، وتُحدَّث دوريًا بلا تدخل يدوي في كل سعر. وقت آخر تحديث ظاهر بجانب «صيدات اليوم» وفي التذييل، حتى تعرف حداثة الرقم الذي تراه.</p><p>الأسعار والتوفر يتغيران بسرعة؛ إذا اختلف سعر المتجر عما عندنا فالمعتمد سعر المتجر عند الشراء.</p></article>
+    <article class="info-card"><h2>كيف نطابق نفس المنتج؟</h2><ul><li>نقارن الموديل واللون والإصدار والسعة ونوع الاتصال متى ظهرت في بيانات المتجر.</li><li>تشابه الاسم وحده لا يكفي؛ إذا شككنا أن عرضين لمنتجين مختلفين نستبعد المقارنة بدل تخمينها، حتى لو قلّ عدد المقارنات.</li><li>المنتج بلا مقارنة مؤكدة يبقى في التصفح بسعره من متجر واحد، دون ختم «صيدة».</li><li>ختم «صيدة» يروح لأرخص عرض مؤكد فقط، وفرق السعر محسوب من الأسعار الدقيقة قبل تقريب العرض لأقرب ريال.</li></ul></article>
+    <article class="info-card"><h2>الضريبة والشحن والعروض العابرة للحدود</h2><p>أسعار المتاجر السعودية شاملة الضريبة وقبل الشحن، فاحسب الشحن عند الدفع. العروض العابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد، وقد تضاف رسوم عند الدفع أو الاستلام، فقارن التكلفة النهائية كاملة.</p></article>
+    <article class="info-card"><h2>وش ما يؤثر على الترتيب؟</h2><p>لا العمولة ولا الإعلانات المستقبلية: ترتيب الأرخص بحسب السعر والمطابقة فقط، كما في <a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a>. و«أرخص كل فئة» يختار أرخص منتج متاح من علامة معروفة، مستبعدًا النافد والملحقات والأطقم، والأرخص لا يعني الأفضل دائمًا فتأكد من المواصفات.</p></article>
+    <p class="info-updated">آخر تحديث لهذه الصفحة: 18 ديسمبر 2026.</p>
+  </div>
+  <nav class="info-nav" aria-label="صفحات قنّاص الأخرى"><a href="#/about" data-info-link>من نحن</a><a href="#/contact" data-info-link>اتصل بنا</a><a href="#/privacy" data-info-link>سياسة الخصوصية</a><a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a><a href="#/methodology" data-info-link aria-current="page">كيف نجمع الأسعار ونطابقها</a></nav>
+</main>
+
 <footer>
   <div class="wrap">
     <div class="cols">
@@ -2418,6 +2595,14 @@ html[data-theme="dark"] .lead-rank{color:var(--gold)}
         <p>الأسعار والتوفر قد يتغيران في أي وقت؛ السعر المعتمد هو سعر المتجر عند إتمام الشراء.</p>
       </div>
     </div>
+    <nav class="foot-links" aria-label="صفحات قنّاص">
+      <a href="#/about" data-info-link>من نحن</a>
+      <a href="#/contact" data-info-link>اتصل بنا</a>
+      <a href="#/privacy" data-info-link>سياسة الخصوصية</a>
+      <a href="#/disclosure" data-info-link>إفصاح الإعلانات والأفلييت</a>
+      <a href="#/methodology" data-info-link>كيف نجمع الأسعار ونطابقها</a>
+      <a href="#/tips" data-tips-link>نصائح قبل الشراء</a>
+    </nav>
     <p class="colophon-privacy">مفضلتك وبحثك على جهازك فقط. <button type="button" class="drawer-privacy-btn" data-recent-toggle="1" aria-pressed="false">إيقاف حفظ سجل البحث</button></p>
     <p class="colophon">قنّاص — يصيد أرخص سعر · الأسعار شاملة الضريبة وقبل الشحن، إلا عروضًا عابرة للحدود يُذكر بجانبها أنها قبل الضريبة السعودية/الجمارك أو رسوم الاستيراد</p>
   </div>
@@ -2696,6 +2881,8 @@ const Motion=(()=>{
 })();
 
 /* ===== الشريط المتحرك ===== */
+const AD_SLOTS_ENABLED=true; /* أماكن إعلان تجريبية غير مفعلة؛ false يخفيها كلها. لا كود إعلانات ولا تتبع حاليًا */
+const INFO_PAGES={about:"من نحن",contact:"اتصل بنا",privacy:"سياسة الخصوصية",disclosure:"إفصاح الإعلانات والأفلييت",methodology:"كيف نجمع الأسعار ونطابقها"};
 const TICKER_ENABLED=false; /* ملغي مؤقتًا بطلب محمد 2026-12-18؛ true يعيده كما كان (لأكواد الخصم لاحقًا) */
 const TICKER_MAX=24; /* أقوى ~24 مقارنة فقط في الشريط */
 const LS_TICKER="qannas:ticker-paused:v1";
@@ -3134,7 +3321,7 @@ function clearLocalData(){
   state.query="";state.page.query="";$("searchInput").value="";$("topSearchInput").value="";
   const cs=$("catSearch");if(cs)cs.value="";$("clearSearch").classList.remove("show");
   if(state.view==="home"){renderGrid();syncUrl();}
-  else{renderCategoryGrid();replaceCurrent(categoryHash(state.page.cat));}
+  else if(state.view==="category"){renderCategoryGrid();replaceCurrent(categoryHash(state.page.cat));}
   state.compare=[];renderTray();renderSaved();renderRecent();renderDrawer();syncFavButtons();renderPrivacyControls();
   if(state.onlyFavorites)renderGrid();
   if(state.view==="category"&&state.page.onlyFavorites)renderCategoryGrid();
@@ -3504,6 +3691,8 @@ function parseHashRoute(hash){
     return {view:"home"};
   }
   if(hash==="#/tips")return {view:"tips"};
+  const im=String(hash||"").match(/^#\/(about|contact|privacy|disclosure|methodology)$/);
+  if(im)return {view:im[1]};
   if(hash==="#/comparisons")return {view:"comparisons"};
   if(hash==="#/products")return {view:"products"};
   if(hash==="#/"||hash===""||hash==="#")return {view:"home"};
@@ -3528,14 +3717,15 @@ function scrollToY(y){
 }
 function showView(view){
   state.view=view;
-  const isCat=view==="category",isTips=view==="tips",isCmp=view==="comparisons",isProd=view==="products";
-  $("masthead").hidden=isCat||isTips||isCmp||isProd;
-  $("main").hidden=isCat||isTips||isCmp||isProd;
+  const isCat=view==="category",isTips=view==="tips",isCmp=view==="comparisons",isProd=view==="products",isInfo=!!INFO_PAGES[view];
+  $("masthead").hidden=isCat||isTips||isCmp||isProd||isInfo;
+  $("main").hidden=isCat||isTips||isCmp||isProd||isInfo;
   $("categoryMain").hidden=!isCat;
   $("tipsMain").hidden=!isTips;
   $("comparisonsMain").hidden=!isCmp;
   $("productsMain").hidden=!isProd;
-  $("skipLink").setAttribute("href",isCat?"#categoryMain":isTips?"#tipsMain":isCmp?"#comparisonsMain":isProd?"#productsMain":"#main");
+  Object.keys(INFO_PAGES).forEach(v=>{$("info-"+v).hidden=view!==v;});
+  $("skipLink").setAttribute("href",isCat?"#categoryMain":isTips?"#tipsMain":isCmp?"#comparisonsMain":isProd?"#productsMain":isInfo?"#info-"+view:"#main");
   const top=$("topSearchInput");
   top.value=isCat?state.page.query:state.query;
   top.placeholder=isCat?("ابحث داخل "+catName(state.page.cat)+"…"):(window.innerWidth<=640?"ابحث عن منتج…":"ابحث عن سماعة، ماوس، شاشة…");
@@ -3543,6 +3733,7 @@ function showView(view){
   else if(isTips){document.title="نصائح قبل الشراء — قنّاص";}
   else if(isCmp){document.title="المقارنات المؤكدة — قنّاص";renderComparisonsPage();}
   else if(isProd){document.title="كل المنتجات — قنّاص";renderProductsPage();}
+  else if(isInfo){document.title=INFO_PAGES[view]+" — قنّاص";renderPrivacyControls();}
   else updateSeo(state.cat);
 }
 function navigateCategory(cat,opts){
@@ -3605,7 +3796,7 @@ function navigateSection(view,opts){
   const entry={v:1,view:view,home:homeSnap(),page:pageSnap(),overlay:null,scroll:0};
   try{if(opts.replace)history.replaceState(entry,"",location.pathname+"#/"+view);else history.pushState(entry,"",location.pathname+"#/"+view);}catch(e){}
   showView(view);window.scrollTo(0,0);
-  const t=$(view==="comparisons"?"comparisonsTitle":"productsTitle");if(t)t.focus({preventScroll:true});
+  const t=$(view==="comparisons"?"comparisonsTitle":view==="products"?"productsTitle":"info-"+view+"-title");if(t)t.focus({preventScroll:true});
 }
 function homeUrl(section){
   const u=new URL(location.href);u.search="";
@@ -3681,7 +3872,7 @@ function applyEntry(entry){
      $("drawer").contains(document.activeElement))$("menuBtn").focus();
   if(!entry||entry.v!==1){
     const route=parseHashRoute();
-    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products")){
+    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products"||INFO_PAGES[route.view])){
       showView(route.view);
       try{history.replaceState({v:1,view:route.view,home:homeSnap(),page:pageSnap(),overlay:null,scroll:0},"",location.pathname+"#/"+route.view);}catch(e){}
       scrollToY(0);
@@ -4384,7 +4575,7 @@ function init(){
       showView(entry.view);
       return;
     }
-    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products")){
+    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products"||INFO_PAGES[route.view])){
       showView(route.view);
       try{history.replaceState({v:1,view:route.view,home:homeSnap(),page:pageSnap(),overlay:null,scroll:0},"",location.pathname+"#/"+route.view);}catch(e){}
       return;
@@ -4411,7 +4602,7 @@ function init(){
   addEventListener("hashchange",()=>{
     if(location.hash===ignoreHash){ignoreHash="";return;}
     const route=parseHashRoute();
-    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products")){
+    if(route&&(route.view==="tips"||route.view==="comparisons"||route.view==="products"||INFO_PAGES[route.view])){
       if(state.view!==route.view){if(route.view==="tips")navigateTips({replace:true,skipSave:true});else navigateSection(route.view,{replace:true,skipSave:true});}
       return;
     }
@@ -4447,6 +4638,12 @@ function init(){
   document.addEventListener("click",e=>{
     const tipsLink=e.target.closest("a[data-tips-link]");
     if(tipsLink){e.preventDefault();navigateTips();return;}
+    const infoLink=e.target.closest("a[data-info-link]");
+    if(infoLink){e.preventDefault();const v=(infoLink.getAttribute("href")||"").replace("#/","");if(INFO_PAGES[v])navigateSection(v);return;}
+    const sharePage=e.target.closest("[data-share-page]");
+    if(sharePage){const v=sharePage.getAttribute("data-share-page");const url=location.origin+location.pathname+"#/"+v;
+      (async()=>{try{if(navigator.share){await navigator.share({title:INFO_PAGES[v]+" — قنّاص",url});return;}
+      await navigator.clipboard.writeText(url);toast("نسخنا رابط الصفحة");}catch(err){}})();return;}
     const catLink=e.target.closest("a[data-cat-link]");
     if(catLink){
       e.preventDefault();
@@ -4469,7 +4666,7 @@ function init(){
       window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
       return;
     }
-    if((state.view!=="home")&&id&&id!=="categoryMain"&&id!=="tipsMain"&&id!=="comparisonsMain"&&id!=="productsMain"&&document.getElementById(id)){
+    if((state.view!=="home")&&id&&id!=="categoryMain"&&id!=="tipsMain"&&id!=="comparisonsMain"&&id!=="productsMain"&&!id.startsWith("info-")&&document.getElementById(id)){
       e.preventDefault();
       navigateHome(id==="main"?{scroll:0}:{section:id});
       return;
@@ -4507,6 +4704,7 @@ function init(){
   });
   load();
 }
+if(!AD_SLOTS_ENABLED)document.querySelectorAll("[data-ad-slot]").forEach(el=>el.remove());
 document.addEventListener("DOMContentLoaded",init);
 </script>
 </body>
