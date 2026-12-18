@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <!-- خصوصية: لا إحالة لأي جهة خارجية، ولا اتصالات إلا لنفس الأصل؛ الصور الخارجية للمنتجات فقط.
      الخطوط ما زالت من Google (لا نسخة محلية مرخصة متاحة في المشروع) لكن بلا Referrer وبلا preconnect. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; worker-src 'none'; manifest-src 'self'; media-src 'self'; upgrade-insecure-requests">
 <meta name="color-scheme" content="light dark">
 <script>try{var qTheme=localStorage.getItem("qannas:theme:v1");if(qTheme!=="dark")qTheme="light"; /* الفاتح رئيسي افتراضيًا بطلب محمد؛ الداكن باختيار المستخدم فقط */document.documentElement.dataset.theme=qTheme;}catch(e){document.documentElement.dataset.theme="light";}</script>
 <title>قنّاص — يصيد أرخص سعر | مقارنة أسعار القيمنق في السعودية</title>
@@ -2704,7 +2704,7 @@ const state={products:[],matches:[],cat:"",query:"",sort:"featured",
   view:"home",page:{cat:"",query:"",sort:"featured",onlyAvailable:false,onlyMatched:false,onlyFavorites:false,priceRange:"",shown:18}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?String(u):"";
+const safeUrl=u=>/^https:\/\//i.test(String(u||""))?String(u):""; /* https فقط: لا روابط شراء أو صور غير مشفرة */
 const priceOf=p=>{let n=Number(p&&p.price_sar);if(!(Number.isFinite(n)&&n>0)&&p&&String(p.currency||"SAR").toUpperCase()==="SAR")n=Number(p.price);return Number.isFinite(n)&&n>0?n:null;};
 /* نسبة التوفير من الأسعار نفسها (الفرق ÷ الأغلى ×100) لا من الحقل المخزن؛ offers مرتبة تصاعديًا عند الاستدعاء */
 const savingPct=offers=>{const lo=priceOf(offers[0]),hi=priceOf(offers[offers.length-1]);return hi>0&&lo!==null?(hi-lo)/hi*100:NaN;};
@@ -2748,7 +2748,7 @@ function imgHtml(item,alt,priority){
   const src=safeUrl(item&&item.image);
   if(!src)return placeholderHtml();
   return '<img src="'+esc(src)+'" alt="'+esc(alt||"صورة منتج")+'" width="600" height="600" decoding="async" referrerpolicy="no-referrer" '+
-    (priority===true?'fetchpriority="high"':priority==='eager'?'loading="eager"':'loading="lazy"')+' onerror="imgFail(this)">';
+    (priority===true?'fetchpriority="high"':priority==='eager'?'loading="eager"':'loading="lazy"')+' data-img-fallback="1">';
 }
 window.imgFail=function(el){
   const src=el.currentSrc||el.src||"";
@@ -2765,6 +2765,9 @@ window.imgFail=function(el){
   }
   el.outerHTML=placeholderHtml();
 };
+/* معالجات صور مفوضة بدل onerror مضمّن: سطح حقن أصغر */
+document.addEventListener("error",e=>{const t=e.target;if(!(t instanceof HTMLImageElement))return;if(t.dataset.imgFallback)window.imgFail(t);else if(t.dataset.imgRemove)t.remove();},true);
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-reload]"))location.reload();});
 function modelLine(item){
   const parts=[];
   if(item&&item.model)parts.push(String(item.model));
@@ -3150,7 +3153,7 @@ function renderLead(){
 /* ===== المقارنات المؤكدة ===== */
 /* ختم «صيدة» PNG الأصلي المقصوص من التصميم المعتمد */
 function sealHtml(eager){
-  return '<img class="q-seal q-seal-sm" src="'+SEAL_SRC+'" width="440" height="440" alt="ختم صيدة: أرخص عرض" loading="'+(eager?"eager":"lazy")+'" decoding="async">';
+  return '<img class="q-seal q-seal-sm" src="'+esc(SEAL_SRC)+'" width="440" height="440" alt="ختم صيدة: أرخص عرض" loading="'+(eager?"eager":"lazy")+'" decoding="async">';
 }
 function offerHtml(o,i,offers,sourceKey){
   const store=storeName(o.store);
@@ -3587,7 +3590,7 @@ function renderTray(alertMsg){
   document.body.classList.toggle("tray-on",state.compare.length>0);
   $("trayItems").innerHTML=state.compare.map((p,i)=>{
     const src=safeUrl(p.image);
-    return '<span class="tray-item">'+(src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">':"")+
+    return '<span class="tray-item">'+(src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-img-remove="1">':"")+
       '<span class="tn">'+esc(p.title)+'</span><span class="tp num">'+fmt(priceOf(p))+' ر.س</span>'+
       '<button type="button" data-remove="'+i+'" aria-label="إزالة '+esc(p.title)+' من المقارنة">×</button></span>';
   }).join("");
@@ -4203,7 +4206,7 @@ function goBrowse(){
 
 /* ===== التحميل ===== */
 function showError(){
-  const html='<div class="error-box"><p class="big">تعذر تحميل الأسعار</p><p>حدث خطأ أثناء جلب بيانات المنتجات. تحقق من الاتصال ثم حاول مرة أخرى.</p><button class="btn" type="button" onclick="location.reload()">إعادة المحاولة</button></div>';
+  const html='<div class="error-box"><p class="big">تعذر تحميل الأسعار</p><p>حدث خطأ أثناء جلب بيانات المنتجات. تحقق من الاتصال ثم حاول مرة أخرى.</p><button class="btn" type="button" data-reload="1">إعادة المحاولة</button></div>';
   $("leadBox").innerHTML=html;
   $("versusGrid").innerHTML=html;
   $("cheapGrid").innerHTML=html;

@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from connectors import aliexpress_api, cazasouq, noon_admitad
-from connectors.base import parse_jsonld_product
+from connectors.base import fetch_bytes_https, parse_jsonld_product
 from matching import amazon_affiliate_url, build_matches, pair_score
 
 HTML = """<html><head><script type="application/ld+json">
@@ -77,7 +77,25 @@ def test_cazasouq_sar_display_price():
     assert it["availability"] == "out_of_stock"
 
 
+def test_security_guards():
+    # روابط غير مشفرة تُرفض قبل أي طلب شبكة
+    for bad in ("http://example.com/feed", "file:///etc/passwd", "javascript:alert(1)"):
+        try:
+            fetch_bytes_https(bad)
+            raise AssertionError(f"accepted {bad}")
+        except ValueError:
+            pass
+    # ملف أسعار فيه تعريفات كيانات (هجوم تضخيم) يُرفض
+    evil = ('<?xml version="1.0"?><!DOCTYPE x [<!ENTITY a "xxxxxxxxxx">]>'
+            '<yml_catalog><shop><offers></offers></shop></yml_catalog>')
+    try:
+        noon_admitad.parse_feed(evil)
+        raise AssertionError("accepted ENTITY feed")
+    except ValueError:
+        pass
+
+
 if __name__ == "__main__":
     test_jsonld(); test_noon_feed()
-    test_aliexpress_signing_and_idle(); test_noon_idle_without_env(); test_matching_strict(); test_cazasouq_sar_display_price()
+    test_aliexpress_signing_and_idle(); test_noon_idle_without_env(); test_matching_strict(); test_cazasouq_sar_display_price(); test_security_guards()
     print("all offline tests passed")
