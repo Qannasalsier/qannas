@@ -42,6 +42,56 @@ def test_aliexpress_signing_and_idle():
     assert items == [] and "not set" in report["errors"][0]
 
 
+def _ali_payload(rows):
+    return {"aliexpress_affiliate_product_query_response": {"resp_result": {
+        "resp_code": 200, "resp_msg": "Call succeeds",
+        "result": {"products": {"product": rows}}}}}
+
+
+def _ali_row(**over):
+    row = {"product_id": 1, "product_title": "Logitech G435 Wireless Gaming Headset",
+           "target_sale_price": "39.99", "target_original_price": "59.99",
+           "target_sale_price_currency": "USD", "evaluate_rate": "97.5%",
+           "lastest_volume": 320, "shop_id": 123, "shop_name": "Trusted Store",
+           "promotion_link": "https://s.click.aliexpress.com/e/x",
+           "product_main_image_url": "https://img/x.jpg"}
+    row.update(over); return row
+
+
+def test_aliexpress_filter():
+    good = aliexpress_api.parse_products(_ali_payload([_ali_row()]), "gaming headset")[0]
+    assert good["filter_passed"] and good["comparison_eligible"] is False
+    # عينة التشغيل الحقيقي: حامل وحزام وكابل رخيصة كلها مرفوضة
+    sample = [
+        _ali_row(product_id=2, product_title="Adjustable hand strap cable for game controller",
+                 target_sale_price="0.12", evaluate_rate="95.1%", lastest_volume=None),
+        _ali_row(product_id=3, product_title="Universal gaming headset holder wall hook",
+                 target_sale_price="0.71", evaluate_rate=None, lastest_volume=None),
+        _ali_row(product_id=4, product_title="3.5mm audio splitter cable for gaming headset",
+                 target_sale_price="0.35", evaluate_rate=None, lastest_volume=None),
+        _ali_row(product_id=5, product_title="100pcs disposable headset ear pads cover",
+                 target_sale_price="0.78", evaluate_rate=None, lastest_volume=None),
+    ]
+    rejected = aliexpress_api.parse_products(_ali_payload(sample), "gaming headset")
+    assert all(not it["filter_passed"] for it in rejected)
+    assert all("accessory_or_spare_part" in it["filter_reasons"] for it in rejected)
+    assert all("below_category_price_floor" in it["filter_reasons"] for it in rejected)
+    # ملحق غالٍ لا يمر، وسعر مستخدم جديد/خصم عميق لا يُعرض كسعر عام
+    pricey_accessory = aliexpress_api.parse_products(
+        _ali_payload([_ali_row(product_title="Premium gaming headset stand")]), "gaming headset")[0]
+    assert "accessory_or_spare_part" in pricey_accessory["filter_reasons"]
+    new_user = aliexpress_api.parse_products(
+        _ali_payload([_ali_row(target_sale_price="9.99", target_original_price="99.99")]),
+        "gaming headset")[0]
+    assert "deep_discount_suspected_new_user_price" in new_user["filter_reasons"]
+    weak_seller = aliexpress_api.parse_products(
+        _ali_payload([_ali_row(evaluate_rate="90%", lastest_volume=3, shop_name=None)]),
+        "gaming headset")[0]
+    assert "rating_missing_or_below_95" in weak_seller["filter_reasons"]
+    assert "sales_30d_missing_or_below_50" in weak_seller["filter_reasons"]
+    assert "seller_unidentified" in weak_seller["filter_reasons"]
+
+
 def test_noon_idle_without_env():
     items, report = noon_admitad.collect()
     assert items == [] and "not set" in report["errors"][0]
@@ -97,5 +147,5 @@ def test_security_guards():
 
 if __name__ == "__main__":
     test_jsonld(); test_noon_feed()
-    test_aliexpress_signing_and_idle(); test_noon_idle_without_env(); test_matching_strict(); test_cazasouq_sar_display_price(); test_security_guards()
+    test_aliexpress_signing_and_idle(); test_aliexpress_filter(); test_noon_idle_without_env(); test_matching_strict(); test_cazasouq_sar_display_price(); test_security_guards()
     print("all offline tests passed")

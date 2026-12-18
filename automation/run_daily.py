@@ -121,16 +121,23 @@ def merge(new_items, reports):
     report["daily"] = {
         "updated_at": now,
         "stores": {r["store"]: {"requests": r["requests"], "items": r["items"],
-                                 "errors": r["errors"], "diagnostics": r.get("diagnostics", [])} for r in reports},
+                                 "errors": r["errors"], "diagnostics": r.get("diagnostics", []),
+                                 "filter": r.get("filter")} for r in reports},
         "products_by_store": dict(Counter(p["store"] for p in products)),
         "total_products": len(products),
         "confirmed_matches": len(matches_v2),
         "aliexpress_preview": {
             "count": len(preview_items),
             "merged": False,
-            "sample": [{"title": it.get("title"), "price": it.get("price"),
-                        "currency": it.get("currency"), "url": it.get("url"),
-                        "rating": it.get("rating")}
+            "sample": [{"title": it.get("title"), "category": it.get("category"),
+                        "price": it.get("price"), "currency": it.get("currency"),
+                        "original_price": it.get("original_price"),
+                        "discount_pct": it.get("discount_pct"),
+                        "url": it.get("url"), "rating": it.get("rating"),
+                        "sales_30d": it.get("sales_30d"),
+                        "shop_name": it.get("shop_name"),
+                        "price_basis": it.get("price_basis"),
+                        "comparison_eligible": False}
                        for it in preview_items[:10]],
         },
     }
