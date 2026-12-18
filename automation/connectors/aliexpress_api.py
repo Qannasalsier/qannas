@@ -84,6 +84,20 @@ def parse_products(payload):
     return items
 
 
+def response_diagnostic(payload):
+    """رمز ورسالة الرد فقط، بلا أسرار أو محتوى منتجات."""
+    if not isinstance(payload, dict):
+        return {"resp_code": None, "resp_msg": "non-object response"}
+    err = payload.get("error_response") or {}
+    body = payload.get("aliexpress_affiliate_product_query_response") or {}
+    result = body.get("resp_result") or {}
+    return {
+        "resp_code": result.get("resp_code", err.get("code")),
+        "resp_msg": str(result.get("resp_msg") or err.get("msg") or err.get("sub_msg") or "")[:200],
+        "request_id": body.get("request_id") or err.get("request_id"),
+    }
+
+
 def collect(keywords=("gaming headset",), fetcher=None):
     app_key = os.environ.get("ALIEXPRESS_APP_KEY", "").strip()
     secret = os.environ.get("ALIEXPRESS_APP_SECRET", "").strip()
@@ -91,20 +105,21 @@ def collect(keywords=("gaming headset",), fetcher=None):
     if not (app_key and secret and tracking_id):
         return [], {"store": STORE, "requests": 0, "items": 0,
                     "errors": ["ALIEXPRESS_APP_KEY/SECRET/TRACKING_ID not set — connector idle"]}
-    items, errors = [], []
+    items, errors, diagnostics = [], [], []
     for kw in keywords:
         try:
             payload = _call("aliexpress.affiliate.product.query", {
                 "keywords": kw,
                 "tracking_id": tracking_id,
                 "ship_to_country": "SA",
-                "target_currency": "SAR",
+                "target_currency": "USD",  # SAR غير مدعومة في قائمة عملات الواجهة
                 "target_language": "AR",
                 "page_size": 50,
                 "sort": "SALE_PRICE_ASC",
             }, app_key, secret)
+            diagnostics.append({"keywords": kw, **response_diagnostic(payload)})
             items.extend(parse_products(payload))
         except Exception as e:
             errors.append(f"{kw}: {e}")
     return items, {"store": STORE, "requests": len(keywords),
-                   "items": len(items), "errors": errors}
+                   "items": len(items), "errors": errors, "diagnostics": diagnostics}

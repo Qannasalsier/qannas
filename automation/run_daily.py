@@ -121,7 +121,7 @@ def merge(new_items, reports):
     report["daily"] = {
         "updated_at": now,
         "stores": {r["store"]: {"requests": r["requests"], "items": r["items"],
-                                 "errors": r["errors"]} for r in reports},
+                                 "errors": r["errors"], "diagnostics": r.get("diagnostics", [])} for r in reports},
         "products_by_store": dict(Counter(p["store"] for p in products)),
         "total_products": len(products),
         "confirmed_matches": len(matches_v2),
