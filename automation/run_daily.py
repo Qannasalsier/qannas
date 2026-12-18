@@ -70,11 +70,14 @@ def enrich(products):
 def merge(new_items, reports):
     data = json.loads(PRODUCTS_JSON.read_text(encoding="utf-8"))
     products = data.get("products", [])
-    refreshed = {r["store"] for r in reports if r.get("items")}
-    new_keys = {(it["store"], it["url"]) for it in new_items}
-    products = [p for p in products
-                if p.get("store") not in refreshed
-                or (p.get("store"), p.get("url")) in new_keys]
+    previous_total = len(products)
+    # منتجات علي إكسبريس تُراجع يدويًا قبل دخولها الموقع: تُحفظ عينة
+    # منها في التقرير فقط ولا تُدمج في الكتالوج الحي تلقائيًا.
+    preview_items = [it for it in new_items if it.get("store") == "aliexpress"]
+    new_items = [it for it in new_items if it.get("store") != "aliexpress"]
+    # الدمج تحديث وإضافة فقط: لا حذف لمنتجات قائمة لم ترد في تشغيل
+    # اليوم (المنتجات المختارة جزء صغير من الكتالوج، وحذف الباقي
+    # كان سيقلّص الموقع من 1023 منتجًا إلى بضع مئات).
     index = {(p.get("store"), p.get("url")): i for i, p in enumerate(products)}
     added = updated = 0
     seen_sku = {(p.get("store"), str(p.get("sku"))) for p in products if p.get("sku")}
@@ -93,7 +96,18 @@ def merge(new_items, reports):
                 seen_sku.add(sku_key)
             added += 1
     enrich(products)
-    matches_v2 = build_matches(products)
+    # المقارنات المؤكدة مدققة يدويًا (191): إعادة بنائها آليًا تخفضها
+    # إلى نحو 108، فتُحفظ كما هي وتُحدّث أسعار عروضها من المنتجات.
+    matches_v2 = data.get("matches_v2") or build_matches(products)
+    by_key = {(p.get("store"), p.get("url")): p for p in products}
+    for match in matches_v2:
+        for offer in match.get("offers", []):
+            p = by_key.get((offer.get("store"), offer.get("url")))
+            if p:
+                for field in ("price", "price_sar", "currency", "availability",
+                              "rating", "reviews", "image", "tax_included"):
+                    if p.get(field) is not None:
+                        offer[field] = p[field]
     now = datetime.now(timezone.utc).isoformat()
     data["products"] = products
     data["matches_v2"] = matches_v2
@@ -111,7 +125,18 @@ def merge(new_items, reports):
         "products_by_store": dict(Counter(p["store"] for p in products)),
         "total_products": len(products),
         "confirmed_matches": len(matches_v2),
+        "aliexpress_preview": {
+            "count": len(preview_items),
+            "merged": False,
+            "sample": [{"title": it.get("title"), "price": it.get("price"),
+                        "currency": it.get("currency"), "url": it.get("url"),
+                        "rating": it.get("rating")}
+                       for it in preview_items[:10]],
+        },
     }
+    if len(products) < previous_total:
+        raise RuntimeError(
+            f"رفض الكتابة: الكتالوج تقلّص من {previous_total} إلى {len(products)}")
     data["report"] = report
     text = json.dumps(data, ensure_ascii=False, indent=1)
     PRODUCTS_JSON.write_text(text, encoding="utf-8")
