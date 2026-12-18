@@ -58,6 +58,13 @@ img{max-width:100%}
 
 
 /* ===== الشريط المتحرك ===== */
+.coupons{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.coupon{flex:1 1 280px;display:flex;align-items:center;gap:12px;border:1.5px dashed var(--green);border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.55)}
+.coupon-store{font-weight:800;color:var(--green)}
+.coupon-terms{font-size:13px;color:#5F6257}
+.coupon-code{font-weight:800;letter-spacing:1px;border:1.5px solid var(--ink);border-radius:8px;padding:6px 12px;background:#fff}
+.coupon-copy{min-height:44px;border:2px solid var(--ink);border-radius:999px;background:var(--green);color:#F2F7EE;font-weight:800;padding:7px 18px;cursor:pointer}
+@media(max-width:640px){.coupon{flex-wrap:wrap}}
 .ticker{display:flex;align-items:stretch;background:#1D1F1A;color:#F6F1E2;border-bottom:3px double var(--gold-bg);min-height:48px}
 /* الشريط العلوي ملغي مؤقتًا بطلب محمد 2026-12-18 (بلا فائدة حاليًا)؛
    يُعاد تفعيله لأكواد الخصم لاحقًا بقلب TICKER_ENABLED إلى true فقط */
@@ -2379,6 +2386,7 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     </nav>
   </div>
 </header>
+<section class="wrap coupons" id="couponsBar" aria-label="أكواد خصم رسمية" hidden></section>
 
 <div class="wrap sticky-search" role="search" aria-label="بحث سريع في المنتجات">
   <form id="topSearchForm">
@@ -3090,6 +3098,25 @@ const Motion=(()=>{
 /* ===== الشريط المتحرك ===== */
 const AD_SLOTS_ENABLED=true; /* أماكن إعلان تجريبية غير مفعلة؛ false يخفيها كلها. لا كود إعلانات ولا تتبع حاليًا */
 const INFO_PAGES={about:"من نحن",contact:"اتصل بنا",privacy:"سياسة الخصوصية",disclosure:"إفصاح الإعلانات والتسويق بالعمولة",methodology:"كيف نجمع الأسعار ونطابقها"};
+
+/* أكواد خصم رسمية فقط: مصدرها حساب الأفلييت نفسه، وتنتهي تلقائيًا بتاريخها */
+const COUPONS=[
+ {store:"نون",code:"QRS01",terms:"خصم حتى 10% حسب شروط نون · الحد الأدنى حسب شروط المتجر",expires:"2026-12-31",source:"حساب نون للأفلييت"}
+];
+function renderCoupons(){
+ const bar=$("couponsBar"); if(!bar)return;
+ const today=new Date(); today.setHours(0,0,0,0);
+ const live=COUPONS.filter(c=>new Date(c.expires+"T23:59:59")>=today);
+ if(!live.length){bar.hidden=true;return;}
+ bar.hidden=false;
+ bar.innerHTML=live.map(c=>'<div class="coupon"><div><div class="coupon-store">كود خصم '+esc(c.store)+'</div><div class="coupon-terms">'+esc(c.terms)+' · ينتهي '+esc(c.expires)+'</div></div><span class="coupon-code num" dir="ltr">'+esc(c.code)+'</span><button class="coupon-copy" type="button" data-copy-code="'+esc(c.code)+'">انسخ الكود</button></div>').join("");
+ bar.querySelectorAll("[data-copy-code]").forEach(b=>b.addEventListener("click",async()=>{
+   try{await navigator.clipboard.writeText(b.dataset.copyCode);b.textContent="تم النسخ ✓";}
+   catch(e){b.textContent=b.dataset.copyCode;}
+   setTimeout(()=>b.textContent="انسخ الكود",2000);
+ }));
+}
+renderCoupons();
 const TICKER_ENABLED=false; /* ملغي مؤقتًا بطلب محمد 2026-12-18؛ true يعيده كما كان (لأكواد الخصم لاحقًا) */
 const TICKER_MAX=24; /* أقوى ~24 مقارنة فقط في الشريط */
 const LS_TICKER="qannas:ticker-paused:v1";
