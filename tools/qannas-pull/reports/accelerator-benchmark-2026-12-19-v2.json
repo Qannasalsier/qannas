@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-19",
+  "data": "model-6/products.json (2078 products, 222 matches; deploy/products.json is 1023/191)",
+  "method": {
+    "cold": "fresh process, first accelerate(), fresh in-memory Memory (no gate cache, empty title caches)",
+    "warm": "second accelerate() in same process with same Memory (gate cache hits; title memoization persists in-process)",
+    "reps_1x": "5 fresh processes per version, interleaved base/new; median reported",
+    "reps_synthetic": "3 reps per version/scale; median reported. Baseline synthetic reps ran in one process (it has no cross-run cache, so reps are cold-equivalent); new synthetic reps are fresh processes.",
+    "synthetic": "catalog duplicated 2x/4x locally only: store suffix __synN, url suffix ?syn=N; titles/ids/prices unchanged, so title-cache hits across copies inflate synthetic speedup vs a catalog of distinct titles",
+    "baseline_copy": "/tmp/comparison_accelerator_baseline.py (762 lines, pre-change)"
+  },
+  "results_median_s": {
+    "1x_2078":  {"base_cold": 3.175, "new_cold": 0.974, "cold_speedup": 3.26,
+                 "base_warm": 0.945, "new_warm": 0.216, "warm_speedup": 4.38,
+                 "base_cold_runs": [3.243, 3.175, 3.160, 3.163, 3.195],
+                 "new_cold_runs": [0.988, 0.974, 0.972, 0.975, 0.973],
+                 "base_warm_runs": [0.968, 0.945, 0.948, 0.916, 0.924],
+                 "new_warm_runs": [0.214, 0.208, 0.253, 0.216, 0.239],
+                 "pairs_generated": 7014},
+    "2x_4156":  {"base_cold": 13.204, "new_cold": 1.994, "cold_speedup": 6.62,
+                 "base_warm": 2.616, "new_warm": 0.547, "warm_speedup": 4.78,
+                 "pairs_generated": 20201},
+    "4x_8312":  {"base_cold": 49.556, "new_cold": 5.069, "cold_speedup": 9.78,
+                 "base_warm": 6.120, "new_warm": 2.084, "warm_speedup": 2.94,
+                 "pairs_generated": 54874}
+  },
+  "recall_same_process_full_signature": {
+    "signature": "multiset of (pair_id, verdict, score, flags, evidence_index, gate_evidence, gate_soft, a store/url/title, b store/url/title)",
+    "1x": {"candidates": 1126, "missing": 0, "extra": 0, "identical": true},
+    "2x": {"candidates": 5923, "missing": 0, "extra": 0, "identical": true},
+    "4x": {"candidates": 24786, "missing": 0, "extra": 0, "identical": true},
+    "note": "Candidate counts vary between fresh processes in BOTH versions (e.g. 1x accept 8 or 14): pre-existing nondeterminism in comparison_tools.canonical_brand, which picks hit[0] from a set of known brands (hash-seed order). Not introduced here and outside the allowed files; same-process base vs new is byte-identical in outcome. Recommend sorting that set in comparison_tools separately."
+  },
+  "changes_only_comparison_accelerator_py": [
+    "LRU memoization (maxsize 32768) of pure title functions: normalize, distinctive_model_tokens (tuple), core_words (frozenset), colors_of both variants (frozenset), extract_attrs; plus bounded dict caches for canonical_brand (store,brand,title) and fingerprint (gtin,mpn,asin,title)",
+    "Memoized versions installed into model_index/comparison_tools namespaces only during accelerate() under a lock, originals always restored (try/finally); pair_gate logic unchanged, it remains final judge",
+    "Features precomputes: version families (v/gen/mk), model_suffix via token adjacency (verified equal to old regex on all 2078 products), key/key_str/https_ok/raw_id_tuple; spec signature precompiled, empty families dropped, cached by normalized title",
+    "prefilter uses precomputed families/https/raw ids; generate_pairs dedupes preserving order instead of sorted(set()); decision lookup skipped when no decisions; pair_id from precomputed key strings",
+    "No parallelism added: after memoization gate phase is ~0.19s of ~0.97s cold at 1x, process-pool overhead/risk not justified; no disk feature cache (in-process memo + existing on-disk gate Memory already cover warm runs)"
+  ],
+  "tests": {
+    "command": "python3 -m unittest discover -s tests (in tools/qannas-pull)",
+    "result": "Ran 141 tests, OK (expected failures=13, pre-existing)",
+    "accelerator_only": "11 tests OK"
+  },
+  "not_done": "No site data, comparison_tools/filter_gate/identity_audit, or main touched; no publish, no GitHub push."
+}

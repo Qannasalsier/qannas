@@ -89,26 +89,58 @@ def canonical_brand(p):
     if raw and raw_nospace != store and raw_nospace not in ("infiniarc",):
         cand = BRAND_ALIASES.get(raw) or raw_nospace
     title = normalize(p.get("title") or "")
-    title_brand = None
-    for ar, en in BRAND_ALIASES.items():
-        if ar in title: title_brand = en; break
+    # حتمي بين العمليات: الأسبق ظهورًا في العنوان يفوز، ثم الأطول، ثم أبجديًا.
+    # (قبلًا hit[0] من set فتذبذب الاختيار مع hash randomization.)
+    # مرادف عربي ككلمة/عبارة كاملة فقط («موديل» ليست «ديل»)
+    padded = f" {title} "
+    ar_hits = [(padded.find(f" {ar} "), -len(ar), en)
+               for ar, en in BRAND_ALIASES.items() if f" {ar} " in padded]
+    title_brand = min(ar_hits)[2] if ar_hits else None
     if not title_brand:
-        known = {"logitech","razer","sony","microsoft","nintendo","hyperx",
+        known = ("logitech","razer","sony","microsoft","nintendo","hyperx",
                  "steelseries","corsair","asus","msi","samsung","lg","dell",
                  "jbl","soundcore","anker","redragon","keychron","astro",
                  "gigabyte","aoc","benq","koorui","acer","xiaomi","ugreen",
                  "gameon","xpg","adata","atk","devo","datazone","colorful",
                  "turtlebeach","lianli","coolermaster","twistedminds","zowie",
-                 "glorious","pulsar","attackshark","nubwo","hp","lenovo","apple"}
+                 "glorious","pulsar","attackshark","nubwo","hp","lenovo","apple")
         nospace = title.replace(" ", "")
-        hit = [w for w in known if w in nospace[:40]]
-        title_brand = hit[0] if hit else None
+        head = nospace[:40]
+        hit = []
+        for w in known:
+            if len(w) <= 3:  # lg/hp/msi: كلمة كاملة فقط، لا داخل كلمة أخرى
+                m = re.search(rf"\b{w}\b", title)
+                if m and len(title[:m.start()].replace(" ", "")) < 40:
+                    hit.append((len(title[:m.start()].replace(" ", "")), -len(w), w))
+            elif w in head:
+                hit.append((head.find(w), -len(w), w))
+        title_brand = min(hit)[2] if hit else None
     b = title_brand or cand
     if b: b = SUBBRAND.get(b, b)
     return b
 
 def _norm_id(v):
     return re.sub(r"[^0-9a-z]", "", str(v or "").lower()).lstrip("0") or None
+
+_GENERIC_ID = {"unknown", "default", "standard", "black", "white", "gaming",
+               "product", "item", "none", "null", "na", "oem", "original"}
+def decisive_id_keys(p):
+    """مفاتيح معرّف حاسمة من sku/mpn/gtin (عبر الحقول): EAN مدفون في SKU
+    (GK-<EAN>)، ومعرّف مصنّع طويل مميز (حروف+أرقام، ≥7، ≥4 رموز مختلفة).
+    SKU عام/قصير/رقمي داخلي للمتجر ليس دليل هوية."""
+    keys = set()
+    for k in ("sku", "mpn", "gtin"):
+        raw = str(p.get(k) or "")
+        for run in re.findall(r"\d{12,14}", raw):
+            keys.add("ean:" + (run.lstrip("0") or run))
+        norm = _norm_id(raw)
+        if (norm and len(norm) >= 7 and len(set(norm)) >= 4
+                and any(c.isdigit() for c in norm)
+                and any(c.isalpha() for c in norm)
+                and norm not in _GENERIC_ID
+                and not re.fullmatch(r"(?:sku|item|prod|product|ref)\d+", norm)):
+            keys.add("id:" + norm)
+    return keys
 
 def pair_gate(a, b, require_explicit=True, existing=False):
     """بوابة زوج مقارنة. قبول = مؤكد بأدلة؛ مراجعة = مرشح ناقص إثبات؛
@@ -177,6 +209,11 @@ def pair_gate(a, b, require_explicit=True, existing=False):
             shared_id = f"{k.upper()} مشترك {va}"; evidence.append(shared_id)
         elif va and vb and va != vb and k in ("gtin", "mpn", "model"):
             soft.append(f"{k.upper()} مختلف بعد التطبيع: {va} مقابل {vb} — نسخة إقليمية؟")
+    # معرّف حاسم عبر sku/mpn/gtin (EAN مدفون/SKU مصنّع مميز): يحسم غياب
+    # اللون ويكفي دليل هوية، لكنه لا يلغي أي تعارض صريح أو soft آخر.
+    decisive_id = decisive_id_keys(a) & decisive_id_keys(b)
+    if decisive_id and not shared_id:
+        evidence.append(f"معرّف حاسم مشترك {sorted(decisive_id)}")
     ma = set(distinctive_model_tokens(a.get("title", "")))
     mb = set(distinctive_model_tokens(b.get("title", "")))
     shared_model = ma & mb
@@ -194,7 +231,8 @@ def pair_gate(a, b, require_explicit=True, existing=False):
     if wa and wb and not (wa & wb) and arabic(a.get("title")) != arabic(b.get("title")) \
             and not (shared_model and ba and ba == bb):
         soft.append("اسم عربي × إنجليزي — لا تعارض اسم بلا دليل موديل/ماركة")
-    elif wa and wb and not (wa & wb) and not shared_id and not shared_model:
+    elif wa and wb and not (wa & wb) and not shared_id and not decisive_id \
+            and not shared_model:
         hard.append(f"اسم منتج مختلف: {sorted(wa)} مقابل {sorted(wb)}")
     elif wa and wb and not (wa & wb) and not (shared_model and ba and ba == bb):
         soft.append("اسم بلغة/صياغة مختلفة — الاعتماد على الموديل/المعرّف")
@@ -235,7 +273,7 @@ def pair_gate(a, b, require_explicit=True, existing=False):
                        and shared_model and ba and ba == bb
                        and all(re.search(r"motherboard|mainboard|لوحه", normalize(p.get("title") or ""))
                                for p in (a, b)))
-        if shared_id or pc_no_color:
+        if shared_id or pc_no_color or (decisive_id and not (ca and cb)):
             evidence.append("غياب اللون محسوم بمعرّف/فئة بلا variant لون")
         else:
             soft.append(color_soft)
@@ -244,8 +282,20 @@ def pair_gate(a, b, require_explicit=True, existing=False):
     # مسار اسم كلمي: ماركة+فئة+اسمان مميزان مشتركان (Arctis Nova, DualSense Edge)
     word_path = bool(ba and ba == bb and len(wa & wb) >= 2
                      and a.get("category") == b.get("category"))
+    # اسم واحد قوي (DualSense/Dual Sense/دول سينس بعد التطبيع): ماركة+لون
+    # متطابق تمامًا+فئة متطابقة+لا فرق إصدار/لاحقة/اتصال/اسم إضافي.
+    strong_single = bool(
+        ba and ba == bb and a.get("category")
+        and a.get("category") == b.get("category")
+        and wa == wb and len(wa) == 1 and len(next(iter(wa))) >= 7
+        and ca and ca == cb
+        and aa["version"] == ab["version"] and aa["suffix"] == ab["suffix"]
+        and aa["modes"] == ab["modes"])
+    if strong_single:
+        evidence.append(f"اسم مميز واحد قوي {sorted(wa)} مع ماركة/لون/فئة")
     if hard: verdict = "رفض"
-    elif soft or not (shared_id or shared_model or word_path):
+    elif soft or not (shared_id or decisive_id or shared_model
+                      or word_path or strong_single):
         if not soft: soft.append("أدلة هوية غير كافية للتأكيد")
         verdict = "مراجعة"
     else: verdict = "قبول"

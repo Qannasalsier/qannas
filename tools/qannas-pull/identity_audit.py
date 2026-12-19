@@ -12,7 +12,9 @@ canonical، الرابط النهائي بعد التحويل، خيارات var
 from __future__ import annotations
 import html as html_mod, json, re
 from urllib.parse import urlparse, unquote
-from model_index import COLORS, conflicts, extract_attrs, normalize, tokens, distinctive_model_tokens
+from model_index import (COLORS, conflicts, extract_attrs, normalize, tokens,
+                         distinctive_model_tokens)
+from model_index import colors_of as _model_colors_of
 
 EXTRA_COLORS = {
  "teal":"teal","cyan":"cyan","beige":"beige","brown":"brown","بني":"brown",
@@ -34,11 +36,10 @@ EXTRA_COLORS = {
 ALL_COLORS = dict(COLORS); ALL_COLORS.update(EXTRA_COLORS)
 
 def colors_of(text):
-    """ألوان جسم المنتج فقط: Red Switch/Blue LED/Blue VO!CE ليست لون جسم."""
-    t = normalize(text)
-    t = re.sub(r"\b(?:red|blue|brown|black|white|yellow|green|silver)\s+(?:switch|switches|led|voice)\b", " ", t)
-    t = re.sub(r"\bblue\s+vo\s*ce\b", " ", t)
-    return {ALL_COLORS[w] for w in t.split() if w in ALL_COLORS}
+    """ألوان جسم المنتج فقط — نفس دالة model_index حرفيًا (قاموس واحد،
+    تجريد «ال» التعريف، وألوان مزايا إنجليزية/عربية مجرّدة). EXTRA_COLORS
+    أعلاه كلها موجودة في COLORS بنفس القيم (مُتحقق)، فلا نسخة ثانية تنحرف."""
+    return _model_colors_of(text)
 
 def _meta(text, key):
     for pat in (rf'<meta[^>]+(?:property|name)=["\']{re.escape(key)}["\'][^>]+content=["\']([^"\']*)["\']',

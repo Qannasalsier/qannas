@@ -31,7 +31,9 @@ COLORS = {
  "بني":"brown","كريمي":"cream","كحلي":"navy","عنابي":"maroon","زيتي":"olive",
  "شفاف":"transparent","كربوني":"carbon","فيروزي":"teal","خزامي":"purple",
  "نعناعي":"mint","مرجاني":"coral","برونزي":"bronze","نحاسي":"copper",
- "زرقا":"blue","حمرا":"red","خضرا":"green","صفرا":"yellow","بيضا":"white","سودا":"black","فحمي":"gray","جرافيتي":"gray","رملي":"beige","عسكري":"olive"}
+ "زرقا":"blue","حمرا":"red","خضرا":"green","صفرا":"yellow","بيضا":"white","سودا":"black",
+ "زرقاء":"blue","حمراء":"red","خضراء":"green","صفراء":"yellow","بيضاء":"white","سوداء":"black",
+ "فحمي":"gray","جرافيتي":"gray","رملي":"beige","عسكري":"olive"}
 # كلمات تظليل: زيادتها على لون أساسي ليست لونًا ثانيًا
 SHADE_WORDS = {"carbon","coral","midnight","matte","jet","starlight","pure","true"}
 BRANDS = {"razer","logitech","sony","microsoft","nintendo","hyperx","steelseries",
@@ -54,11 +56,22 @@ def tokens(text):
 _FEATURE_COLOR = re.compile(
     r"\b(?:red|blue|brown|black|white|yellow|green|silver|purple|orange|pink|gray|grey|cream)"
     r"\s+(?:switch(?:es)?|led|voice|keycaps?)\b")
+# لون ميزة عربي: «سويتش احمر»/«مفتاح أحمر»/«إضاءة زرقاء» ليس لون جسم.
+# «مفاتيح» مستثناة عمدًا: «لوحة مفاتيح سوداء» لون جسم حقيقي.
+_AR_COLOR_WORD = (r"(?:ال)?(?:اسود|ابيض|احمر|ازرق|اخضر|وردي|ورديه|بنفسجي|فضي|فضيه|"
+                  r"ذهبي|رمادي|رماديه|اصفر|برتقالي|بني|كريمي|كحلي|عنابي|زيتي|شفاف|"
+                  r"كربوني|فيروزي|خزامي|نعناعي|مرجاني|برونزي|نحاسي|فحمي|"
+                  r"زرقا|حمرا|خضرا|صفرا|بيضا|سودا|زرقاء|حمراء|خضراء|صفراء|بيضاء|سوداء)")
+# اتجاه واحد فقط (ميزة ثم لونها): العكس يبتلع لون الجسم في «ابيض سويتش احمر»
+_AR_FEATURE_COLOR = re.compile(
+    r"(?:سويتش(?:ات)?|مفتاح|اضاءه|اضاءات|اناره|ليد)\s+" + _AR_COLOR_WORD + r"\b")
 def colors_of(text):
     """ألوان جسم المنتج فقط من قاموس واحد: Red Switch/Blue LED/Pure Copper/
-    Carbon Fiber/Blue Light/True Black ليست لون جسم. Carbon Black=black."""
+    Carbon Fiber/Blue Light/True Black/سويتش احمر/إضاءة زرقاء ليست لون جسم.
+    Carbon Black=black. «ال» التعريف تُجرّد (الأسود=اسود)."""
     t = " " + normalize(text) + " "
     t = _FEATURE_COLOR.sub(" ", t)
+    t = _AR_FEATURE_COLOR.sub(" ", t)
     t = re.sub(r"\bblue\s+vo\s*ce\b", " ", t)
     t = re.sub(r"\b(?:pure\s+copper|carbon\s+fiber|blue\s+light|true\s+black)\b", " ", t)
     t = re.sub(r"\bcarbon\s+black\b", " black ", t)
@@ -84,7 +97,7 @@ SPEC_TOKEN = re.compile(
     r"^\d+(?:\.\d+)?(?:hz|ms|ghz|mhz|dpi|gb|tb|mb|mm|cm|inch|in|w|v|mah|fps|k|p|g|m|h)$")
 PLATFORM_TOKEN = re.compile(
     r"^(?:am[45]|lga\d+|ddr[345]|z\d{3}|b\d{3}m?|h\d{3}m?|x\d{3}|a\d{3}m|"
-    r"paw\d+|wifi[67]|bt\d|hdr\d+|u0026|cat[5-8]|pcie\d|usb\d|dp\d|hdmi\d*|"
+    r"paw\d+|wifi[67]e?|bt\d|hdr\d+|u0026|cat[5-8]a?|pcie\d|usb\d|dp\d|hdmi\d*|"
     r"\d+x\d+gb|2x\d+gb|4x\d+gb)$")
 _AR_MODEL = {"جي":"g","اي":"a","في":"v","اكس":"x","اس":"s","كي":"k","ام":"m"}
 def _canon_token(t):
@@ -150,8 +163,13 @@ def extract_attrs(title):
                 r"se\s+sensor|mini\s+led|mini\s+pc)\b", " ", t)
     version = {re.sub(r"\s+", "", v) for v in
                re.findall(r"\b(v\d+|gen\s?\d+|pro|max|plus|mini|lite|se|ultra|elite)\b", tv)}
-    if re.search(r"\b2nd\s+(?:gen|generation)\b", t): version.add("gen2")
-    if re.search(r"\bmk\s*(?:ii|2)\b", t): version.add("mk2")
+    for n in re.findall(r"\b(\d)(?:st|nd|rd|th)\s+(?:gen|generation)\b", t):
+        version.add(f"gen{n}")
+    for n in re.findall(r"\bgeneration\s?(\d)\b", t):
+        version.add(f"gen{n}")
+    _roman = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5}
+    for n in re.findall(r"\bmk\s*(iv|i{1,3}|v|\d+)\b", t):
+        version.add(f"mk{_roman.get(n, n)}")
     # أوضاع اتصال كمجموعة
     modes = set()
     if re.search(r"\b(?:tri|3|dual)[-\s]?mode\b", t): modes |= {"wired", "wireless"}
@@ -163,7 +181,29 @@ def extract_attrs(title):
     elif modes: wired = "multi"
     # سمات variant صريحة
     mhz = set(re.findall(r"\b(\d{3,5})\s*mhz\b", t))
-    cat = set(re.findall(r"\bcat\s?([5-8])\b", t))
+    # Cat6A ≠ Cat6: حرف a ملتصق بالرقم جزء من الفئة («Cat6 Adapter» ليست 6a)
+    cat = set(re.findall(r"\bcat\s?([5-8]a?)\b", t))
+    # جيل WiFi: WiFi6/Wi-Fi 6E/WiFi 7 و802.11ax/be/ac/n مرادفاتها
+    wifi_gen = set(re.findall(r"\bwi\s?fi\s?([4567]e?)\b", t))
+    _dot11 = {"ax": "6", "be": "7", "ac": "5", "n": "4"}
+    wifi_gen |= {_dot11[m] for m in re.findall(r"\b802\s+11\s?(ax|be|ac|n)\b", t)}
+    # إصدارات HDMI/USB من النص الخام: normalize يفكك 2.1 إلى «2 1»
+    raw_low = " " + str(title or "").lower() + " "
+    hdmi_ver = set(re.findall(r"\bhdmi\s*-?\s*(\d\.\d)\b", raw_low))
+    usb_ver, usb_gen = set(), set()
+    for ver, gen in re.findall(r"\busb(?:-?c)?\s*-?\s*(\d\.\d)(?:\s*gen\s*(\d))?\b", raw_low):
+        usb_ver.add(ver)
+        if gen: usb_gen.add(gen)
+    # سرعة نقل معلنة (USB-C 10Gbps × 20Gbps variant مختلف)
+    gbps = set(re.findall(r"\b(\d+(?:\.\d+)?)\s*gbps\b", raw_low))
+    # تخطيط لوحة مفاتيح: TKL/tenkeyless/80% × Full Size/100% × نسب مئوية
+    layout = set()
+    if re.search(r"\b(?:tkl|tenkeyless)\b|بدون لوحه ارقام", t): layout.add("tkl")
+    if re.search(r"\bfull[-\s]?size\b|حجم كامل|كامل الحجم", t): layout.add("full")
+    if re.search(r"keyboard|كيبورد|لوحه مفاتيح", t):
+        for pct in re.findall(r"\b(60|65|75|80|96|100)\s*%", raw_low):
+            layout.add("tkl" if pct == "80" else "full" if pct == "100"
+                       else f"pct{pct}")
     ddr = set(re.findall(r"\bddr([345])\b", t)) | set(re.findall(r"\bd([45])\b", t))
     chipset = set(re.findall(r"\b([abhxz]\d{3}m?)\b", t))
     series = {w for w in ("prime","tuf","rog","strix","aorus","eagle","stealth",
@@ -186,6 +226,8 @@ def extract_attrs(title):
     return {"colors": colors, "capacity": cap, "hz": hz, "inch": inch,
             "version": version, "wired": wired, "modes": modes,
             "mhz": mhz, "cat": cat, "ddr": ddr, "watt": watt,
+            "wifi_gen": wifi_gen, "hdmi_ver": hdmi_ver, "usb_ver": usb_ver,
+            "usb_gen": usb_gen, "gbps": gbps, "layout": layout,
             "chipset": chipset, "series": series, "wifi": wifi, "csm": csm,
             "model_letter": model_letter,
             "length": length, "suffix": suffix,
@@ -197,7 +239,10 @@ def conflicts(a_title, b_title):
     a, b, out = extract_attrs(a_title), extract_attrs(b_title), []
     for key, label in (("capacity","سعة"),("hz","تردد"),("inch","حجم شاشة"),
                        ("mhz","سرعة MHz"),("cat","فئة كيبل"),("ddr","جيل DDR"),
-                       ("watt","وات"),("length","طول")):
+                       ("watt","وات"),("length","طول"),("wifi_gen","جيل WiFi"),
+                       ("hdmi_ver","إصدار HDMI"),("usb_ver","إصدار USB"),
+                       ("usb_gen","جيل USB"),("gbps","سرعة نقل Gbps"),
+                       ("layout","تخطيط لوحة")):
         if a[key] and b[key] and not (a[key] & b[key]):
             out.append(f"تعارض {label}: {sorted(a[key])} مقابل {sorted(b[key])}")
     # لون: تقاطع أو تظليل زائد ليس تعارضًا
@@ -280,7 +325,14 @@ GENERIC = {"gaming","wireless","wired","controller","mouse","keyboard","headset"
 _TRANSLATE = {"سماعه":"headset","فاره":"mouse","ماوس":"mouse","كيبورد":"keyboard",
  "شاشه":"monitor","كرسي":"chair","دول":"dualsense","سينس":"dualsense",
  "اركتيس":"arctis","كراكن":"kraken","هيرو":"hero","لايت":"light","سبيد":"speed",
- "نوفا":"nova","هيتون":"hitune","بلايستيشن":"playstation"}
+ "نوفا":"nova","هيتون":"hitune","بلايستيشن":"playstation",
+ # ماركات عربية -> إنجليزية حتى تُستبعد من كلمات الاسم كالماركة الإنجليزية
+ "سوني":"sony","لوجيتك":"logitech","لوجتيك":"logitech","ريزر":"razer",
+ "ريدراجون":"redragon","كيكرون":"keychron","اسوس":"asus","سامسونج":"samsung",
+ "يوجرين":"ugreen","هايبراكس":"hyperx","ستيلسيريز":"steelseries",
+ "كورسير":"corsair","انكر":"anker","شاومي":"xiaomi","ديل":"dell",
+ "ايسر":"acer","بينكيو":"benq","جيجابايت":"gigabyte","ساوندكور":"soundcore",
+ "سوندكور":"soundcore","جيميون":"gameon","كلرفل":"colorful"}
 def core_words(text):
     text = re.sub(r"\bdual\s+sense\b", "dualsense", normalize(text))
     text = re.sub(r"\bblack\s+shark\b", "blackshark", text)

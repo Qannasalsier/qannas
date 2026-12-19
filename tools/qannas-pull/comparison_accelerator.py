@@ -23,7 +23,13 @@
 4. ذاكرة JSON: قرارات بشرية (قبول/رفض/رُوجع) وبصمات منتجات وذاكرة
    نتائج pair_gate — الزوج غير المتغير لا يُعاد فحصه؛ تغيّر عنوان/
    سعر/توفر أي طرف يفتحه من جديد.
-5. تحقق اختياري بجلب صفحات متوازٍ مهذب (--verify N): توازٍ محدود،
+5. تخزين مؤقت (memoization) للدوال النقية المستخرجة من العنوان
+   (extract_attrs/distinctive/core/colors/normalize) وللماركة/البصمة:
+   تُحسب مرة لكل عنوان وتُشارك بين Features وpair_gate عبر تركيب
+   نسخ مخزّنة في فضاءات الوحدات أثناء accelerate فقط ثم استعادتها.
+   منطق pair_gate نفسه لا يتغير حرفًا؛ الكاش محدود الحجم (LRU) ويبقى
+   بين الاستدعاءات في العملية نفسها، فالتشغيل الدافئ لا يعيد الاستخراج.
+6. تحقق اختياري بجلب صفحات متوازٍ مهذب (--verify N): توازٍ محدود،
    طلب واحد لكل نطاق في اللحظة، فاصل أدنى بين طلبات النطاق، وتوقف
    فوري عن النطاق عند 403/429 بلا إعادة محاولة، ثم identity_audit.
 
@@ -43,15 +49,152 @@ import urllib.error
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from functools import lru_cache
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from comparison_tools import ACCESSORY, BUNDLE_REGION, canonical_brand, fingerprint, pair_gate, price_of
+import comparison_tools
+import model_index
+from comparison_tools import (ACCESSORY, BUNDLE_REGION, canonical_brand,
+                              decisive_id_keys, fingerprint, pair_gate, price_of)
 from identity_audit import audit_page, colors_of
 from model_index import core_words, distinctive_model_tokens, extract_attrs, normalize
+
+# ---------- تخزين مؤقت للدوال النقية (نفس النتائج حرفيًا) ----------
+# كل دالة هنا نقية: نتيجتها تعتمد على مدخلها فقط، ولا يعدّل أي مستدعٍ
+# في comparison_tools/model_index/identity_audit/هنا القيم المرجعة
+# (تحقق بالبحث في الكود)، لذا مشاركة الكائن المخزّن آمنة. المجموعات
+# ترجع frozenset والرموز tuple حتى يستحيل تعديل الكاش بالخطأ.
+_CACHE_SIZE = 32768
+_mi_colors_of = model_index.colors_of  # الأصل قبل أي تركيب مؤقت
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _normalize_cached(text):
+    return normalize(text)
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _models_cached(text):
+    return tuple(distinctive_model_tokens(text))
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _core_cached(text):
+    return frozenset(core_words(text))
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _colors_id_cached(text):  # نسخة identity_audit
+    return frozenset(colors_of(text))
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _colors_mi_cached(text):  # نسخة model_index (داخل extract_attrs)
+    return frozenset(_mi_colors_of(text))
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _attrs_cached(title):
+    return extract_attrs(title)
+
+
+def _safe(cached, original, arg, wrap=lambda v: v):
+    try:
+        return cached(arg)
+    except TypeError:  # مدخل غير قابل للهاش (نادر): الطريق الأصلي
+        return wrap(original(arg))
+
+
+def _normalize_fast(t):
+    return _safe(_normalize_cached, normalize, t)
+
+
+def _models_fast(t):
+    return _safe(_models_cached, distinctive_model_tokens, t, tuple)
+
+
+def _core_fast(t):
+    return _safe(_core_cached, core_words, t, frozenset)
+
+
+def _colors_id_fast(t):
+    return _safe(_colors_id_cached, colors_of, t, frozenset)
+
+
+def _colors_mi_fast(t):
+    return _safe(_colors_mi_cached, _mi_colors_of, t, frozenset)
+
+
+def _attrs_fast(t):
+    return _safe(_attrs_cached, extract_attrs, t)
+
+
+_brand_cache = {}
+_fingerprint_cache = {}
+
+
+def _brand_fast(p):
+    key = (p.get("store"), p.get("brand"), p.get("title"))
+    try:
+        return _brand_cache[key]
+    except KeyError:
+        pass
+    except TypeError:
+        return canonical_brand(p)
+    if len(_brand_cache) >= _CACHE_SIZE:
+        _brand_cache.clear()
+    return _brand_cache.setdefault(key, canonical_brand(p))
+
+
+def _fingerprint_fast(p):
+    key = (p.get("gtin"), p.get("mpn"), p.get("asin"), p.get("title"))
+    try:
+        return _fingerprint_cache[key]
+    except KeyError:
+        pass
+    except TypeError:
+        return fingerprint(p)
+    if len(_fingerprint_cache) >= _CACHE_SIZE:
+        _fingerprint_cache.clear()
+    return _fingerprint_cache.setdefault(key, fingerprint(p))
+
+
+_PATCH_LOCK = threading.RLock()
+
+
+@contextmanager
+def _memoized_extraction():
+    """يركّب النسخ المخزّنة في فضاءات الوحدات التي يستدعيها pair_gate
+    وconflicts وfingerprint وcanonical_brand، ثم يستعيد الأصول دائمًا.
+    القفل يسلسل استدعاءات accelerate المتزامنة حتى لا تتداخل الاستعادة."""
+    patches = (
+        (model_index, "normalize", _normalize_fast),
+        (model_index, "distinctive_model_tokens", _models_fast),
+        (model_index, "core_words", _core_fast),
+        (model_index, "colors_of", _colors_mi_fast),
+        (model_index, "extract_attrs", _attrs_fast),
+        (comparison_tools, "normalize", _normalize_fast),
+        (comparison_tools, "distinctive_model_tokens", _models_fast),
+        (comparison_tools, "core_words", _core_fast),
+        (comparison_tools, "colors_of", _colors_id_fast),
+        (comparison_tools, "extract_attrs", _attrs_fast),
+        (comparison_tools, "canonical_brand", _brand_fast),
+        (comparison_tools, "fingerprint", _fingerprint_fast),
+    )
+    with _PATCH_LOCK:
+        saved = [(mod, name, getattr(mod, name)) for mod, name, _ in patches]
+        for mod, name, fn in patches:
+            setattr(mod, name, fn)
+        try:
+            yield
+        finally:
+            for mod, name, fn in saved:
+                setattr(mod, name, fn)
 
 # كلمات اسم شائعة لا تميّز منتجًا حتى لو قلّ تكرارها نسبيًا
 NAME_STOP = {
@@ -99,19 +242,27 @@ def _brand_of(p):
     return hit[0] if hit else None
 
 
+_ALNUM_RE = re.compile(r"[^0-9a-z]")
+_DIGITS_RE = re.compile(r"\D")
+_EAN_RUN_RE = re.compile(r"\d{12,13}")
+_NON_ALNUM_SPACE_RE = re.compile(r"[^0-9A-Za-z]+")
+_ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
+_FOR_TAIL_RE = re.compile(r"\bfor\b[^,]{0,40}$", re.I)
+
+
 def _alnum(v):
-    return re.sub(r"[^0-9a-z]", "", str(v or "").lower())
+    return _ALNUM_RE.sub("", str(v or "").lower())
 
 
 def _gtin14(v):
-    d = re.sub(r"\D", "", str(v or ""))
+    d = _DIGITS_RE.sub("", str(v or ""))
     return d.zfill(14) if 8 <= len(d) <= 14 else None
 
 
 def _embedded_eans(p):
     out = set()
     for k in ("sku", "mpn", "gtin"):
-        for run in re.findall(r"\d{12,13}", str(p.get(k) or "")):
+        for run in _EAN_RUN_RE.findall(str(p.get(k) or "")):
             out.add(run.zfill(14))
     return out
 
@@ -120,35 +271,61 @@ def product_hash(p):
     """بصمة كل ما يؤثر في حكم pair_gate — تغيّرها يعيد فتح الزوج."""
     subset = {k: p.get(k) for k in
               ("store", "url", "title", "brand", "gtin", "mpn", "asin",
+               "sku", "color", "model",
                "price_sar", "price", "availability", "category")}
     raw = json.dumps(subset, ensure_ascii=False, sort_keys=True, default=str)
     return hashlib.sha256(raw.encode()).hexdigest()[:20]
 
 
+def _pair_id_keys(ka, kb):
+    lo, hi = (ka, kb) if ka <= kb else (kb, ka)
+    return hashlib.sha256(f"{lo}|{hi}".encode()).hexdigest()[:20]
+
+
 def pair_id(a, b):
-    ka = f"{a.get('store')}|{a.get('url')}"
-    kb = f"{b.get('store')}|{b.get('url')}"
-    return hashlib.sha256("|".join(sorted((ka, kb))).encode()).hexdigest()[:20]
+    return _pair_id_keys(f"{a.get('store')}|{a.get('url')}",
+                         f"{b.get('store')}|{b.get('url')}")
 
 
-_SPEC_FAMILIES = (
-    ("cat", r"\bcat\s?(\d)\b"), ("mhz", r"\b(\d{3,5})\s?mhz\b"),
-    ("ghz", r"\b(\d(?:\.\d+)?)\s?ghz\b"), ("dpi", r"\b(\d{3,6})\s?dpi\b"),
-    ("cl", r"\bcl\s?(\d{2})\b"), ("wifi", r"\bwi\s?fi\s?(\d)\b"),
-    ("usb", r"\busb\s?(\d(?:\.\d)?)\b"),
-    ("bluetooth", r"\bbluetooth\s?(\d(?:\.\d)?)\b"),
-    ("watt", r"\b(\d{3,4})\s?w\b"), ("length_m", r"\b(\d+(?:\.\d+)?)\s?m\b"),
+# الأنماط على عنوان مطبّع (normalize يفكك 2.1 إلى «2 1» فتُلتقط مجموعتين)
+_SPEC_FAMILIES = tuple((label, re.compile(pat)) for label, pat in (
+    ("cat", r"\bcat\s?([5-8]a?)\b"), ("mhz", r"\b(\d{3,5})\s?mhz\b"),
+    ("ghz", r"\b(\d(?:\s\d+)?)\s?ghz\b"), ("dpi", r"\b(\d{3,6})\s?dpi\b"),
+    ("cl", r"\bcl\s?(\d{2})\b"), ("wifi", r"\bwi\s?fi\s?([4567]e?)\b"),
+    ("usb", r"\busb(?:c)?\s?(\d)(?:\s(\d))?\b"),
+    ("hdmi", r"\bhdmi\s?(\d)(?:\s(\d))?\b"),
+    ("gbps", r"\b(\d+)\s?gbps\b"),
+    ("layout", r"\b(tkl|tenkeyless|full size)\b"),
+    ("mk", r"\bmk\s?(iv|i{1,3}|\d+)\b"),
+    ("gen", r"\b(\d)(?:st|nd|rd|th)\s+(?:gen|generation)\b"),
+    ("bluetooth", r"\bbluetooth\s?(\d(?:\s\d)?)\b"),
+    ("watt", r"\b(\d{3,4})\s?w\b"), ("length_m", r"\b(\d+(?:\s\d+)?)\s?m\b"),
     ("pcie", r"\bpcie\s?(?:gen\s?)?(\d)\b"),
     ("cores", r"\b(\d{1,2})[ -]?cores?\b"),
     ("threads", r"\b(\d{1,2})[ -]?threads?\b"),
-)
+))
 
 
 def _spec_signature(title_norm):
     """مواصفات رقمية قد تميّز variant (Cat6×Cat7، 3200×3600MHz).
-    pair_gate لا يراها؛ المسرّع يعلّمها ويُنزل الأولوية ولا يرفض."""
-    return {label: set(re.findall(pat, title_norm))
-            for label, pat in _SPEC_FAMILIES}
+    pair_gate لا يراها؛ المسرّع يعلّمها ويُنزل الأولوية ولا يرفض.
+    الفارغة تُحذف: علم التعارض يشترط قيمًا في الطرفين أصلًا."""
+    out = {}
+    for label, pat in _SPEC_FAMILIES:
+        vals = pat.findall(title_norm)
+        if vals:
+            out[label] = {".".join(v) if isinstance(v, tuple) else v
+                          for v in vals}
+            out[label] = {v.rstrip(".") for v in out[label]}
+    return out
+
+
+_MODEL_SUFFIX_WORDS = {"x", "xl", "ultra", "ti", "super"}
+
+
+@lru_cache(maxsize=_CACHE_SIZE)
+def _spec_signature_cached(title_norm):
+    return _spec_signature(title_norm)
 
 
 _PLATFORM_TOKEN = re.compile(
@@ -162,12 +339,15 @@ def spec_flags(a, b):
         vb = b.specs.get(label) or set()
         if va and vb and not (va & vb):
             flags.append(f"مواصفة مختلفة {label}: {sorted(va)} × {sorted(vb)}")
-    # لاحقة إصدار بعد موديل مشترك في طرف واحد (A50 × A50 X)
+    # لاحقة إصدار بعد موديل مشترك في طرف واحد (A50 × A50 X) — محسوبة
+    # مرة لكل منتج في Features.model_suffix بدل regex لكل زوج
     for m in a.models & b.models:
-        pat = rf"\b{re.escape(m)}\s+(x|xl|ultra|ti|super)\b"
-        if bool(re.search(pat, a.title_norm)) != bool(re.search(pat, b.title_norm)):
+        if (m in a.model_suffix) != (m in b.model_suffix):
             flags.append(f"لاحقة إصدار محتملة بعد {m} في طرف واحد")
     return flags
+
+
+_VERSION_FAMILY_RES = tuple(re.compile(p) for p in (r"v\d+", r"gen\d+", r"mk\d+"))
 
 
 class Features:
@@ -176,7 +356,10 @@ class Features:
                  "gtin14", "mpn_norm", "sku_norm", "asin", "eans", "models",
                  "sku_models", "core", "colors", "attrs", "brand", "bundle",
                  "accessory", "raw_ids", "arabic", "hash", "in_match",
-                 "models_raw", "specs", "title_norm", "brand_words")
+                 "models_raw", "specs", "title_norm", "brand_words",
+                 "key", "key_str", "https_ok", "raw_id_tuple",
+                 "version_families", "model_suffix", "norm_id_tuple",
+                 "decisive_ids")
 
     def __init__(self, i, p):
         self.i, self.p = i, p
@@ -189,28 +372,45 @@ class Features:
         self.sku_norm = _alnum(p.get("sku")) or None
         self.asin = _alnum(p.get("asin")) or None
         self.eans = _embedded_eans(p)
-        self.models_raw = set(distinctive_model_tokens(self.title))
+        self.models_raw = set(_models_fast(self.title))
         self.models = {t for t in self.models_raw
                        if t not in MODEL_STOP and not t.startswith("u00")}
-        self.title_norm = normalize(self.title)
-        self.specs = _spec_signature(self.title_norm)
-        sku_text = re.sub(r"[^0-9A-Za-z]+", " ", str(p.get("sku") or ""))
-        self.sku_models = {t for t in distinctive_model_tokens(sku_text)
+        self.title_norm = _normalize_fast(self.title)
+        self.specs = _spec_signature_cached(self.title_norm)
+        _words = self.title_norm.split()
+        self.model_suffix = frozenset(
+            _words[i] for i in range(len(_words) - 1)
+            if _words[i + 1] in _MODEL_SUFFIX_WORDS) & self.models
+        sku_text = _NON_ALNUM_SPACE_RE.sub(" ", str(p.get("sku") or ""))
+        self.sku_models = {t for t in _models_fast(sku_text)
                            if t not in MODEL_STOP} - self.models
-        self.core = core_words(self.title)
-        self.colors = colors_of(self.title)
-        self.attrs = extract_attrs(self.title)
-        self.brand = canonical_brand(p)
-        self.brand_words = set(normalize(p.get("brand") or "").split())
+        self.core = _core_fast(self.title)
+        self.colors = _colors_id_fast(self.title)
+        self.attrs = _attrs_fast(self.title)
+        self.version_families = tuple(
+            frozenset(v for v in self.attrs["version"] if pat.fullmatch(v))
+            for pat in _VERSION_FAMILY_RES)
+        self.brand = _brand_fast(p)
+        self.brand_words = set(_normalize_fast(p.get("brand") or "").split())
         self.bundle = bool(BUNDLE_REGION.search(self.title))
         tt = self.title.strip()
         self.accessory = bool(self.category not in ("cables", "accessories", "pc parts")
             and ACCESSORY.search(tt) and (
-            ACCESSORY.match(tt) or re.search(r"\bfor\b[^,]{0,40}$", tt, re.I)))
+            ACCESSORY.match(tt) or _FOR_TAIL_RE.search(tt)))
         self.raw_ids = {k: str(p.get(k) or "").strip().lower()
                         for k in ("gtin", "mpn", "asin")}
-        self.arabic = bool(re.search(r"[\u0600-\u06FF]", self.title))
+        self.raw_id_tuple = (self.raw_ids["gtin"], self.raw_ids["mpn"],
+                             self.raw_ids["asin"])
+        # مطبّعة كما pair_gate._norm_id (بلا ترقيم/أصفار بادئة) لمرآة المصفاة
+        self.norm_id_tuple = tuple(
+            (_alnum(p.get(k)).lstrip("0") or None)
+            for k in ("gtin", "mpn", "asin"))
+        self.decisive_ids = frozenset(decisive_id_keys(p))
+        self.arabic = bool(_ARABIC_RE.search(self.title))
         self.hash = product_hash(p)
+        self.key = (self.store, self.url)
+        self.key_str = f"{self.store}|{self.url}"
+        self.https_ok = str(self.url or "").lower().startswith("https://")
         self.in_match = False
 
 
@@ -229,7 +429,10 @@ def prefilter_reject(a: Features, b: Features):
     aa, ab = a.attrs, b.attrs
     for key, label in (("capacity", "سعة"), ("hz", "تردد"), ("inch", "حجم شاشة"),
                        ("mhz", "سرعة"), ("cat", "فئة كيبل"), ("ddr", "DDR"),
-                       ("watt", "وات"), ("length", "طول")):
+                       ("watt", "وات"), ("length", "طول"),
+                       ("wifi_gen", "جيل WiFi"), ("hdmi_ver", "إصدار HDMI"),
+                       ("usb_ver", "إصدار USB"), ("usb_gen", "جيل USB"),
+                       ("gbps", "سرعة نقل"), ("layout", "تخطيط لوحة")):
         if aa[key] and ab[key] and not (aa[key] & ab[key]):
             return f"تعارض {label}"
     if aa["modes"] and ab["modes"] and not (aa["modes"] & ab["modes"]):
@@ -239,9 +442,8 @@ def prefilter_reject(a: Features, b: Features):
     if a.category and b.category and a.category != b.category and \
             {a.category, b.category} != {"cables", "accessories"}:
         return "فئة مختلفة"
-    for pat, label in ((r"v\d+", "إصدار V"), (r"gen\d+", "جيل"), (r"mk\d+", "Mk")):
-        va = {v for v in aa["version"] if re.fullmatch(pat, v)}
-        vb = {v for v in ab["version"] if re.fullmatch(pat, v)}
+    for va, vb, label in zip(a.version_families, b.version_families,
+                             ("إصدار V", "جيل", "Mk")):
         if va and vb and va != vb:
             return f"تعارض {label}"
     # موديل العنوان كما يراه pair_gate (بلا استثناء MODEL_STOP)
@@ -250,16 +452,17 @@ def prefilter_reject(a: Features, b: Features):
         return "لا موديل مشترك"
     if a.brand and b.brand and a.brand != b.brand:
         return "تعارض ماركة"
-    shared_id = any(a.raw_ids[k] and a.raw_ids[k] == b.raw_ids[k]
-                    for k in ("gtin", "mpn", "asin"))
+    # تطبيع الترقيم كما pair_gate تمامًا + معرّف حاسم عبر sku/mpn/gtin
+    shared_id = any(x and x == y for x, y in
+                    zip(a.norm_id_tuple, b.norm_id_tuple)) \
+        or bool(a.decisive_ids & b.decisive_ids)
     if a.core and b.core and not (a.core & b.core) and \
             a.arabic == b.arabic and not shared_id and not (ma & mb):
         return "اسم منتج مختلف"
     if a.price is None or b.price is None:
         return "سعر مفقود/صفري"
-    for f in (a, b):
-        if not str(f.url or "").lower().startswith("https://"):
-            return "رابط غير HTTPS"
+    if not (a.https_ok and b.https_ok):
+        return "رابط غير HTTPS"
     return None
 
 
@@ -279,7 +482,7 @@ class Memory:
                 pass  # ذاكرة تالفة لا توقف العمل؛ تبدأ فارغة
 
     def decision_for(self, a: Features, b: Features):
-        d = self.decisions.get(pair_id(a.p, b.p))
+        d = self.decisions.get(_pair_id_keys(a.key_str, b.key_str))
         if d and d.get("hash_a") in (a.hash, b.hash) and \
                 d.get("hash_b") in (a.hash, b.hash):
             return d
@@ -294,8 +497,8 @@ class Memory:
             "b": f"{pb.get('store')}|{pb.get('url')}",
             "hash_a": fa.hash if fa else product_hash(pa),
             "hash_b": fb.hash if fb else product_hash(pb),
-            "fingerprint_a": fingerprint(pa)["hash"],
-            "fingerprint_b": fingerprint(pb)["hash"],
+            "fingerprint_a": _fingerprint_fast(pa)["hash"],
+            "fingerprint_b": _fingerprint_fast(pb)["hash"],
             "decided_at": datetime.now(timezone.utc).isoformat()}
 
     def cached_gate(self, a: Features, b: Features):
@@ -323,8 +526,10 @@ def build_indexes(feats, max_bucket=60, name_max_df=25):
     """فهارس مقلوبة + تكرار المستندات لوزن الندرة."""
     n = len(feats)
     df_model, df_name = Counter(), Counter()
-    for f in feats:
-        for t in f.models | f.sku_models:
+    for f in feats:  # sku_models منفصلة عن models بالبناء
+        for t in f.models:
+            df_model[t] += 1
+        for t in f.sku_models:
             df_model[t] += 1
         for w in f.core:
             df_name[w] += 1
@@ -361,7 +566,8 @@ def generate_pairs(feats, indexes):
     pair_evidence = defaultdict(set)  # (i,j) -> {(kind,key)}
     for kind, idx in indexes.items():
         for key, members in idx.items():
-            members = sorted(set(members))
+            # تُضاف بترتيب فهرس المنتج تصاعديًا؛ إزالة تكرار تحفظ الترتيب
+            members = list(dict.fromkeys(members))
             if len(members) < 2 or len(members) > 200:
                 continue
             for x in range(len(members)):
@@ -382,10 +588,10 @@ def _priority(a, b, gate, evidence, df_model, df_name, n):
         pts = min(40.0, math.log(max(n, 2) / max(df_model[t], 1)) * 9)
         # رمز منصة/شريحة (x870/rtx4070) مشترك بين منتجات مختلفة كثيرة
         return min(pts, 6.0) if _PLATFORM_TOKEN.match(t) else pts
-    model_pts = sum(_model_pts(t) for k, t in evidence
+    model_pts = sum(_model_pts(t) for k, t in sorted(evidence)
                     if k in ("model", "sku_model"))
     name_pts = sum(min(18.0, math.log(max(n, 2) / max(df_name[w], 1)) * 5)
-                   for k, w in evidence if k == "name"
+                   for k, w in sorted(evidence) if k == "name"
                    and w not in a.brand_words and w not in b.brand_words)
     parts["identity"] = round(ident + min(model_pts, 80) + min(name_pts, 36), 1)
     if a.brand and a.brand == b.brand:
@@ -422,6 +628,13 @@ def _priority(a, b, gate, evidence, df_model, df_name, n):
 def accelerate(products, existing_matches=(), memory=None, top=50,
                skip_decided=True):
     """الخط الكامل. يرجع dict فيه إحصاءات وأزمنة وقائمة مراجعة مرتبة."""
+    with _memoized_extraction():
+        return _accelerate(products, existing_matches, memory, top,
+                           skip_decided)
+
+
+def _accelerate(products, existing_matches=(), memory=None, top=50,
+                skip_decided=True):
     t0 = time.perf_counter()
     feats = [Features(i, p) for i, p in enumerate(products)]
     existing_pairs, matched_keys = set(), set()
@@ -432,7 +645,7 @@ def accelerate(products, existing_matches=(), memory=None, top=50,
             for y in range(x + 1, len(urls)):
                 existing_pairs.add(tuple(sorted((urls[x], urls[y]))))
     for f in feats:
-        f.in_match = (f.store, f.url) in matched_keys
+        f.in_match = f.key in matched_keys
     t_feat = time.perf_counter()
 
     indexes, df_model, df_name, n = build_indexes(feats)
@@ -442,13 +655,15 @@ def accelerate(products, existing_matches=(), memory=None, top=50,
     stats = Counter()
     reject_reasons = Counter()
     candidates = []
+    check_decisions = bool(memory is not None and skip_decided
+                           and memory.decisions)
     for (i, j), evidence in pair_evidence.items():
         a, b = feats[i], feats[j]
-        key = tuple(sorted(((a.store, a.url), (b.store, b.url))))
+        key = (a.key, b.key) if a.key <= b.key else (b.key, a.key)
         if key in existing_pairs:
             stats["already_matched"] += 1
             continue
-        if memory is not None and skip_decided and memory.decision_for(a, b):
+        if check_decisions and memory.decision_for(a, b):
             stats["skipped_decided"] += 1
             continue
         reason = prefilter_reject(a, b)
@@ -470,7 +685,8 @@ def accelerate(products, existing_matches=(), memory=None, top=50,
         score, parts, saving, pct, flags = _priority(
             a, b, gate, evidence, df_model, df_name, n)
         candidates.append({
-            "pair_id": pair_id(a.p, b.p), "score": score, "flags": flags,
+            "pair_id": _pair_id_keys(a.key_str, b.key_str),
+            "score": score, "flags": flags,
             "score_parts": parts, "verdict": gate["verdict"],
             "saving_sar": saving, "saving_pct": pct,
             "category": a.category or b.category,
@@ -485,7 +701,8 @@ def accelerate(products, existing_matches=(), memory=None, top=50,
                   "availability": b.p.get("availability")},
             "_i": i, "_j": j})
     t_gate = time.perf_counter()
-    candidates.sort(key=lambda c: -c["score"])
+    # كسر تعادل حتمي: ترتيب الإدخال يتبع تكرار sets فيتذبذب بين العمليات
+    candidates.sort(key=lambda c: (-c["score"], c["pair_id"]))
 
     # عناقيد القبول: منتج واحد قد يطابق 3 متاجر دفعة واحدة
     parent = {}
@@ -638,7 +855,7 @@ def verify_queue(result, products_by_url, limit=10, fetcher=None):
                 c["verified"] = True
             kept.append(c)
     result["queue"] = kept + result["queue"][limit:]
-    result["queue"].sort(key=lambda c: -c["score"])
+    result["queue"].sort(key=lambda c: (-c["score"], c.get("pair_id") or ""))
     result["held_after_verify"] = held
     result["verify_stats"] = {"fetched": fetcher.fetched,
                               "skipped_blocked_host": fetcher.skipped_blocked,
