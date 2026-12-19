@@ -2342,26 +2342,52 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
 }
 
 
-/* معاينة إصلاح بحث الجوال 2026-12-19: صف بحث واسع، والثيم والمفضلة بصف ثانٍ مضغوط */
-@media(max-width:720px){
- .sticky-search{border-radius:22px;padding:6px}
- .sticky-search form{display:grid;grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"menu search submit" ". theme fav";gap:6px;align-items:center}
- .sticky-search .menu-btn{grid-area:menu;width:44px;min-width:44px;min-height:46px;padding:6px;justify-content:center}
- .sticky-search label{grid-area:search;min-width:0;padding-inline-start:8px;gap:7px}
- .sticky-search label svg{flex:none}
- .sticky-search input{min-width:0;width:100%;font-size:16px;min-height:46px}
- .sticky-search input::placeholder{font-size:15px}
- .sticky-search button[type="submit"]{grid-area:submit;min-height:46px;padding-inline:16px}
- .sticky-search .theme-btn{grid-area:theme;justify-self:end;width:40px;height:40px;min-height:40px}
- .sticky-search .fav-heart-btn{grid-area:fav;justify-self:end;width:40px;height:40px;min-height:40px}
+/* معاينة ضبط مقاسات شريط البحث 2026-12-19: صف واحد مثل نموذج 5،
+   مقاسات متناسقة فقط بلا تكبير زائد، وزر ابحث بارتفاع لمس 44 */
+@media(max-width:640px){
+ .sticky-search{padding:4px}
+ .sticky-search form{gap:3px;flex-wrap:nowrap}
+ .sticky-search .menu-btn{width:40px;min-width:40px;height:40px;min-height:40px;padding:0;justify-content:center}
+ .sticky-search .theme-btn,.sticky-search .fav-heart-btn{width:40px;height:40px;min-height:40px}
+ .sticky-search label{gap:4px;padding-inline-start:2px;min-width:0}
+ .sticky-search input{min-height:44px}
+ .sticky-search button[type="submit"]{flex:none;white-space:nowrap;min-height:44px;padding:6px 12px;font-size:14px}
 }
 @media(max-width:380px){
- .sticky-search form{grid-template-columns:40px minmax(0,1fr) auto;gap:5px}
- .sticky-search .menu-btn{width:40px;min-width:40px;min-height:44px;padding:5px}
- .sticky-search label{padding-inline-start:4px;gap:5px}
- .sticky-search label svg{display:none}
- .sticky-search input{min-height:44px}
- .sticky-search button[type="submit"]{min-height:44px;padding-inline:12px;font-size:14px}
+ .sticky-search form{gap:3px}
+ .sticky-search .menu-btn{width:40px;min-width:40px;height:40px;min-height:40px}
+ .sticky-search .theme-btn,.sticky-search .fav-heart-btn{width:40px;height:40px;min-height:40px}
+ .sticky-search button[type="submit"]{min-height:44px;padding:6px 11px;font-size:13.5px}
+}
+
+
+/* معاينة ضبط مربع كود الخصم 2026-12-19: مضغوط، تباين واضح فاتح وداكن */
+.coupons{margin-top:10px;justify-content:center}
+.coupon{flex:0 1 620px;gap:10px;padding:8px 12px;border-radius:12px;background:var(--green-bg);border-color:var(--green)}
+.coupon>div{flex:1;min-width:0}
+.coupon-store{font-size:15px;line-height:1.4}
+.coupon-terms{font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.coupon-code{flex:none;padding:5px 10px;background:#fff;color:var(--ink);border-color:var(--ink)}
+.coupon-copy{flex:none;min-height:44px;padding:6px 16px;background:var(--green);color:#F2F7EE;border-color:var(--ink)}
+html[data-theme="dark"] .coupon{background:#1D3327;border-color:#82CFA0}
+html[data-theme="dark"] .coupon-store{color:#A8E6BE}
+html[data-theme="dark"] .coupon-terms{color:#CFC7B0}
+html[data-theme="dark"] .coupon-code{background:#10110E;color:#EDE6D3;border-color:#82CFA0}
+html[data-theme="dark"] .coupon-copy{background:#2E7D55;color:#FFFFFF;border-color:#82CFA0}
+@media(max-width:640px){
+ .coupon{gap:8px;padding:8px 10px;flex-wrap:nowrap}
+ .coupon-store{font-size:14px}
+ .coupon-terms{font-size:12px}
+ .coupon-code{padding:5px 8px;font-size:14px}
+ .coupon-copy{min-height:44px;padding:6px 12px;font-size:13.5px}
+}
+
+
+@media(max-width:340px){
+ .coupon{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"text copy" "text code";gap:6px 8px;align-items:center}
+ .coupon>div{grid-area:text}
+ .coupon-copy{grid-area:copy}
+ .coupon-code{grid-area:code;justify-self:end}
 }
 
 </style>
