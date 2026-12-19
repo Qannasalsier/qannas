@@ -4142,7 +4142,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03970200-r3m1_1_9fdxe4lvndmibi49.jpg",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:41.790903+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4156,7 +4166,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/f/cfi-zwh2_black_1_poyo7me2fvxnbz63.jpg",
    "price_sar": 699.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:48.918001+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4170,7 +4190,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03980100-r3m1_1_alf0ieui1ugihd7h.jpg",
    "price_sar": 345.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:31.534907+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4198,7 +4228,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/a/r/arctis_nova_3x_wl_lavender_pdp_img_buy_01.jpg",
    "price_sar": 589.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:30.774267+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4212,7 +4252,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03980200-r3g1_1_fa0yimwr9lxgnvkz.jpg",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:40.048518+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4226,7 +4276,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-04530500-r3g1_1_mhpzx9pfowe4s4bt.jpg",
    "price_sar": 599.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:04.458112+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4254,7 +4314,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03241000-r3g1_1_qwtay4bsmdxxistj.jpg",
    "price_sar": 129.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:52:10.648786+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4310,7 +4380,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-02950100-r381_1_eq7tuc4fv9wnxlkh.jpg",
    "price_sar": 69.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:00.907286+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4324,7 +4404,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03470100-r3m1_1_ck9td0cw8euitegv.jpg",
    "price_sar": 699.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:34.393914+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4408,7 +4498,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-04530600-r3g1_1_bxuffyx6m8j0gkwl.jpg",
    "price_sar": 599.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:13.731679+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4422,7 +4522,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/k/_/k_gaming_k10_6.jpg",
    "price_sar": 225.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:37.021116+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4506,7 +4616,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/1/41co5sln4ol._ac_.jpg",
    "price_sar": 115.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:40.965229+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4590,7 +4710,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/3/13dd5d6586e2768725ad8a53baa4cec095893bc7b0f092dcedf8928760056e51.jpeg",
    "price_sar": 49.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:43.022605+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4674,7 +4804,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/x/p/xp-panther-gt-4g_1_uc2w96eqprc6xa6j.jpg",
    "price_sar": 29.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:46.410969+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4814,7 +4954,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71lqnvcmmxl._ac_sl1500__1_.jpg",
    "price_sar": 130.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:49.319993+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4884,7 +5034,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/9/49d4d42dd0412307a54c3a2ae1ffd8354a655e8ac8c990ebc943021a4dd8df25.jpeg",
    "price_sar": 65.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:43.263431+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4912,7 +5072,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/image_2__5_1.jpg",
    "price_sar": 99.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:52.284279+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4954,7 +5124,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/8/1/81lieqlv3ql._ac_sx679_.jpg",
    "price_sar": 218.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:50:10.555228+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -4982,7 +5162,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71kmrct0xtl._ac_sx679_.jpg",
    "price_sar": 359.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:52:18.896636+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5010,7 +5200,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/s/-/s-l1600_5_.jpg",
    "price_sar": 629.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:50:48.592045+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5024,7 +5224,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/1/419eacfe3bce8a2acb2ffab11bdd1dfd-md_1_.jpg",
    "price_sar": 319.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:52:01.627051+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5052,7 +5262,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/image_2__4_1.jpg",
    "price_sar": 179.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:55.453386+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5136,7 +5356,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71zqblarbpl._ac_sx679_.jpg",
    "price_sar": 629.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:58.423573+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5150,7 +5380,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/717muvp0acl._ac_sx679_.jpg",
    "price_sar": 379.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:31.388679+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5164,7 +5404,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71ynszwzgml._ac_sx679_.jpg",
    "price_sar": 379.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:34.459826+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5220,7 +5470,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51878cqaevl._ac_sx679_.jpg",
    "price_sar": 599.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:16.478377+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5234,7 +5494,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/c/4c5a996e01e793161158d153416eb27b-md.jpg",
    "price_sar": 709.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:03.911401+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5276,7 +5546,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71c0j7sc31l._ac_sx679_.jpg",
    "price_sar": 1109.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:01.381893+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5360,7 +5640,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61qdejlcvjl._ac_sx679_.jpg",
    "price_sar": 929.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:03.938209+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5374,7 +5664,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71wdt9uqbxl._ac_sx679_.jpg",
    "price_sar": 1519.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:25.084217+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5444,7 +5744,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/519jzyvdxcl._ac_.jpg",
    "price_sar": 1339.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:22.182542+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5458,7 +5768,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/o/go-viper-x.png",
    "price_sar": 199.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:04.437160+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5486,7 +5806,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/719dns6qtel._ac_sl1500_.jpg",
    "price_sar": 330.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:25.244082+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5584,7 +5914,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51kzcr5uqvl._ac_sx679_.jpg",
    "price_sar": 365.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:28.520927+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5654,7 +5994,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/1/41kgzxgqyyl._ac_sx679_.jpg",
    "price_sar": 439.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:19.377877+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5696,7 +6046,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/b/cb8909a215fcc35066edf5cc45661e1defeafa43978dba0cea2499de7495c4a9.jpeg",
    "price_sar": 79.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:52.142156+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5710,7 +6070,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61qqultumul._ac_sx679_.jpg",
    "price_sar": 359.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:31.185162+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5808,7 +6178,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61yivleclsl._ac_sl1500__1.jpg",
    "price_sar": 335.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:34.431064+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5878,7 +6258,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51n6s65llss._ac_sx679_.jpg",
    "price_sar": 229.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:37.157280+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5920,7 +6310,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/611guhd5d4l._ac_sx679_.jpg",
    "price_sar": 599.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:37.605848+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -5990,7 +6390,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61bnr2ne4pl._ac_sl1500_.jpg",
    "price_sar": 55.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:53.387116+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6032,7 +6442,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_186_813lr33nfil._ac_sl1500_.png",
    "price_sar": 350.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:40.634915+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6144,7 +6564,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/616m230tv4l._ac_sx679__1.jpg",
    "price_sar": 189.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:55.515376+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6158,7 +6588,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/b/f/bf43641f0edbd3ce82f11a33840b37d2559bc9ce311a34be1822c04da9a7a584.jpeg",
    "price_sar": 799.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:07.588458+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6214,7 +6654,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61bqir6jmnl._ac_sx679_.jpg",
    "price_sar": 715.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:50:39.312900+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6242,7 +6692,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/2/3/232399af76a38cb34f202056fa06207306f655bb05bbe7f2490299c668016e33.jpeg",
    "price_sar": 999.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:10.047353+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6312,7 +6772,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/6/c6e33881159462ce90d8582cb8e1f103bdaa942184ed086f5435e40cd1245bf4.jpeg",
    "price_sar": 1349.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:19.312763+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6340,7 +6810,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/d/2/d2cc6d4594a5d417ef6a86da1df00dd4e52c142b90991071fa0699f43c47cf19.jpeg",
    "price_sar": 549.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:13.456493+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6396,7 +6876,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/o/gosx27b.png",
    "price_sar": 1649.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:40.650863+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6424,7 +6914,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/t/m/tm27qdold144_img1.png",
    "price_sar": 1999.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:16.068979+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6466,7 +6966,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/o/goa27fhd360ips.png",
    "price_sar": 1598.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:33.801942+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6508,7 +7018,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/513fwgwlf_l._ac_sl1000_.jpg",
    "price_sar": 2299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:54:19.856079+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6578,7 +7098,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/_/1_52861f81-f10d-411f-901f-0ba87e56b948_1__1.png",
    "price_sar": 119.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:12.857366+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6592,7 +7122,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61aefcutbtl._ac_sl1500_.jpg",
    "price_sar": 63.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:54:21.952291+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6634,7 +7174,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/_/1_52861f81-f10d-411f-901f-0ba87e56b948_1__2.png",
    "price_sar": 165.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:07.702232+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6662,7 +7212,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/t/m/tma27fhd360ips-07_1_.jpg",
    "price_sar": 1598.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:36.819054+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6732,7 +7292,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_64_71ew1hoyaul._ac_sl1500_.png",
    "price_sar": 398.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:54.954368+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6746,7 +7316,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/0/c040b0dc28213817588fd966d92b76306d0b20b23b7b57e1ee730fd0c5649325.jpeg",
    "price_sar": 1399.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:48:52.601772+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6760,7 +7340,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/8/2/8277174ca9f859242ceb05c52895cac011e56e569d6f8e808097935655a7b428.jpeg",
    "price_sar": 649.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:13.406431+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6816,7 +7406,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/_/1_37.jpg",
    "price_sar": 849.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:16.155551+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6830,7 +7430,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71sjvx5mbll._ac_sl1500_.jpg",
    "price_sar": 398.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:01.275271+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6844,7 +7454,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61yaueqi6yl._ac_sl1500__5__2nd.png",
    "price_sar": 685.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:07.120182+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6858,7 +7478,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_49_61icmc4prvl._ac_sl1500_.png",
    "price_sar": 264.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:25.558478+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6872,7 +7502,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_36_71cgk_aawpl._ac_sl1500_.png",
    "price_sar": 398.99,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:58.024320+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6928,7 +7568,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51fgur6oxil._ac_sl1200_.jpg",
    "price_sar": 849.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:19.424124+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -6984,7 +7634,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/image_4_2.jpg",
    "price_sar": 849.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:22.035540+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7040,7 +7700,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/_/d/_dsc7882.jpg",
    "price_sar": 499.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:25.028032+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7096,7 +7766,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/k/g/kgs_002_-_oasis_green_white_l_-_1_-_copy.jpg",
    "price_sar": 259.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:28.057427+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7166,7 +7846,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51qfnzhuj5l._ac_sl1200_.jpg",
    "price_sar": 849.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:05.811669+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7208,7 +7898,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/9/492249618c95258cfbdced82db61ee41f36d33c6797c3c797765c3662577a23e.jpeg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:52.751994+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7222,7 +7922,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/a/1/a194e6abca83f331c4efcb64323243f28e3288d3170aa012d24bd3ac120763ee.jpeg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:56.162125+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7236,7 +7946,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/0/c/0ca1075055d0ef19d470c6e184a8f55928861be0d5a8d58f5bc6de285fbd12b5.jpeg",
    "price_sar": 879.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:36.650607+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7250,7 +7970,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/e/0/e06f38aa70b8ab4131f4e27e1363f4e969974ebcdd7a4879e40f700659e123ef.jpeg",
    "price_sar": 879.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:34.402202+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7264,7 +7994,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/b/d/bd12dbdf1c420008d6097dfa44887c204022c85f0ef52cac21bd7c49dfedc488.jpeg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:29.204651+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7278,7 +8018,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/8/b/8b829e0fc6a979a6e1b23d87dd2047677f9498f6bd0241ab4a3d2ed387a9ebcd.jpeg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:46.901274+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7292,7 +8042,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/a/5/a52de9a21583991d680bf9d2e9f2396438e540361f217d88ae8f5c55f4bdfcd6.jpeg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:42.927721+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7306,7 +8066,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/3/7/3744fd6c135846a0b66f0a9e96b14f02e3cb9db1383e254be725f2b3ac45e278.jpeg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:28.678442+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7320,7 +8090,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51badjolbjl._ac_sl1498_.jpg",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:45.448827+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7334,7 +8114,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_35_51uvqwv0wjl._ac_sl1200_.png",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:46.881722+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7348,7 +8138,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_34_71cf_ka9cml._ac_sl1500_.png",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:04.563194+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7362,7 +8162,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_11_44f900e6-4ae7-4875-98c7-3968fd4c63b4.png",
    "price_sar": 419.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:25.558181+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7390,7 +8200,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/f/cfi-zct1_chroma_teal-2_ee7dgmb5gkor8xpj.png",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:28.383622+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7432,7 +8252,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51q8j1mg5kl._ac_sl1500_.jpg",
    "price_sar": 299.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:52:58.735657+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7488,7 +8318,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61knwhrtn1l._ac_sx679_.jpg",
    "price_sar": 179.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:01.361562+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7544,7 +8384,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_39_81a.png",
    "price_sar": 225.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:53:04.728704+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7558,7 +8408,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/7/578093a24bc0744bd2183dce75cad02fda55216415a9f45dc2a8bab10cf32510.jpeg",
    "price_sar": 399.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:16.076814+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7572,7 +8432,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/f/cfi-zct1black-new_2nd.jpg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:31.968800+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7628,7 +8498,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/0/1000x1000-6_6_3.png",
    "price_sar": 399.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:43.379603+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7642,7 +8522,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/f/b/fb2434a419f1328748c3a2b91915898b9db788a5ca12c875f6f7f18767c46c32.jpeg",
    "price_sar": 1049.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:53:06.980623+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7656,7 +8546,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61l1vohokol._ac_sl1304__1_.jpg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:48.870817+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7684,7 +8584,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/714dvzehn0l._ac_sl1500_.jpg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:28.693361+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7698,7 +8608,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/b/e/beea_008_imgeaa2pb_f_r_ad-0.1.jpg",
    "price_sar": 375.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:49.399468+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7768,7 +8688,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/d/u/dualsense_le_genshin_pr_01_rgb.jpg",
    "price_sar": 399.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:52:40.432159+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7782,7 +8712,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/f/3/f3eeda156bc77107bc7e07242ef2639c282c79015e4146d62cebbe0dd4ff131e.jpeg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:16.499818+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7796,7 +8736,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/516484aa93651468eb2f83f15b223bb50b3d0054d4164e968ac89f2f0d3fcbda.jpeg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:55.572756+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7810,7 +8760,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/9/4/948f79ba09b83fb979b4341fec2491effd9024e25e827e322db27334a8711a1b.jpeg",
    "price_sar": 369.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:59.263555+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7824,7 +8784,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/3/7/37ba2d192cc361e40c2f1aaa77f53eaf080f5f6209337789dd26584ba6303fc1.jpeg",
    "price_sar": 389.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:34.014603+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7880,7 +8850,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/y/gy-ashst-6412l_1_smt8v3lssahzjiuf.jpg",
    "price_sar": 1699.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:01.035809+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7894,7 +8874,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71z2mvr8ywl._ac_sx679_.jpg",
    "price_sar": 309.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:31.381937+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7908,7 +8898,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/611lreebjvl._ac_sx679_.jpg",
    "price_sar": 999.01,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:48:57.825250+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -7922,7 +8922,17 @@
    "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71tjllp_x_l._ac_sx679_.jpg",
    "price_sar": 489.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:49:21.879641+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -12863,7 +13873,17 @@
    "reviews": null,
    "model": "SS-61522",
    "price_sar": 1749.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:48:49.321307+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -12877,7 +13897,17 @@
    "reviews": null,
    "model": "SS-62515",
    "price_sar": 189.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:58.182640+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "kanaa",
@@ -12910,7 +13940,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 299.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "out_of_stock",
+   "availability_checked_at": "2026-12-19T08:51:07.461633+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/OutOfStock",
+     "stock_status=OUT_OF_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -12923,7 +13963,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 389.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:44.868437+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "extra",
@@ -13050,7 +14100,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 299.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:21.905296+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -13063,7 +14123,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 369.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:52.751994+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -13076,7 +14146,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 399.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:10.202099+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -13089,7 +14169,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 399.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:51:13.153502+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "extra",
@@ -13426,7 +14516,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 369.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:59.263555+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "kanaa",
@@ -13458,7 +14558,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 389.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:50:28.383622+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "kanaa",
@@ -13490,7 +14600,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 399.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:37.537651+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "kanaa",
@@ -13536,7 +14656,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 1598.99,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:33.801942+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -13549,7 +14679,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 1598.99,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:36.819054+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "la3eb",
@@ -13562,7 +14702,17 @@
    "rating": null,
    "reviews": null,
    "price_sar": 1859.0,
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:49:10.595672+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "kanaa",
@@ -16192,7 +17342,17 @@
    "image": null,
    "price_sar": 399.0,
    "currency": "SAR",
-   "tax_included": true
+   "tax_included": true,
+   "availability": "in_stock",
+   "availability_checked_at": "2026-12-19T08:52:52.537479+00:00",
+   "availability_evidence": {
+    "pattern": "embedded-stock-status+json-ld",
+    "confidence": "high",
+    "evidence": [
+     "https://schema.org/InStock",
+     "stock_status=IN_STOCK"
+    ]
+   }
   },
   {
    "store": "extra",
@@ -17466,9 +18626,10 @@
      "image": "https://m.media-amazon.com/images/I/61jnQYtkv0L._AC_UL320_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:48:49.321307+00:00"
     }
    ],
    "stores": [
@@ -17609,9 +18770,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/0/c040b0dc28213817588fd966d92b76306d0b20b23b7b57e1ee730fd0c5649325.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:48:52.601772+00:00"
     }
    ],
    "stores": [
@@ -17837,9 +18999,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/611lreebjvl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:48:57.825250+00:00"
     }
    ],
    "stores": [
@@ -17923,9 +19086,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/y/gy-ashst-6412l_1_smt8v3lssahzjiuf.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:01.035809+00:00"
     },
     {
      "store": "extra",
@@ -17980,9 +19144,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/c/4c5a996e01e793161158d153416eb27b-md.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:03.911401+00:00"
     }
    ],
    "stores": [
@@ -18008,9 +19173,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61yaueqi6yl._ac_sl1500__5__2nd.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:07.120182+00:00"
     },
     {
      "store": "extra",
@@ -18093,9 +19259,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171281142gme1019529.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:10.595672+00:00"
     },
     {
      "store": "kanaa",
@@ -18150,9 +19317,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-04530600-r3g1_1_bxuffyx6m8j0gkwl.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:13.731679+00:00"
     }
    ],
    "stores": [
@@ -18179,9 +19347,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/7/578093a24bc0744bd2183dce75cad02fda55216415a9f45dc2a8bab10cf32510.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:16.076814+00:00"
     },
     {
      "store": "extra",
@@ -18436,9 +19605,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/6/c6e33881159462ce90d8582cb8e1f103bdaa942184ed086f5435e40cd1245bf4.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:19.312763+00:00"
     },
     {
      "store": "kanaa",
@@ -18550,9 +19720,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71tjllp_x_l._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:21.879641+00:00"
     }
    ],
    "stores": [
@@ -18636,9 +19807,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71wdt9uqbxl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:25.084217+00:00"
     }
    ],
    "stores": [
@@ -18807,9 +19979,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/714dvzehn0l._ac_sl1500_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:28.693361+00:00"
     },
     {
      "store": "extra",
@@ -18935,9 +20108,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71z2mvr8ywl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:31.381937+00:00"
     }
    ],
    "stores": [
@@ -18965,9 +20139,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/g/a/gameon_white_27inch_goa27fhd360ips_artic_pro_series_fhd_360hz_fast_ips_gaming_monitor_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:33.801942+00:00"
     },
     {
      "store": "kanaa",
@@ -19180,9 +20355,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/t/w/twisted_minds_27_tma27fhd360ips_fhd_360hz_0_5ms_ips_gaming_monitor_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:36.819054+00:00"
     },
     {
      "store": "kanaa",
@@ -19465,9 +20641,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/o/gosx27b.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:40.650863+00:00"
     }
    ],
    "stores": [
@@ -19551,9 +20728,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03970200-r3m1_1_9fdxe4lvndmibi49.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:41.790903+00:00"
     }
    ],
    "stores": [
@@ -19593,9 +20771,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1016778_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:44.868437+00:00"
     }
    ],
    "stores": [
@@ -19737,9 +20916,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61l1vohokol._ac_sl1304__1_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:48.870817+00:00"
     }
    ],
    "stores": [
@@ -19780,9 +20960,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1012840_10.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:52.751994+00:00"
     }
    ],
    "stores": [
@@ -19823,9 +21004,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/516484aa93651468eb2f83f15b223bb50b3d0054d4164e968ac89f2f0d3fcbda.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:55.572756+00:00"
     }
    ],
    "stores": [
@@ -19909,9 +21091,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1013031_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:49:59.263555+00:00"
     }
    ],
    "stores": [
@@ -19980,9 +21163,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-02950100-r381_1_eq7tuc4fv9wnxlkh.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:00.907286+00:00"
     },
     {
      "store": "amazon",
@@ -20052,9 +21236,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-04530500-r3g1_1_mhpzx9pfowe4s4bt.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:04.458112+00:00"
     },
     {
      "store": "kanaa",
@@ -20138,9 +21323,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51qfnzhuj5l._ac_sl1200_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:05.811669+00:00"
     },
     {
      "store": "kanaa",
@@ -20453,9 +21639,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/8/1/81lieqlv3ql._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:10.555228+00:00"
     }
    ],
    "stores": [
@@ -20710,9 +21897,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/3/1/3171251139sny1015489.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:28.383622+00:00"
     }
    ],
    "stores": [
@@ -20753,9 +21941,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/a/r/arctis_nova_3x_wl_lavender_pdp_img_buy_01.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:30.774267+00:00"
     }
    ],
    "stores": [
@@ -20853,9 +22042,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/3/7/37ba2d192cc361e40c2f1aaa77f53eaf080f5f6209337789dd26584ba6303fc1.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:34.014603+00:00"
     }
    ],
    "stores": [
@@ -21039,9 +22229,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/0/c/0ca1075055d0ef19d470c6e184a8f55928861be0d5a8d58f5bc6de285fbd12b5.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:36.650607+00:00"
     }
    ],
    "stores": [
@@ -21253,9 +22444,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61bqir6jmnl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:39.312900+00:00"
     }
    ],
    "stores": [
@@ -21339,9 +22531,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/a/5/a52de9a21583991d680bf9d2e9f2396438e540361f217d88ae8f5c55f4bdfcd6.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:42.927721+00:00"
     }
    ],
    "stores": [
@@ -21382,9 +22575,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51badjolbjl._ac_sl1498_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:45.448827+00:00"
     }
    ],
    "stores": [
@@ -21425,9 +22619,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/s/-/s-l1600_5_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:48.592045+00:00"
     }
    ],
    "stores": [
@@ -21627,9 +22822,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/61bnr2ne4pl._ac_sl1500_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:53.387116+00:00"
     },
     {
      "store": "feeh",
@@ -21770,9 +22966,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_64_71ew1hoyaul._ac_sl1500_.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:54.954368+00:00"
     },
     {
      "store": "kanaa",
@@ -21813,9 +23010,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_36_71cgk_aawpl._ac_sl1500_.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:50:58.024320+00:00"
     },
     {
      "store": "kanaa",
@@ -21856,9 +23054,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71sjvx5mbll._ac_sl1500_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:01.275271+00:00"
     },
     {
      "store": "kanaa",
@@ -21998,9 +23197,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_34_71cf_ka9cml._ac_sl1500_.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:04.563194+00:00"
     }
    ],
    "stores": [
@@ -22041,9 +23241,10 @@
      "image": "https://prod.thekanaa.com/static/version1796983037/frontend/Magento/luma/en_US/Magento_Catalog/images/product/placeholder/small_image.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:07.461633+00:00"
     }
    ],
    "stores": [
@@ -22084,9 +23285,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/d/u/dual_sense_wireless_controller_remix_green_ps5_controller_1_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:10.202099+00:00"
     }
    ],
    "stores": [
@@ -22127,9 +23329,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/d/u/dual_sense_wireless_controller_remix_green_ps5_controller_1_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:13.153502+00:00"
     }
    ],
    "stores": [
@@ -22213,9 +23416,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51878cqaevl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:16.478377+00:00"
     }
    ],
    "stores": [
@@ -22385,9 +23589,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/1/41kgzxgqyyl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:19.377877+00:00"
     }
    ],
    "stores": [
@@ -22428,9 +23633,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/519jzyvdxcl._ac_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:22.182542+00:00"
     }
    ],
    "stores": [
@@ -22543,9 +23749,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_49_61icmc4prvl._ac_sl1500_.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:25.558478+00:00"
     },
     {
      "store": "extra",
@@ -22600,9 +23807,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/3/7/3744fd6c135846a0b66f0a9e96b14f02e3cb9db1383e254be725f2b3ac45e278.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:28.678442+00:00"
     }
    ],
    "stores": [
@@ -22643,9 +23851,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/717muvp0acl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:31.388679+00:00"
     }
    ],
    "stores": [
@@ -22686,9 +23895,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71ynszwzgml._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:34.459826+00:00"
     }
    ],
    "stores": [
@@ -22856,9 +24066,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/5/1/51n6s65llss._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:37.157280+00:00"
     }
    ],
    "stores": [
@@ -22899,9 +24110,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03980200-r3g1_1_fa0yimwr9lxgnvkz.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:40.048518+00:00"
     }
    ],
    "stores": [
@@ -23200,9 +24412,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/9/49d4d42dd0412307a54c3a2ae1ffd8354a655e8ac8c990ebc943021a4dd8df25.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:43.263431+00:00"
     }
    ],
    "stores": [
@@ -23242,9 +24455,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_35_51uvqwv0wjl._ac_sl1200_.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:46.881722+00:00"
     }
    ],
    "stores": [
@@ -23314,9 +24528,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/b/e/beea_008_imgeaa2pb_f_r_ad-0.1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:49.399468+00:00"
     },
     {
      "store": "kanaa",
@@ -23629,9 +24844,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/b/cb8909a215fcc35066edf5cc45661e1defeafa43978dba0cea2499de7495c4a9.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:52.142156+00:00"
     }
    ],
    "stores": [
@@ -23714,9 +24930,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/6/1/616m230tv4l._ac_sx679__1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:55.515376+00:00"
     }
    ],
    "stores": [
@@ -23800,9 +25017,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/s/t/steelseries_black_rival_3_gen2_gaming_mouse_1_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:51:58.182640+00:00"
     }
    ],
    "stores": [
@@ -23886,9 +25104,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/4/1/419eacfe3bce8a2acb2ffab11bdd1dfd-md_1_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:01.627051+00:00"
     }
    ],
    "stores": [
@@ -23929,9 +25148,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/g/o/go-viper-x.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:04.437160+00:00"
     }
    ],
    "stores": [
@@ -24130,9 +25350,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/_/1_52861f81-f10d-411f-901f-0ba87e56b948_1__2.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:07.702232+00:00"
     },
     {
      "store": "kanaa",
@@ -24173,9 +25394,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/r/z/rz04-03241000-r3g1_1_qwtay4bsmdxxistj.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:10.648786+00:00"
     },
     {
      "store": "amazon",
@@ -24258,9 +25480,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/_/1_52861f81-f10d-411f-901f-0ba87e56b948_1__1.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:12.857366+00:00"
     },
     {
      "store": "kanaa",
@@ -24360,9 +25583,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/f/3/f3eeda156bc77107bc7e07242ef2639c282c79015e4146d62cebbe0dd4ff131e.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:16.499818+00:00"
     },
     {
      "store": "extra",
@@ -24417,9 +25641,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/7/1/71kmrct0xtl._ac_sx679_.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:18.896636+00:00"
     }
    ],
    "stores": [
@@ -24460,9 +25685,10 @@
      "image": "https://prod.thekanaa.com/static/version1796983037/frontend/Magento/luma/en_US/Magento_Catalog/images/product/placeholder/small_image.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:21.905296+00:00"
     },
     {
      "store": "kanaa",
@@ -24547,9 +25773,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/i/m/imgi_11_44f900e6-4ae7-4875-98c7-3968fd4c63b4.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:25.558181+00:00"
     },
     {
      "store": "kanaa",
@@ -25034,9 +26261,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/b/d/bd12dbdf1c420008d6097dfa44887c204022c85f0ef52cac21bd7c49dfedc488.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:29.204651+00:00"
     }
    ],
    "stores": [
@@ -25076,9 +26304,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/f/cfi-zct1black-new_2nd.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:31.968800+00:00"
     },
     {
      "store": "kanaa",
@@ -25119,9 +26348,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/e/0/e06f38aa70b8ab4131f4e27e1363f4e969974ebcdd7a4879e40f700659e123ef.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:34.402202+00:00"
     },
     {
      "store": "kanaa",
@@ -25162,9 +26392,10 @@
      "image": "https://media.thekanaa.com/cloud/media/catalog/product/s/o/sony_dual_sense_icon_blue_special_edition_controller_for_ps5_1.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:37.537651+00:00"
     },
     {
      "store": "kanaa",
@@ -25205,9 +26436,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/d/u/dualsense_le_genshin_pr_01_rgb.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "out_of_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:40.432159+00:00"
     },
     {
      "store": "kanaa",
@@ -25248,9 +26480,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/1/0/1000x1000-6_6_3.png",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:43.379603+00:00"
     },
     {
      "store": "kanaa",
@@ -25377,9 +26610,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/8/b/8b829e0fc6a979a6e1b23d87dd2047677f9498f6bd0241ab4a3d2ed387a9ebcd.jpeg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:46.901274+00:00"
     },
     {
      "store": "extra",
@@ -25420,9 +26654,10 @@
      "image": "https://bo.la3eb.com/cdn-cgi/image/q=75,w=600,f=auto/media/catalog/product/cache/10f56407f1eeec4637e309f4d4d40c4f/c/f/cfi-zwh2_black_1_poyo7me2fvxnbz63.jpg",
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:48.918001+00:00"
     },
     {
      "store": "extra",
@@ -25592,9 +26827,10 @@
      "image": null,
      "rating": null,
      "reviews": null,
-     "availability": null,
+     "availability": "in_stock",
      "price_note": null,
-     "tax_included": true
+     "tax_included": true,
+     "availability_checked_at": "2026-12-19T08:52:52.537479+00:00"
     },
     {
      "store": "extra",

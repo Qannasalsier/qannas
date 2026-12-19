@@ -3008,8 +3008,9 @@ const storeName=s=>STORES[s]||s||"متجر";
 const catName=c=>CATS[c]||c||"منتجات";
 const isOut=p=>/out_of_stock|out of stock|sold_out|نافد|غير متوفر/i.test(String((p&&p.availability)||""));
 const availabilityKnown=p=>/in_stock|in stock|available|متاح|متوفر/i.test(String((p&&p.availability)||""));
-const availabilityLabel=p=>isOut(p)?"نافد حسب بيانات المتجر":(availabilityKnown(p)?"متاح حسب بيانات المتجر":"غير مؤكد — لم يذكر المتجر التوفر في البيانات");
-const availabilityShort=p=>isOut(p)?"نافد حسب البيانات":(availabilityKnown(p)?"متاح حسب البيانات":"التوفر غير مؤكد");
+const isPreorder=p=>/preorder|pre_order|طلب مسبق/i.test(String((p&&p.availability)||""));
+const availabilityLabel=p=>isOut(p)?"نافد حسب بيانات المتجر":(isPreorder(p)?"طلب مسبق حسب بيانات المتجر":(availabilityKnown(p)?"متاح حسب بيانات المتجر":"غير مؤكد — لم يذكر المتجر التوفر في البيانات"));
+const availabilityShort=p=>isOut(p)?"نافد حسب البيانات":(isPreorder(p)?"طلب مسبق":(availabilityKnown(p)?"متاح حسب البيانات":"التوفر غير مؤكد"));
 /* 18) السعر الأصلي قبل التحويل إن وُجد في البيانات (كازا سوق: BHD) */
 const CUR_LABEL={BHD:"د.ب",KWD:"د.ك",AED:"د.إ",USD:"دولار",EUR:"يورو"};
 function origPriceText(p){
