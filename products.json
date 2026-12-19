@@ -8618,9 +8618,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:44.840996+00:00",
+   "fetched_at": "2026-12-19T00:22:26.280934+00:00",
    "price_sar": 86.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "microless",
@@ -9275,9 +9276,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:31.997296+00:00",
+   "fetched_at": "2026-12-19T00:22:16.202873+00:00",
    "price_sar": 249.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "infiniarc",
@@ -9560,9 +9562,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:35.015789+00:00",
+   "fetched_at": "2026-12-19T00:22:18.907826+00:00",
    "price_sar": 549.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "infiniarc",
@@ -9841,13 +9844,14 @@
    "sku": "FH-HDS-HYPERX-CLOUD-III-WIRD-RED-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/hyperx-cloud-iii-wired-red-black-headset-454",
-   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=855457d",
+   "image": "https://www.feeh.sa/web/image/product.product/452/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:36.740556+00:00",
+   "fetched_at": "2026-12-19T00:22:20.778557+00:00",
    "price_sar": 378.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "feeh",
@@ -10506,13 +10510,14 @@
    "sku": "FH-HDS-GAMEON-GOK901-NIGHTFALL-WIRD-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/gameon-gok901-nightfall-wired-black-headset-455",
-   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=855457d",
+   "image": "https://www.feeh.sa/web/image/product.product/453/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:40.312409+00:00",
+   "fetched_at": "2026-12-19T00:22:22.814649+00:00",
    "price_sar": 173.91,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "extra",
@@ -11270,9 +11275,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:12.702163+00:00",
+   "fetched_at": "2026-12-19T00:21:57.996382+00:00",
    "price_sar": 310.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "981-000757"
   },
   {
    "store": "extra",
@@ -11289,9 +11295,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:15.176357+00:00",
+   "fetched_at": "2026-12-19T00:22:00.792355+00:00",
    "price_sar": 349.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "981-000770"
   },
   {
    "store": "extra",
@@ -11308,9 +11315,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:20.720018+00:00",
+   "fetched_at": "2026-12-19T00:22:03.906107+00:00",
    "price_sar": 1479.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "LC34G55TWWMXUE"
   },
   {
    "store": "extra",
@@ -11327,9 +11335,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:21.717738+00:00",
+   "fetched_at": "2026-12-19T00:22:08.307394+00:00",
    "price_sar": 69.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "G9000B"
   },
   {
    "store": "cazasouq",
@@ -12220,13 +12229,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "6084014212332",
-   "gtin": "6084014212332",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/devo-gaming-keyboard-sp60-black-blue-switch",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/f5bc89175b49c807f1d4b0080bcd43a4a274fe1a38eedc3140d7d41fe965d980.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032793+00:00",
+   "fetched_at": "2026-12-19T00:22:14.706873+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 170.0,
    "price_bhd_ex_vat": 17.0,
@@ -12242,13 +12251,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "5099206094802",
-   "gtin": "5099206094802",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/logitech-g335-pc-gaming-headset-mint",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/b5de6473607e7bc494ec98e5f59722dcf79992e710cab96983e49e8a76b20410.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032800+00:00",
+   "fetched_at": "2026-12-19T00:22:14.706890+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 280.0,
    "price_bhd_ex_vat": 28.0,
@@ -12264,13 +12273,13 @@
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "5707119059206",
-   "gtin": "5707119059206",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/steelseries-arctis-gamebuds-white",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/8c28c7a55abf7272f27f7f0103639858202487c80070299e3b3cb151a1511dd0.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032811+00:00",
+   "fetched_at": "2026-12-19T00:22:14.706901+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 700.0,
    "price_bhd_ex_vat": 70.0,
@@ -12286,13 +12295,13 @@
    "currency": "SAR",
    "availability": "out_of_stock",
    "sku": "5099206098657",
-   "gtin": "5099206098657",
+   "gtin": null,
    "url": "https://www.cazasouq.com/product/logitech-g713-gaming-keyboard-off-white",
    "image": "https://chqgmmjhrrcjwtnbhcpr.supabase.co/storage/v1/object/public/media-library/opencart/9d297761559098ac9e0a01c1e147f8a9342e89a62c13b2883a3e1742a306a16f.png",
    "rating": null,
    "reviews": null,
    "source_method": "cazasouq-public-api+display-currency",
-   "fetched_at": "2026-12-18T09:03:54.032818+00:00",
+   "fetched_at": "2026-12-19T00:22:14.706907+00:00",
    "price_note": "SAR display price as shown by Cazasouq; shipping and Saudi VAT/customs calculated at checkout",
    "price_sar": 518.18,
    "price_bhd_ex_vat": 51.818,
@@ -13144,9 +13153,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-18T06:32:40.648869+00:00",
+   "fetched_at": "2026-12-19T00:22:25.456651+00:00",
    "price_sar": 349.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": null
   },
   {
    "store": "extra",
@@ -16880,60 +16890,140 @@
    "variant_conflict": 9
   },
   "daily": {
-   "updated_at": "2026-12-18T06:32:44.974891+00:00",
+   "updated_at": "2026-12-19T00:22:41.701543+00:00",
    "stores": {
     "extra": {
      "requests": 4,
      "items": 4,
-     "errors": []
+     "errors": [],
+     "diagnostics": [],
+     "filter": null
     },
     "cazasouq": {
-     "requests": 4,
+     "requests": 3,
      "items": 4,
-     "errors": []
+     "errors": [],
+     "diagnostics": [],
+     "filter": null
     },
     "infiniarc": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": [],
+     "filter": null
     },
     "feeh": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": [],
+     "filter": null
     },
     "kanaa": {
      "requests": 2,
      "items": 2,
-     "errors": []
+     "errors": [],
+     "diagnostics": [],
+     "filter": null
     },
     "microless": {
      "requests": 1,
      "items": 0,
      "errors": [
       "HTTP 403 from https://saudi.microless.com/product/logitech-g335-wired-gaming-headset-40mm-drivers-integrated-boom-mic-soft-breathable-memory-ear-cups-adjustable-suspension-headband-compatible-with-pc-ps-xbox-switch-white-981-001018 — stopping this store"
-     ]
+     ],
+     "diagnostics": [],
+     "filter": null
     },
     "noon": {
      "requests": 0,
      "items": 0,
      "errors": [
       "ADMITAD_NOON_FEED_URL not set — connector idle"
-     ]
+     ],
+     "diagnostics": [],
+     "filter": null
     },
     "sharafdg": {
      "requests": 0,
      "items": 0,
      "errors": [
       "ADMITAD_SHARAFDG_FEED_URL not set — connector idle"
-     ]
+     ],
+     "diagnostics": [],
+     "filter": null
     },
     "aliexpress": {
-     "requests": 0,
-     "items": 0,
-     "errors": [
-      "ALIEXPRESS_APP_KEY/SECRET/TRACKING_ID not set — connector idle"
-     ]
+     "requests": 6,
+     "items": 136,
+     "errors": [],
+     "diagnostics": [
+      {
+       "category": "gaming headset",
+       "keywords": "gaming headset microphone",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "2140c5a217976397475898115"
+      },
+      {
+       "category": "gaming keyboard",
+       "keywords": "mechanical gaming keyboard",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "2140faf117976397505233336"
+      },
+      {
+       "category": "gaming mouse",
+       "keywords": "gaming mouse",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "213ba8d017976397525203551"
+      },
+      {
+       "category": "controller",
+       "keywords": "wireless game controller",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "210137bd17976397545697656"
+      },
+      {
+       "category": "gaming monitor",
+       "keywords": "gaming monitor 144hz",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "2140c5a217976397565962122"
+      },
+      {
+       "category": "gaming chair",
+       "keywords": "gaming chair",
+       "resp_code": 200,
+       "resp_msg": "Call succeeds",
+       "request_id": "d742fa9d17976397594884484"
+      }
+     ],
+     "filter": {
+      "raw": 297,
+      "accepted": 136,
+      "rejected": 161,
+      "rejected_reasons": {
+       "rating_missing_or_below_95": 95,
+       "accessory_or_spare_part": 36,
+       "missing_product_noun": 14,
+       "below_category_price_floor": 7,
+       "sales_30d_missing_or_below_50": 82
+      },
+      "categories": [
+       "gaming headset",
+       "gaming keyboard",
+       "gaming mouse",
+       "controller",
+       "gaming monitor",
+       "gaming chair"
+      ],
+      "min_evaluate_rate": 95.0,
+      "min_sales_30d": 50
+     }
     }
    },
    "products_by_store": {
@@ -16947,7 +17037,153 @@
     "cazasouq": 44
    },
    "total_products": 1023,
-   "confirmed_matches": 191
+   "confirmed_matches": 191,
+   "aliexpress_preview": {
+    "count": 136,
+    "merged": false,
+    "sample": [
+     {
+      "title": "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
+      "category": "gaming headset",
+      "price": 44.09,
+      "currency": "USD",
+      "original_price": 91.85,
+      "discount_pct": 51.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mlGdWRxncGUYvwUpBGMEaQBBfoy7oSLr7TAvcXYhIOuWyEUpTej5RW0HQOlJBbdNNgyf11skUzm0ICBeA3wabT9BzpmaoVaehBmzaO6lAXWqGvgt9K0wUqILjo6bCeMzqHHRdSTClVaUQs4Av435gbiIvF29dSTgILe16rLtLnhU9II5Q38i7PgWXU37ie6aWcvxkd8agB3tx0oGwxy3GzJZbnnsuQcZojN4sVTjR6UbxL3LTI05pOV01nsIx4ILrxjJRWokJVDH17ybEqMz0qTJokSrawWIHGFY0Q8LecRDlew3PcRX2z79ZtEta6fqE69n4onA3jwaiujVtveCGtO0jJGuqEEBMqJSL8NUHUDTP28JsRgAiO259NlSbveo1gWTkmhhZFeGCVvrCXe27jBIifVhz9b4el3WpobIMJMp5AnB4VusU5b1qyKidjNzNjUQ4HO3bFH2d0PrVYDsCg0JTaremwtYIOSaTDJZ7cUz52HUvEiLyrwoqRoMfLJkbraGirgf39ekC5oR3gsfukfVFrbHiP8ZlYXEWH2tZ2CT8vGo2r748MmuA83blFjT3bNb6zwW3KRCxCx79vVqPiZzGulQcydeWahzsmRC83qxMGBxFbq8kvtaPBGOiDUispmFryIxKOIccfR44fUF8il9z9rC7rdkW1DrNsZpWCXtXQyXwUwKE5IsrRJ05uWs9oZRzVobBekGV",
+      "rating": "98.0%",
+      "sales_30d": 1310.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G Bluetooth Wired 203g Ultra Light 40mm Dual Mic Low Latency",
+      "category": "gaming headset",
+      "price": 37.29,
+      "currency": "USD",
+      "original_price": 74.6,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kydylBWP2biHLaJl4Gf4GxwQ85wQkmvBYNBh6yrafigc8xUZztrkEKqMa9yTrOoOh6TrA71cF1nF1locL6VH4rHU1wyncw4NmJY0WJhW3nJCM0Dr2gG40LeQ5HiSvrozOk8RwWwExjsT3OykEW8M0nCs8BN6RDlWBDu3gO308pawaNkQ2EKwA4ojLx8UYKOXXmaoEwwtDMu26g8lujg9NhY4E5WeTnoPRdLdJI4kNAitaHXESjJvBA4OrLPGVgDNakvfQCYgLeuioZcKz6fiungts0aNlVkqSlcMvmgFPJoaJs1UGhBSkqUhILR19JbeeMdlINv3OQ351Yq2uKWwFqVufNU0L3l1QC7dEtotqbCghZLQ8IGObdkZrFdBJZcHe6wtjKIXNqCHjhjE9XiYruhVsotQY33QyFHGviT2SqrhnnZ5ITLXZKFFm4jdZuxapkb0hAdLRnf4iIAg37yOZiBphqWCOtnjmdTAZAYYDPHcfcKQOrHQ9sGxNWVN3ZfppI4ojfuFKhI9XrFAypjZVXQOyQgCwlrujxwvdulDe7bVwJl2QzS6g7aR3YTt4xlx33nE1mNDlczDGx5jkS2rlcRJqsSeurC0qzxLXd7Q6TpJ1a6fAhhasIZ27Ghu2XQeW60us8sfPo8uCLKGgD8LfoznqIVieyZEO6Xe0g1pC2vIC8z2qCfMFBuXRNJ50YtKooOelqnFu1fPJ",
+      "rating": "98.0%",
+      "sales_30d": 658.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "Acer OHR205 Wireless Headphones Bluetooth 6.0 Earphones Foldable Gaming Headset Sport Music Headphone 3.5mm Jack Original",
+      "category": "gaming headset",
+      "price": 19.39,
+      "currency": "USD",
+      "original_price": 38.78,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o5Hqds3EmoYccXoFUlU5QspP3AXfjCVq1ljRfYcrvLcVa89YV0MMBr7CBYF6AgTGfaTMYDduRwYqAXiFyfpporZJdmrLVCv4tJUBRGiGWenRUVKLonui2x1hkK3PPuAn2K7GedE8YWClqz0tKrK6QVWfcvUVxIB3jCIHy9vzONjhpsrW3FRe8nfyZeDVw6scdCYBtk5BQ7gsI1KTCEOiTSM6nDYz6vDPEKCN1mD8gkb3JIPNDeVll6utNB1DIwJ3lTuRJh8h3F7GflZOkARQvHmEI7j8RaibJ0p7GlittWrUVqsLSu9M1KLdH34R9BiKCrNvGh7qFa5uvKEc0bulO0IZWTXE0KvnoKXlWDqnlPft6VML9RqiFNjlxSrQtdALOYZ5iOcteLY7HLEOsRV0zZdsG55rLwnFqWFpnqbyEdsUKxSizabg1GfaSI8k6RCKLPXLaED15nClRP3LXjyZw1cBQ61A0oSyFaDRp8v5LuDhEbI9aFrIofr7NVwRqgiHg8mfcBVibuCwPoRXjXi2GrCN94vYcMjaKC8x7GLcN56FhEolhVpTCRjMskkGH85QB4frZGa4VmXSrJ1Hg2zjfoWPgWjnZMh8dnSmCmI4BsJ9u6zTiiYYBW6JSknZXYvmkKuWUgyLHpXyYhtJXkPWpYs6w1hjwEgcXRMXts4STTFnbfhjLJnVZdbl8d8cYJCXe6UKbRMk6cIHP",
+      "rating": "98.0%",
+      "sales_30d": 1116.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "MCHOSE X9 Tri-Mode Wireless Gaming Headset, 7.1 Surround Sound Low Latency ANC Mic Over-Ear Headphones for PC",
+      "category": "gaming headset",
+      "price": 77.79,
+      "currency": "USD",
+      "original_price": 155.55,
+      "discount_pct": 49.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o5gNO0w8f0f6n8w5UuF7iH0k1TGtGmtK6FDbxZD5yUYQLcBvBe3LbpvmWSbZpP4NPmmjcgZ6mGHo2bym1qrli9Tkubd9R1ZkbgeZm7ACvuEwGryVz9spPnU4pJopW9pSbF6IyOtgyyveprGIzAhfT9ZZTkvtR8z8x9BaR7Kyj3HsfqpK8Lmo112FhaMm7GpNZSKFfvsJbaJDoBI99WZVh6q5fq6UaCqiuAFcsdTq3Ff16IjDj8BuKcwXyMAOIqpi5xo1CwjTxkKl7O9M3FgBLSS4239kX7TLvDLg9WN1CsZ9u5kYEYKZR5uiYPiJeM0PekPbEuJar3XMy9ermyPg2drucAl7V2f32sxllOrgARChHQfz2Jrvj993tKULj3Ys0cFyZCpPunc4CylFSCB3O11m80P1pPlKXYEbd0hI6v1y9WljWfO8NrO6TJzyzGTqHlCtuPpwGKsrCRYYq3eDvvnBR0RWYg9kmwiOLpvuhkSvpNIPK3uvkYzR10mpFByRVyAzZOmSo8yg8JNMhNCDL51L16NECRMvsMMs1ubOi38LNkQ6NSQ7HpSECSC8wUzUd3tHJqPTdmGhVsNCQ4rFnjBm9pUmgQy7YMAH0LPHUHTbwcBrPgInVKMkIfh5Mu8XibsZAF3I04fArbZOCBhwxwHTf2ZrkQ9iIex9yNHltHWmtCKqa8PVBSIDzHn7Hjs7wb7NPIb53fV3V",
+      "rating": "99.2%",
+      "sales_30d": 1002.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "BINNUNE BW06 Bluetooth Headsets Gamer with Mic for PS5 PS4 PC Mac Playstation Wireless 2.4GHz Gaming Headphone with Microphone",
+      "category": "gaming headset",
+      "price": 37.79,
+      "currency": "USD",
+      "original_price": 78.73,
+      "discount_pct": 52.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o2L8B4V9haoevI0bEKlwstRkr2Owi2gLgQMa0pxBrRGQjGkoZPzk3kUaNGZb4kWgGQ2r1ZgYzPlpziIwCgAeIQTPZ0Bs5HftCVo9yPukuO6i7gEFYtLEeUARkuzeae9v5owF31ZDUgGRMnK3vHqLaCO4Qs8LWedTEHZwYT1duIpfls5W6sTzAZr6jSyOB5KjnUbi2qi1xmauMwwDC5FVZatMUdcx77GlMtpgjnEhl4hR5EgCZg27u1bYRNvWCWx7m6IzOgKnc5zC790E0xg2jcmDYSqVD40ZcLwT7Iko92bYNMSjILN8BOyT1umSnYQtQGB25iOwuobjrvU62YqWWB0bLSCO02BtuJGGCB0yMvtU5ipHGUULisDvwuJqzfP85QwHLSfpUX5ciYfIYkuACK3ruvUTVQuudqk6qpYy777l7tdQWUmKy9kMSxHCt3NwtTW9lAFEevGWnLjJW7e4NlpNWMtS8EO2By2pzQwdyzrck0P96x3W8I3DtJZ9jz2eZeFaFeyTlpvSmk4xlZx0WxVWudsAfToKvwCgoH2Qe1F4PCXMYkMFZsr8fd5BChsK3N3M4EdZuHy2sIpdUSVDkX9bkhwNy3zAGxrDCOiko59hAALR9S3D36OoJv46Cwcnn4KOSLdUzayPMQscqcOgqOGwMa08hcUpEGNuJMnRpOFFD1mZm9J6H0OzpStayW4joaFd3THDsBeOD",
+      "rating": "98.0%",
+      "sales_30d": 3108.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm 2000mAh 360° Noise Cancelling Microphone V9 Pro",
+      "category": "gaming headset",
+      "price": 67.09,
+      "currency": "USD",
+      "original_price": 134.18,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nwEqEnv2RVln7NqOVh6xI1lIMcl05JpyApjwuzdKh5grGJX5mBDiiDiShgjZefcmvquF2H1nydVTXn5HhW1nPgBFK3yIwraBoUsqwm76RWMKp0RPOd1w2sVGaWKkzAvQH6YPgrKSZIrygx1LlzGxvzLrKr7FBWxkzHEw70bt1odKCKJNLtHJrVOwnVe9AMeWY3NlB43pXcNHqtgnZNr1v1SkRDwGiYPvj6PoCgRxOvssRsiM92zkBIlSzxWdPCZQgBZUT67vRZDHnmuE7D2CcQcpKVX3egctY22pmA8vWkTvB0sohqC4WEshbvjGcW3zmSAJPok7lqxraO2kUcqmmFNml3eC4FXWiMbZk0VhLZoFkxevrhoUcLRyNOWnfyk5TBT0focdeVdYkUssoU6JDEkiHtbqlyszztguTphXD3Q1yzXdiXaG9JrPOCK9CVTac9XcEiasaAgIRtqvetAXrxgkOF1peNrdCOtZadUomfk3fZ0xoIJDwzYoFcOD4i5t8NJgc1WDvtfK0MY9yxArLt73xVzD6lppQZKAxTL2cQHS4J7cvNuTA7OCzCLrdLGOaLcUHwJJO7X8Zn7CXsHX6KU6oGUT4dAW3bopnhwc2G0Mjfzs6r5bSruB8PecKLszvZmdhBVrr6VUcOEav3SrjBjk293olXhjdRxWoPvN6w9MA73lJWzBZQkDGEyJYuY3BqpTfEM1jKPDJ",
+      "rating": "98.4%",
+      "sales_30d": 996.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "Acinaci BL100 Wireless Gaming Headset 2.4GHz for PS5,PS4,PC 3.5mm Wired Jack Bluetooth with Mic",
+      "category": "gaming headset",
+      "price": 35.19,
+      "currency": "USD",
+      "original_price": 70.4,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mtWlejKneFhFrICWwkLOOJYF01KjEcckUJS8Q5O3jsvINoaxw9Y56hguWSbOOMdQ8CbVfQe1kV1FbzJ1CHDaDAKOiSIRpCglmJ5gZ53sJZPc2j7mQiKlggawUDPNIKCR7SA850csrYwK5Qhd4AGtYmFqUZWyQRozizl360ZI7g03xAEETDbvHd3jEd9WzbIKVBFVrW0sg30WGE5vwWKgTqFWdsYeMnAc9KPMy6OvejuqWSCb9YRdYJ4HafeakJ4yHvHj63SVhPalySfg4RntYyTUhWZNbQj9HBuXCy9DDUVe7RA5513JBvlpg6xtFZuP8tczAhAcapugqsjRqP5IJh5GeyYDobCVEh7woZu4g470DdYvhnMYVl2Or9fwJOZGwI9mlCQaEiWDAKqUrEGI9czF7DGOGdWrvKdauf1gFv7ZD6gZcRkB2mgmvSydeUsMsSJlNvDOXJrwasjH8UO7mRxgm21jN2z8ebfk8N6B2ICZ9gy4gTWM6yAnQzxlJPa9qbkg1jkrUsXJKCyiTQeavoxpyPLYTlSo7DElgiP8EjuFoFzj1sbRH0itPxlK7DGPBCzhjb3PdoOB4rLbBKjD2zHTUXhPmklSb28scN8yqmJCNxz6ZdZQnacQrIrDq23RcYugfkwq2HisFUyoH5dOLIBQp4B2yllQx8to5vUB6YDGAe0D4zD3UIhSRVdZzQK44v8Esq31gvGGl",
+      "rating": "98.0%",
+      "sales_30d": 3132.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "ATK N9 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headphone with Microphone",
+      "category": "gaming headset",
+      "price": 69.39,
+      "currency": "USD",
+      "original_price": 147.64,
+      "discount_pct": 53.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Eg66ul3TpYGKB251Xv8yK86RnnBOuPP6OkhFrxS8ShBdcxiQasqwgtXF1rS0zl3NEHc3bDginUL2cE8W8EbejgrrZgXGCKD1Gl1VILjVD1MqVv3haZwcRmavoFQUOyISUXsKIpyaJPJUbmoZqmdpX2LrPuTetb92x87e8gkunFiN5k5VrGrqGXOKwKz6OZ8jXMhWck3QyqOCyiaR7sqsidLl4Im2hzDrEVcnUw8SVZRZp5Nu680eJPNVEm8E2BgIvWtxoA20tx74nlW4PMw9HlYt6EQ2Pg0O8OPsbV6xslWisWmF9LnHl0l68RPbzDyBf8mY9tYRv1eDeGsaAACLJWIW0xNF7Qt5SfIiLNGJS3TC2LNhLqnFvo6MOK2P5YT0O4FRfGPp2UNEWAC7nQLFbizoYCBeL2exqx4Z0kuAX73i32JmobgzidSJMopIMnf2cCKrXPKajy45yIafhz58CiwpijkmlxiuaVgbiFjni6gS2dVXbuexfKUlZaHLbthw41Xhwohpx8s6vlEsgrAH9c3jewoBTf4S8LCeMugSiYiohu1qpinv6KIWBsK7hkwgi5W5bgOtcqEW25hJPGiq5NwDGroHkdq5HpaF3vCQvq8Kh6ihB3OjBv0JzzMPPj9JVFLfMX5qXUcaScBxlkNgZAjgvfy6lKSmrSlhnXIrFmO00ntP0ncgTZtI0WqvgO0W0kxywC3RPN0PJ",
+      "rating": "98.1%",
+      "sales_30d": 725.0,
+      "shop_name": "ATK GEAR Global Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "Mchose V9 Pro 2 4-Mode Wireless Gaming Headset Over Ear Bluetooth Headphones With Mic For Pc Delta Game",
+      "category": "gaming headset",
+      "price": 63.59,
+      "currency": "USD",
+      "original_price": 127.19,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FcfK8R6iA3IlTnWrZz2zsT5ZbyC15mNfjzle2X6FAykFCkkNHGreaxGWE8vh2Ox0cqt3v644zTigwJ4gnrl5yoaWD1kKD6ojmfXDGHzeu5RrZMi9oV6jFQuuALWWk2GgnCsugOvHI70cwQFVJggAOWdeMQAnzWnp4pcREjxQifBvP3fGLxY3gEmwj8CvvhOGanHO9295ebWvZfPsGDbjkyXXwE5dqnwI2hXnzcRay3musbntq3D6UO8wZhPTfeEA4C9nuQ1OzJc71CWQlD1IYFUXD4thy3MZM9f8aDVPEmTUevrbZEqPCcLyVTei4OVrHilECn5CbnLbiHe8l8uWjcdunGTClOTKG1TNJn4VEJ1eoWgef2lhH8agscFSvq4l0M61R6QU4zjqTxSeI6qcJ9nsVnviWL145vgSAYgpBDlmErJs23fckHeHIEEvmx1JBUaFliNOURCFxHbScNfqRRaDmDlGZaObi2GxMYwySYldMxqwVAHyJfdQ2lohAQNsGcqWlitIVUUvUsb1y19rbx79nr8AuCIOcAzfUtXOZPA4aQL174KQwF32IZHnULwMTzGrPG4OH9Gl6AD9q1p7avXAtv6J1635eGWSzZFQQrD1J7bXmYCpSWlIcBoG8AqDIvB0EnugOTPm8NjQBgCouLGPQKahF0nHU7RJDGmv5rWiW5dry2Amh4djnvG2PS9XtO8DbDSgmiNlJ",
+      "rating": "98.0%",
+      "sales_30d": 713.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     },
+     {
+      "title": "NUBWO G06 Dual Wireless Headsets Gamer 2.4GHz Bluetooth 5.3 Gaming Headphones with Microphone for PS5, PS4, PC, Mobile, Switch",
+      "category": "gaming headset",
+      "price": 46.49,
+      "currency": "USD",
+      "original_price": 92.99,
+      "discount_pct": 50.0,
+      "url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kwjcL5uyACnv894scZfc7Iq5BSwncD7BxRLU8dTyxIvRiwIJPe5yPJEDdHRJkl8NptkcIuIlt7wOvDf1zCVxSRTAyzl9uO0sgzd9av8uljqJLlgv9wY9ZZKWq6z0onTdgJGEEzjcLlUW3zT8RBedJIKIIaRVDY4ltNJn0n0AdO18cfSoDzPwSS9oMJ9bmV5F8apxfaAHFsLruv8j54J7dozRq6rQcH5R296qcaNvtgTJM6MOcvekST3rWM3jzGo78tmiEoUO8DYkA7IbquklVkD25VmFDDsGvznFy0KGCsnudihOs831VOWOvItcRL2zFktTT9i5di38FQ5ovFELulz6TBqIWmbxxUlczGJmUzXcR1iUhHPRReXNiVnZA8QT15RQ7m3Kgmh9lYzKmrjCUXZvK9n8g9ZpIlbVymXMkDgzUX54olW31v0DxjOOMN2uilb5QjHrGDsdrwQeiZGOl4PEvVTbcXovdTCF7N4W8ucZpukdUvmLqjNAfeJiNxUb5OQrqyBrZeugo4gfh6rP68AuMuRPfu7Mz075Wbq9bbTFlkWp1VTxLEPC1JFuaVxwQjG5GfmPeACUEfDDyy7a9izBJnGuUIU3hupTrcl4M0W6kwME9THNHY2aHnLfft0Nr2hP4QrsqXSiQpfaCknTQpYf29Rm5hf4yf0CamyUfwJZF2sDM3u1lSyL4QJ9grUtGpw7HbA4Unmn7",
+      "rating": "98.0%",
+      "sales_30d": 1816.0,
+      "shop_name": "Stone's Store",
+      "price_basis": "general_price_unverified",
+      "comparison_eligible": false
+     }
+    ]
+   }
   }
  },
  "matches_v2": [
@@ -25395,7 +25631,7 @@
    "source": "find_match + manual strict audit"
   }
  ],
- "updated_at": "2026-12-18T06:32:44.974891+00:00",
+ "updated_at": "2026-12-19T00:22:41.701543+00:00",
  "affiliate_disclosure": "روابط الشراء قد تكون روابط أفلييت: قد نحصل على عمولة عند الشراء عبرها دون أي تكلفة إضافية عليك. الأسعار كما رُصدت من المتاجر وقد تتغير؛ السعر النهائي عند إتمام الشراء.",
  "manual_match_review": {
   "date": "2026-12-17",

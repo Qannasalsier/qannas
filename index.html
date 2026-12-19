@@ -2341,6 +2341,29 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
  .lead-img{padding:8px 11px 7px}
 }
 
+
+/* معاينة إصلاح بحث الجوال 2026-12-19: صف بحث واسع، والثيم والمفضلة بصف ثانٍ مضغوط */
+@media(max-width:720px){
+ .sticky-search{border-radius:22px;padding:6px}
+ .sticky-search form{display:grid;grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"menu search submit" ". theme fav";gap:6px;align-items:center}
+ .sticky-search .menu-btn{grid-area:menu;width:44px;min-width:44px;min-height:46px;padding:6px;justify-content:center}
+ .sticky-search label{grid-area:search;min-width:0;padding-inline-start:8px;gap:7px}
+ .sticky-search label svg{flex:none}
+ .sticky-search input{min-width:0;width:100%;font-size:16px;min-height:46px}
+ .sticky-search input::placeholder{font-size:15px}
+ .sticky-search button[type="submit"]{grid-area:submit;min-height:46px;padding-inline:16px}
+ .sticky-search .theme-btn{grid-area:theme;justify-self:end;width:40px;height:40px;min-height:40px}
+ .sticky-search .fav-heart-btn{grid-area:fav;justify-self:end;width:40px;height:40px;min-height:40px}
+}
+@media(max-width:380px){
+ .sticky-search form{grid-template-columns:40px minmax(0,1fr) auto;gap:5px}
+ .sticky-search .menu-btn{width:40px;min-width:40px;min-height:44px;padding:5px}
+ .sticky-search label{padding-inline-start:4px;gap:5px}
+ .sticky-search label svg{display:none}
+ .sticky-search input{min-height:44px}
+ .sticky-search button[type="submit"]{min-height:44px;padding-inline:12px;font-size:14px}
+}
+
 </style>
 </head>
 <body>
