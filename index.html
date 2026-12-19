@@ -2458,7 +2458,7 @@ html[data-theme="dark"] .coupon-copy{background:#2E7D55;color:#FFFFFF;border-col
     <nav class="mast-nav" aria-label="أقسام الموقع">
       <a href="#lead-sec">صيدات اليوم</a>
       <a href="#versus-sec">نفس المنتج بأرخص سعر</a>
-      <a href="#cheap-sec">أرخص كل فئة</a>
+      
       <a href="#browse-sec">تصفح المنتجات</a>
       <a href="#saved-sec">مفضلتي ومراقبة الأسعار</a>
       <a href="#how-sec">كيف يعمل قنّاص؟</a>
@@ -2501,7 +2501,7 @@ html[data-theme="dark"] .coupon-copy{background:#2E7D55;color:#FFFFFF;border-col
       <div class="drawer-shortcuts">
         <a class="drawer-link hot" href="#lead-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">◎</span><span class="d-txt">صيدات اليوم</span></a>
         <a class="drawer-link" href="#versus-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">⚖</span><span class="d-txt">المقارنات المؤكدة</span></a>
-        <a class="drawer-link gold" href="#cheap-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">⌖</span><span class="d-txt">أرخص كل فئة</span></a>
+        
         <a class="drawer-link" href="#saved-sec" data-drawer-nav><span class="d-ico" aria-hidden="true">★</span><span class="d-txt">مفضلتي ومراقبة الأسعار</span></a>
       </div>
     </div>
@@ -2559,7 +2559,7 @@ html[data-theme="dark"] .coupon-copy{background:#2E7D55;color:#FFFFFF;border-col
     </div>
   </section>
 
-  <section id="cheap-sec" aria-labelledby="cheap-h">
+  <section id="cheap-sec" aria-labelledby="cheap-h" hidden>
     <div class="sec-head"><span class="kicker">أقل سعر متاح</span><h2 id="cheap-h">أرخص كل فئة</h2></div>
     <p class="sec-sub">أرخص منتج متاح من علامة معروفة في كل فئة، دون المنتجات النافدة والملحقات والأطقم ومنتجات الأطفال والمكتب والعناوين العامة بلا علامة. الأرخص لا يعني الأفضل دائمًا، فتأكد من المواصفات قبل الشراء.</p>
     <div class="cheap-grid" id="cheapGrid">
@@ -2945,13 +2945,13 @@ function syncLogo(){const src=document.documentElement.dataset.theme==="dark"?LO
 syncLogo();
 document.querySelectorAll("img.q-seal:not(.mast-seal)").forEach(im=>{if(im.getAttribute("src")!==SEAL_SRC)im.src=SEAL_SRC;}); /* ختم الترويسة الجديد بالعبارة يبقى كما هو */
 const STORES={amazon:"أمازون السعودية",la3eb:"لاعب",kanaa:"كانا",pcpalace:"قصر الحاسبات",infiniarc:"إنفيني آرك",feeh:"فيه",extra:"إكسترا",cazasouq:"كازا سوق"};
-const CATS={"gaming headset":"سماعات","gaming keyboard":"كيبوردات","gaming mouse":"ماوسات","gaming monitor":"شاشات","controller":"يد تحكم","gaming chair":"كراسي","pc parts":"قطع الكمبيوتر","desk accessories":"إكسسوارات طاولة اللاعب"};
+const CATS={"gaming headset":"سماعات","gaming keyboard":"كيبوردات","gaming mouse":"ماوسات","gaming monitor":"شاشات","controller":"يد تحكم","gaming chair":"كراسي","pc parts":"قطع الكمبيوتر","accessories":"إكسسوارات","cables":"الكيابل"};
 const CAT_ORDER=Object.keys(CATS);
 /* روابط صفحات الفئات القابلة للمشاركة: #/category/chairs */
-const CAT_SLUGS={"gaming headset":"headsets","gaming keyboard":"keyboards","gaming mouse":"mice","gaming monitor":"monitors","controller":"controllers","gaming chair":"chairs","pc parts":"pc-parts","desk accessories":"desk-accessories"};
+const CAT_SLUGS={"gaming headset":"headsets","gaming keyboard":"keyboards","gaming mouse":"mice","gaming monitor":"monitors","controller":"controllers","gaming chair":"chairs","pc parts":"pc-parts","accessories":"accessories","cables":"cables"};
 const SLUG_CATS={};for(const k in CAT_SLUGS)SLUG_CATS[CAT_SLUGS[k]]=k;
 /* صيغ بديلة مقبولة في الرابط حتى لا ينكسر رابط كتبه أحد بيده */
-Object.assign(SLUG_CATS,{headset:"gaming headset",keyboard:"gaming keyboard",mouse:"gaming mouse",mouses:"gaming mouse",monitor:"gaming monitor",controller:"controller",chair:"gaming chair"});
+Object.assign(SLUG_CATS,{"desk-accessories":"accessories",headset:"gaming headset",keyboard:"gaming keyboard",mouse:"gaming mouse",mouses:"gaming mouse",monitor:"gaming monitor",controller:"controller",chair:"gaming chair"});
 const catSlug=c=>CAT_SLUGS[c]||encodeURIComponent(c||"");
 const ACCESSORY_RE=/\b(stand|holder|mount|mousepad|mouse pad|cover|grip|led strip|desk|earbuds|in-ear|keycaps?|wrist rest|armrest)\b|حامل|غطاء|ملحق/i;
 const BUNDLE_RE=/\b(bundle|combo)\b|طقم|باقة/i;
@@ -3523,17 +3523,19 @@ const KNOWN_BRAND_RE=new RegExp("(?:\\b(?:"+KNOWN_BRANDS+")\\b|داتا ?زون|
 const KNOWN_BRAND_START_RE=new RegExp("^\\s*(?:(?:"+KNOWN_BRANDS+")\\b|داتا ?زون|لوجيتك|ريزر|سوني)","i");
 const CHEAP_EXCLUDE_RE=/\b(kids?|children|child|junior|toddler|office|video rocker|floor rocker|lego|toy|jet)\b|أطفال|للأطفال|مكتبي/i;
 const GENERIC_TITLE_RE=/^(gaming|wired|wireless|stereo|rgb|mechanical|ergonomic|computer|pc|usb|new|pro gaming|rechargeable|adjustable|\d+(\.\d+)?\s*(inch|"|بوصة))\b/i;
+const CHEAPEST_PER_CATEGORY_ENABLED=false; /* مؤقتًا بقرار محمد حتى تكثر المنتجات — المنطق محفوظ للإرجاع */
 function renderCheapest(){
+  if(!CHEAPEST_PER_CATEGORY_ENABLED)return;
   const grid=$("cheapGrid");
   const cards=CAT_ORDER.map(cat=>{
-    const FLOOR={"gaming headset":45,"gaming mouse":35,"gaming keyboard":35,"gaming monitor":300,"controller":110,"gaming chair":240,"pc parts":50,"desk accessories":20};
+    const FLOOR={"gaming headset":45,"gaming mouse":35,"gaming keyboard":35,"gaming monitor":300,"controller":110,"gaming chair":240,"pc parts":50,"accessories":20,"cables":15};
     const EVID={
       "gaming chair":/gaming chair|gamer chair|كرسي.*(قيمنق|العاب|ألعاب)/i,
       "controller":/controller|dualsense|gamepad|يد تحكم/i,
       "gaming monitor":/monitor|شاشة/i,
       "gaming headset":/headset|headphone|سماعة/i,
       "gaming mouse":/gaming mouse|ماوس.*(قيمنق|العاب|ألعاب)/i,
-      "gaming keyboard":/gaming keyboard|mechanical keyboard|كيبورد/i,"pc parts":/rtx|geforce|radeon|ryzen|motherboard|ddr[45]|nvme|ssd|power supply|case|cooler|processor|cpu/i,"desk accessories":/microphone|monitor arm|hdmi|displayport|hub|dock|mouse ?pad|stand|stream deck|light bar|cable/i};
+      "gaming keyboard":/gaming keyboard|mechanical keyboard|كيبورد/i,"pc parts":/rtx|geforce|radeon|ryzen|motherboard|ddr[45]|nvme|ssd|power supply|case|cooler|processor|cpu/i,"accessories":/microphone|monitor arm|hub|dock|mouse ?pad|stand|stream deck|light bar/i,"cables":/hdmi|displayport|usb-c.*cable|cable/i};
     const base=state.products.filter(p=>p.category===cat&&!isOut(p)&&!isAccessory(p)&&!BUNDLE_RE.test(p.title||"")&&priceOf(p)>=(FLOOR[cat]||0)&&EVID[cat].test(p.title||"")&&!CHEAP_EXCLUDE_RE.test(p.title||""));
     /* أولوية العلامة المعروفة؛ وإن غابت فعنوان واضح لا يبدأ بوصف عام */
     let pool=base.filter(p=>KNOWN_BRAND_RE.test(String(p.brand||""))||KNOWN_BRAND_START_RE.test(String(p.title||"")));
@@ -4473,6 +4475,9 @@ const CAT_ICONS={
   "gaming monitor":'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8.5 20h7"/>',
   "controller":'<path d="M7 8h10a5 5 0 0 1 5 5.2c0 2-1.6 3.3-3.2 2.6L16.5 15h-9L5.2 15.8C3.6 16.5 2 15.2 2 13.2A5 5 0 0 1 7 8z"/><path d="M7.5 11v3M6 12.5h3"/><circle cx="16" cy="11.5" r=".9" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".9" fill="currentColor" stroke="none"/>',
   "gaming chair":'<path d="M7 3h8a2 2 0 0 1 2 2v8H7V5a2 2 0 0 1 2-2z" transform="translate(-1 0)"/><path d="M5 13h13v3H5zM11.5 16v3M6 21l2.5-2h6L17 21"/>',
+  "pc parts":'<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+  "accessories":'<path d="M12 3v3M12 6a5 5 0 0 1 5 5v1H7v-1a5 5 0 0 1 5-5z"/><path d="M5 15h14M8 15v3M16 15v3M6 21h12"/>',
+  "cables":'<path d="M4 7h7a4 4 0 0 1 0 8H8"/><path d="M8 15v2a3 3 0 0 0 3 3h9"/><rect x="2" y="5" width="3" height="4" rx="1"/><rect x="18" y="18" width="4" height="3" rx="1"/>',
   "all":'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'
 };
 const catIcon=c=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(CAT_ICONS[c]||CAT_ICONS.all)+'</svg>';
