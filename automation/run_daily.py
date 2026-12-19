@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from connectors import (aliexpress_api, cazasouq, extra, feeh, infiniarc,
-                        kanaa, microless, noon_admitad, sharafdg_admitad)
+                        kanaa, noon_admitad, sharafdg_admitad)
 from matching import amazon_affiliate_url, build_matches, price_sar
 
 HERE = Path(__file__).parent
@@ -37,7 +37,7 @@ def collect_all():
     results = []
     for module, key in ((extra, "extra"), (cazasouq, "cazasouq"),
                         (infiniarc, "infiniarc"), (feeh, "feeh"),
-                        (kanaa, "kanaa"), (microless, "microless")):
+                        (kanaa, "kanaa")):
         results.append(module.collect(selected.get(key, [])))
     results.append(noon_admitad.collect())
     results.append(sharafdg_admitad.collect())
@@ -49,7 +49,7 @@ def collect_all():
 # والعابر للحدود (Microless/كازا سوق/علي إكسبريس) غير شامل.
 TAX_INCLUDED = {"amazon": True, "la3eb": True, "kanaa": True,
                 "extra": True, "infiniarc": True, "feeh": True,
-                "noon": True, "microless": False, "cazasouq": False,
+                "noon": True, "pcpalace": True, "cazasouq": False,
                 "aliexpress": False, "sharafdg": None}
 
 
@@ -75,6 +75,9 @@ def merge(new_items, reports):
     # منها في التقرير فقط ولا تُدمج في الكتالوج الحي تلقائيًا.
     preview_items = [it for it in new_items if it.get("store") == "aliexpress"]
     new_items = [it for it in new_items if it.get("store") != "aliexpress"]
+    # ميكروليس محذوف بقرار محمد (2026-12-19): لا يعود عبر الأتمتة أبدًا.
+    new_items = [it for it in new_items if it.get("store") != "microless"]
+    products = [p for p in products if p.get("store") != "microless"]
     # الدمج تحديث وإضافة فقط: لا حذف لمنتجات قائمة لم ترد في تشغيل
     # اليوم (المنتجات المختارة جزء صغير من الكتالوج، وحذف الباقي
     # كان سيقلّص الموقع من 1023 منتجًا إلى بضع مئات).
@@ -96,9 +99,13 @@ def merge(new_items, reports):
                 seen_sku.add(sku_key)
             added += 1
     enrich(products)
-    # المقارنات المؤكدة مدققة يدويًا (191): إعادة بنائها آليًا تخفضها
+    # المقارنات المؤكدة مدققة يدويًا (222): إعادة بنائها آليًا تخفضها
     # إلى نحو 108، فتُحفظ كما هي وتُحدّث أسعار عروضها من المنتجات.
     matches_v2 = data.get("matches_v2") or build_matches(products)
+    for match in matches_v2:
+        match["offers"] = [o for o in match.get("offers", [])
+                           if o.get("store") != "microless"]
+    matches_v2 = [m for m in matches_v2 if len(m.get("offers", [])) >= 2]
     by_key = {(p.get("store"), p.get("url")): p for p in products}
     for match in matches_v2:
         for offer in match.get("offers", []):
