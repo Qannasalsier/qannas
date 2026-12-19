@@ -58,6 +58,13 @@ img{max-width:100%}
 
 
 /* ===== الشريط المتحرك ===== */
+.coupons{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.coupon{flex:1 1 280px;display:flex;align-items:center;gap:12px;border:1.5px dashed var(--green);border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.55)}
+.coupon-store{font-weight:800;color:var(--green)}
+.coupon-terms{font-size:13px;color:#5F6257}
+.coupon-code{font-weight:800;letter-spacing:1px;border:1.5px solid var(--ink);border-radius:8px;padding:6px 12px;background:#fff}
+.coupon-copy{min-height:44px;border:2px solid var(--ink);border-radius:999px;background:var(--green);color:#F2F7EE;font-weight:800;padding:7px 18px;cursor:pointer}
+@media(max-width:640px){.coupon{flex-wrap:wrap}}
 .ticker{display:flex;align-items:stretch;background:#1D1F1A;color:#F6F1E2;border-bottom:3px double var(--gold-bg);min-height:48px}
 /* الشريط العلوي ملغي مؤقتًا بطلب محمد 2026-12-18 (بلا فائدة حاليًا)؛
    يُعاد تفعيله لأكواد الخصم لاحقًا بقلب TICKER_ENABLED إلى true فقط */
@@ -2379,6 +2386,7 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     </nav>
   </div>
 </header>
+<section class="wrap coupons" id="couponsBar" aria-label="أكواد خصم رسمية" hidden></section>
 
 <div class="wrap sticky-search" role="search" aria-label="بحث سريع في المنتجات">
   <form id="topSearchForm">
@@ -2389,7 +2397,7 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     <label for="topSearchInput">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <span class="sr-only">ابحث عن منتج</span>
-      <input id="topSearchInput" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
+      <input id="topSearchInput" type="search" aria-label="ابحث عن منتج" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
     </label>
     <button type="submit">ابحث</button>
     <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false" aria-label="تفعيل الوضع الداكن" title="الوضع الداكن"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M19.5 4.5l-1.4 1.4M5.9 18.1l-1.4 1.4"/></svg></button>
@@ -2453,9 +2461,9 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     </div>
   </section>
 
-  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّل">
+  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّلة">
     <span class="ad-tag">مساحة إعلانية مستقبلية</span>
-    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+    <p class="ad-note">تجريبية وغير مفعّلة حاليًا: لا إعلان هنا، ولا تتبّع.</p>
   </aside>
 
   <section id="versus-sec" aria-labelledby="vs-h">
@@ -2481,9 +2489,9 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     </div>
   </section>
 
-  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّل">
+  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّلة">
     <span class="ad-tag">مساحة إعلانية مستقبلية</span>
-    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+    <p class="ad-note">تجريبية وغير مفعّلة حاليًا: لا إعلان هنا، ولا تتبّع.</p>
   </aside>
 
   <section id="browse-sec" aria-labelledby="browse-h">
@@ -2494,7 +2502,7 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث عن منتج</span>
-          <input id="searchInput" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
+          <input id="searchInput" type="search" aria-label="ابحث عن منتج" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث عن منتج…" autocomplete="off">
           <button class="clear-q" id="clearSearch" type="button" aria-label="مسح البحث">×</button>
         </label>
         <label>
@@ -2603,7 +2611,7 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
         <label class="search-box">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <span class="sr-only">ابحث داخل هذه الفئة</span>
-          <input id="catSearch" type="search" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
+          <input id="catSearch" type="search" aria-label="ابحث داخل هذه الفئة" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="ابحث داخل هذه الفئة…" autocomplete="off">
           <button class="clear-q" id="catClearSearch" type="button" aria-label="مسح بحث الفئة">×</button>
         </label>
         <label>
@@ -2641,9 +2649,9 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     </div>
     <p class="sec-sub" style="margin-top:18px">بعض روابط الشراء تسويق بالعمولة، دون زيادة عليك ودون تأثير على ترتيب الأرخص.</p>
   </section>
-  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّل">
+  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّلة">
     <span class="ad-tag">مساحة إعلانية مستقبلية</span>
-    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+    <p class="ad-note">تجريبية وغير مفعّلة حاليًا: لا إعلان هنا، ولا تتبّع.</p>
   </aside>
 </main>
 
@@ -2672,9 +2680,9 @@ html[data-theme="dark"] .mast-seal{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45
     <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="m8.5 12 2.5 2.5L15.5 9"/></svg></span><h2>تحقق من البائع نفسه</h2><p>في المتاجر الكبيرة قد يبيع بائعون خارجيون نفس المنتج. راجع تقييم البائع وعدد مبيعاته وبلد الشحن، ولا تعتمد على اسم المتجر وحده.</p></article>
     <article class="tip-card"><span class="tip-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7c0-2 10-2 10 1 0 4-10 2-10 6 0 3 10 3 10 1"/></svg></span><h2>لا تنخدع بسعر الشطب</h2><p>السعر قبل الخصم قد يكون مبالغًا فيه أصلًا. قارن السعر النهائي بأسعار نفس المنتج في متاجر أخرى، لا بنسبة الخصم المعلنة.</p></article>
   </div>
-  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّل">
+  <aside class="ad-slot" data-ad-slot aria-label="مساحة إعلانية مستقبلية غير مفعّلة">
     <span class="ad-tag">مساحة إعلانية مستقبلية</span>
-    <p class="ad-note">تجريبي وغير مفعّل حاليًا: لا إعلان هنا، ولا تتبّع.</p>
+    <p class="ad-note">تجريبية وغير مفعّلة حاليًا: لا إعلان هنا، ولا تتبّع.</p>
   </aside>
 </main>
 
@@ -3090,6 +3098,29 @@ const Motion=(()=>{
 /* ===== الشريط المتحرك ===== */
 const AD_SLOTS_ENABLED=true; /* أماكن إعلان تجريبية غير مفعلة؛ false يخفيها كلها. لا كود إعلانات ولا تتبع حاليًا */
 const INFO_PAGES={about:"من نحن",contact:"اتصل بنا",privacy:"سياسة الخصوصية",disclosure:"إفصاح الإعلانات والتسويق بالعمولة",methodology:"كيف نجمع الأسعار ونطابقها"};
+
+/* أكواد خصم رسمية فقط: مصدرها حساب الأفلييت نفسه، وتنتهي تلقائيًا بتاريخها */
+const COUPONS=[
+ {store:"نون",code:"QRS01",terms:"خصم حتى 10% · حسب شروط نون",expires:"2026-12-31",source:"حساب نون للأفلييت"}
+];
+function renderCoupons(){
+ const bar=$("couponsBar"); if(!bar)return;
+ const today=new Date(); today.setHours(0,0,0,0);
+ const live=COUPONS.filter(c=>new Date(c.expires+"T23:59:59")>=today);
+ if(!live.length){bar.hidden=true;return;}
+ bar.hidden=false;
+ const fmtExpiry=s=>{try{return new Date(s+"T12:00:00").toLocaleDateString("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"long",year:"numeric"});}catch(e){return s;}};
+ bar.innerHTML=live.map(c=>'<div class="coupon"><div><div class="coupon-store">كود خصم '+esc(c.store)+'</div><div class="coupon-terms">'+esc(c.terms)+' · ينتهي '+esc(fmtExpiry(c.expires))+'</div></div><span class="coupon-code num" dir="ltr">'+esc(c.code)+'</span><button class="coupon-copy" type="button" aria-label="انسخ كود خصم '+esc(c.store)+'" data-copy-code="'+esc(c.code)+'">انسخ الكود</button></div>').join("");
+ bar.querySelectorAll("[data-copy-code]").forEach(b=>b.addEventListener("click",async()=>{
+   let ok=false;
+   try{await navigator.clipboard.writeText(b.dataset.copyCode);ok=true;}
+   catch(e){try{const t=document.createElement("textarea");t.value=b.dataset.copyCode;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();ok=document.execCommand("copy");t.remove();}catch(e2){ok=false;}}
+   b.textContent=ok?"تم النسخ ✓":b.dataset.copyCode;
+   if(!ok){const s=b.parentElement.querySelector(".coupon-code");if(s&&window.getSelection){const r=document.createRange();r.selectNodeContents(s);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);}}
+   setTimeout(()=>b.textContent="انسخ الكود",2000);
+ }));
+}
+renderCoupons();
 const TICKER_ENABLED=false; /* ملغي مؤقتًا بطلب محمد 2026-12-18؛ true يعيده كما كان (لأكواد الخصم لاحقًا) */
 const TICKER_MAX=24; /* أقوى ~24 مقارنة فقط في الشريط */
 const LS_TICKER="qannas:ticker-paused:v1";
@@ -4184,7 +4215,7 @@ function renderCategoryPage(){
   upd.textContent=relativeUpdated(state.updatedAt);
   upd.classList.toggle("is-stale",isStale(state.updatedAt));
   if(state.updatedAt&&!isNaN(state.updatedAt))
-    upd.title=new Intl.DateTimeFormat("ar-SA-u-ca-gregory",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(state.updatedAt)+" بتوقيت السعودية";
+    upd.title=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(state.updatedAt)+" بتوقيت السعودية";
   $("catOtherNav").innerHTML='<span class="lbl">فئات أخرى:</span>'+
     CAT_ORDER.map(c=>'<a href="#/category/'+catSlug(c)+'" data-cat-link="'+esc(c)+'"'+(c===cat?' aria-current="page"':"")+'>'+esc(catName(c))+' <span class="n num">'+(loaded?fmt(state.products.filter(prod=>prod.category===c).length):"…")+'</span></a>').join("");
   syncCategoryControls();
@@ -4437,10 +4468,10 @@ function applyData(data){
   if(leadUpdated){
     leadUpdated.textContent=relativeUpdated(updated);
     leadUpdated.classList.toggle("is-stale",isStale(updated));
-    if(updated&&!isNaN(updated))leadUpdated.title=new Intl.DateTimeFormat("ar-SA-u-ca-gregory",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(updated)+" بتوقيت السعودية";
+    if(updated&&!isNaN(updated))leadUpdated.title=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(updated)+" بتوقيت السعودية";
   }
   $("updatedLine").textContent="آخر تحديث للأسعار: "+(updated&&!isNaN(updated)
-    ?new Intl.DateTimeFormat("ar-SA-u-ca-gregory",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(updated)+" بتوقيت السعودية"+(isStale(updated)?" — "+STALE_NOTE:"")
+    ?new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"}).format(updated)+" بتوقيت السعودية"+(isStale(updated)?" — "+STALE_NOTE:"")
     :"غير مذكور في البيانات");
   if(state.view==="category")renderCategoryPage();
   if(state.view==="comparisons")renderComparisonsPage();
