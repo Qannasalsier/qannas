@@ -7953,7 +7953,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:55.292314+00:00",
+   "fetched_at": "2026-12-19T08:20:33.508358+00:00",
    "price_sar": 679.0,
    "tax_included": true
   },
@@ -7991,7 +7991,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:03.446894+00:00",
+   "fetched_at": "2026-12-19T08:20:14.994679+00:00",
    "price_sar": 469.0,
    "tax_included": true
   },
@@ -8010,7 +8010,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:06.909185+00:00",
+   "fetched_at": "2026-12-19T08:20:16.186471+00:00",
    "price_sar": 169.0,
    "tax_included": true
   },
@@ -8029,7 +8029,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:12.165397+00:00",
+   "fetched_at": "2026-12-19T08:20:18.819978+00:00",
    "price_sar": 339.0,
    "tax_included": true
   },
@@ -8048,7 +8048,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:14.113855+00:00",
+   "fetched_at": "2026-12-19T08:20:39.824198+00:00",
    "price_sar": 1099.0,
    "tax_included": true
   },
@@ -8067,7 +8067,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:19.827686+00:00",
+   "fetched_at": "2026-12-19T08:20:43.649146+00:00",
    "price_sar": 599.0,
    "tax_included": true
   },
@@ -8086,7 +8086,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:22.846386+00:00",
+   "fetched_at": "2026-12-19T08:20:46.330740+00:00",
    "price_sar": 369.0,
    "tax_included": true
   },
@@ -8105,7 +8105,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:25.850709+00:00",
+   "fetched_at": "2026-12-19T08:20:51.593410+00:00",
    "price_sar": 199.0,
    "tax_included": true
   },
@@ -8124,7 +8124,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:33.526217+00:00",
+   "fetched_at": "2026-12-19T08:20:52.820113+00:00",
    "price_sar": 805.0,
    "tax_included": true
   },
@@ -8143,7 +8143,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:35.091221+00:00",
+   "fetched_at": "2026-12-19T08:20:21.802660+00:00",
    "price_sar": 368.0,
    "tax_included": true
   },
@@ -8162,7 +8162,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:40.244917+00:00",
+   "fetched_at": "2026-12-19T08:20:55.425424+00:00",
    "price_sar": 289.0,
    "tax_included": true
   },
@@ -8181,7 +8181,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:43.551993+00:00",
+   "fetched_at": "2026-12-19T08:21:00.183113+00:00",
    "price_sar": 59.0,
    "tax_included": true
   },
@@ -8200,7 +8200,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:45.826200+00:00",
+   "fetched_at": "2026-12-19T08:21:01.443728+00:00",
    "price_sar": 267.0,
    "tax_included": true
   },
@@ -8219,7 +8219,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:48.006487+00:00",
+   "fetched_at": "2026-12-19T08:21:08.168054+00:00",
    "price_sar": 619.0,
    "tax_included": true
   },
@@ -8238,7 +8238,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:52.127890+00:00",
+   "fetched_at": "2026-12-19T08:20:24.990098+00:00",
    "price_sar": 69.0,
    "tax_included": true
   },
@@ -8257,7 +8257,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:56.015010+00:00",
+   "fetched_at": "2026-12-19T08:20:29.997927+00:00",
    "price_sar": 69.0,
    "tax_included": true
   },
@@ -8276,7 +8276,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:57.396613+00:00",
+   "fetched_at": "2026-12-19T08:21:11.020077+00:00",
    "price_sar": 83.0,
    "tax_included": true
   },
@@ -8295,7 +8295,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:01.004639+00:00",
+   "fetched_at": "2026-12-19T08:21:12.365770+00:00",
    "price_sar": 789.0,
    "tax_included": true
   },
@@ -8314,7 +8314,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:03.966793+00:00",
+   "fetched_at": "2026-12-19T08:21:16.985555+00:00",
    "price_sar": 782.0,
    "tax_included": true
   },
@@ -8333,7 +8333,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:07.817265+00:00",
+   "fetched_at": "2026-12-19T08:21:19.657622+00:00",
    "price_sar": 425.0,
    "tax_included": true
   },
@@ -8352,7 +8352,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:09.599268+00:00",
+   "fetched_at": "2026-12-19T08:21:21.009777+00:00",
    "price_sar": 1699.0,
    "tax_included": true
   },
@@ -8371,7 +8371,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:12.371762+00:00",
+   "fetched_at": "2026-12-19T08:21:23.909391+00:00",
    "price_sar": 2492.0,
    "tax_included": true
   },
@@ -8390,7 +8390,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:15.112874+00:00",
+   "fetched_at": "2026-12-19T08:21:27.007771+00:00",
    "price_sar": 2832.0,
    "tax_included": true
   },
@@ -8409,7 +8409,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:18.785765+00:00",
+   "fetched_at": "2026-12-19T08:21:30.100642+00:00",
    "price_sar": 1699.0,
    "tax_included": true
   },
@@ -8428,7 +8428,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:21.428355+00:00",
+   "fetched_at": "2026-12-19T08:21:34.830731+00:00",
    "price_sar": 1034.0,
    "tax_included": true
   },
@@ -8447,7 +8447,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:29.109273+00:00",
+   "fetched_at": "2026-12-19T08:21:37.906699+00:00",
    "price_sar": 221.0,
    "tax_included": true
   },
@@ -8466,7 +8466,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:31.211847+00:00",
+   "fetched_at": "2026-12-19T08:21:38.969875+00:00",
    "price_sar": 1999.0,
    "tax_included": true
   },
@@ -8485,7 +8485,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:35.023130+00:00",
+   "fetched_at": "2026-12-19T08:21:43.324835+00:00",
    "price_sar": 1399.0,
    "tax_included": true
   },
@@ -8504,7 +8504,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:42.894694+00:00",
+   "fetched_at": "2026-12-19T08:21:46.422791+00:00",
    "price_sar": 109.0,
    "tax_included": true
   },
@@ -8523,7 +8523,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:47.619079+00:00",
+   "fetched_at": "2026-12-19T08:21:48.038813+00:00",
    "price_sar": 599.0,
    "tax_included": true
   },
@@ -8542,7 +8542,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:48.867468+00:00",
+   "fetched_at": "2026-12-19T08:21:52.862502+00:00",
    "price_sar": 469.0,
    "tax_included": true
   },
@@ -8561,7 +8561,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:53.396023+00:00",
+   "fetched_at": "2026-12-19T08:21:53.819980+00:00",
    "price_sar": 185.0,
    "tax_included": true
   },
@@ -8580,7 +8580,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:54.821130+00:00",
+   "fetched_at": "2026-12-19T08:21:58.712005+00:00",
    "price_sar": 185.0,
    "tax_included": true
   },
@@ -8618,7 +8618,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:26.280934+00:00",
+   "fetched_at": "2026-12-19T08:22:19.885312+00:00",
    "price_sar": 86.0,
    "tax_included": true,
    "mpn": null
@@ -9181,7 +9181,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:54.768141+00:00",
+   "fetched_at": "2026-12-19T08:20:13.633241+00:00",
    "price_sar": 259.0,
    "tax_included": true
   },
@@ -9200,7 +9200,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:58.239104+00:00",
+   "fetched_at": "2026-12-19T08:20:49.314593+00:00",
    "price_sar": 699.0,
    "tax_included": true
   },
@@ -9219,7 +9219,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:00.724424+00:00",
+   "fetched_at": "2026-12-19T08:20:51.843211+00:00",
    "price_sar": 1049.0,
    "tax_included": true
   },
@@ -9238,7 +9238,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:04.125049+00:00",
+   "fetched_at": "2026-12-19T08:20:55.021919+00:00",
    "price_sar": 699.0,
    "tax_included": true
   },
@@ -9276,7 +9276,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:16.202873+00:00",
+   "fetched_at": "2026-12-19T08:21:46.396602+00:00",
    "price_sar": 249.0,
    "tax_included": true,
    "mpn": null
@@ -9315,7 +9315,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:16.055141+00:00",
+   "fetched_at": "2026-12-19T08:20:58.038663+00:00",
    "price_sar": 649.0,
    "tax_included": true
   },
@@ -9334,7 +9334,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:19.012285+00:00",
+   "fetched_at": "2026-12-19T08:21:01.436080+00:00",
    "price_sar": 719.0,
    "tax_included": true
   },
@@ -9353,7 +9353,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:21.847397+00:00",
+   "fetched_at": "2026-12-19T08:21:04.779256+00:00",
    "price_sar": 549.0,
    "tax_included": true
   },
@@ -9372,7 +9372,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:25.604748+00:00",
+   "fetched_at": "2026-12-19T08:21:06.786830+00:00",
    "price_sar": 799.0,
    "tax_included": true
   },
@@ -9391,7 +9391,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:27.731216+00:00",
+   "fetched_at": "2026-12-19T08:21:09.574227+00:00",
    "price_sar": 841.0,
    "tax_included": true
   },
@@ -9410,7 +9410,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:31.651625+00:00",
+   "fetched_at": "2026-12-19T08:21:14.399755+00:00",
    "price_sar": 849.0,
    "tax_included": true
   },
@@ -9486,7 +9486,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:42.602183+00:00",
+   "fetched_at": "2026-12-19T08:20:21.999547+00:00",
    "price_sar": 149.0,
    "tax_included": true
   },
@@ -9505,7 +9505,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:45.968895+00:00",
+   "fetched_at": "2026-12-19T08:21:25.079379+00:00",
    "price_sar": 329.0,
    "tax_included": true
   },
@@ -9543,7 +9543,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:52.089654+00:00",
+   "fetched_at": "2026-12-19T08:21:28.208145+00:00",
    "price_sar": 219.0,
    "tax_included": true
   },
@@ -9562,7 +9562,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:18.907826+00:00",
+   "fetched_at": "2026-12-19T08:21:48.959896+00:00",
    "price_sar": 549.0,
    "tax_included": true,
    "mpn": null
@@ -9582,7 +9582,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:57.955679+00:00",
+   "fetched_at": "2026-12-19T08:21:31.402478+00:00",
    "price_sar": 399.0,
    "tax_included": true
   },
@@ -9601,7 +9601,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:00.875755+00:00",
+   "fetched_at": "2026-12-19T08:21:34.095488+00:00",
    "price_sar": 399.0,
    "tax_included": true
   },
@@ -9620,7 +9620,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:04.251649+00:00",
+   "fetched_at": "2026-12-19T08:20:28.363198+00:00",
    "price_sar": 429.0,
    "tax_included": true
   },
@@ -9639,7 +9639,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:06.940119+00:00",
+   "fetched_at": "2026-12-19T08:20:32.857971+00:00",
    "price_sar": 1899.0,
    "tax_included": true
   },
@@ -9658,7 +9658,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:09.914762+00:00",
+   "fetched_at": "2026-12-19T08:20:34.337935+00:00",
    "price_sar": 599.0,
    "tax_included": true
   },
@@ -9677,7 +9677,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:13.205292+00:00",
+   "fetched_at": "2026-12-19T08:21:37.288724+00:00",
    "price_sar": 2099.0,
    "tax_included": true
   },
@@ -9696,7 +9696,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:18.858566+00:00",
+   "fetched_at": "2026-12-19T08:21:40.045099+00:00",
    "price_sar": 1999.0,
    "tax_included": true
   },
@@ -9715,7 +9715,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:21.969959+00:00",
+   "fetched_at": "2026-12-19T08:20:37.792382+00:00",
    "price_sar": 499.0,
    "tax_included": true
   },
@@ -9734,7 +9734,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:27.767347+00:00",
+   "fetched_at": "2026-12-19T08:20:40.297400+00:00",
    "price_sar": 829.0,
    "tax_included": true
   },
@@ -9753,7 +9753,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:30.900329+00:00",
+   "fetched_at": "2026-12-19T08:20:43.067723+00:00",
    "price_sar": 1999.0,
    "tax_included": true
   },
@@ -9768,11 +9768,11 @@
    "sku": "FH-HS-LOGITECHG-G733-WL-RGB-BLU",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g733-lightspeed-wireless-rgb-blue-headset-1705",
-   "image": "https://www.feeh.sa/web/image/product.product/1560/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1560/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:55.449508+00:00",
+   "fetched_at": "2026-12-19T08:20:31.260947+00:00",
    "price_sar": 391.3,
    "tax_included": true
   },
@@ -9787,11 +9787,11 @@
    "sku": "FH-HS-LOGITECHG-G733-WL-RGB-LILAC",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g733-lightspeed-wireless-rgb-lilac-headset-1708",
-   "image": "https://www.feeh.sa/web/image/product.product/1563/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1563/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:57.849687+00:00",
+   "fetched_at": "2026-12-19T08:20:35.259119+00:00",
    "price_sar": 304.34,
    "tax_included": true
   },
@@ -9806,11 +9806,11 @@
    "sku": "FH-HS-LOGITECHG-G335-WRD-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g335-wired-white-headset-1706",
-   "image": "https://www.feeh.sa/web/image/product.product/1561/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1561/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:02.032987+00:00",
+   "fetched_at": "2026-12-19T08:20:37.438690+00:00",
    "price_sar": 190.45,
    "tax_included": true
   },
@@ -9825,11 +9825,11 @@
    "sku": "FH-HS-LOGITECHG-G335-WRD-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g335-wired-black-headset-1700",
-   "image": "https://www.feeh.sa/web/image/product.product/1555/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1555/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:04.341092+00:00",
+   "fetched_at": "2026-12-19T08:20:40.526041+00:00",
    "price_sar": 134.92,
    "tax_included": true
   },
@@ -9848,7 +9848,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:20.778557+00:00",
+   "fetched_at": "2026-12-19T08:22:12.145927+00:00",
    "price_sar": 378.0,
    "tax_included": true,
    "mpn": null
@@ -9864,11 +9864,11 @@
    "sku": "FH-HS-LOGITECHG-GPROX-BLUEVOICE",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-pro-x-blue-vo-ce-mic-headset-1698",
-   "image": "https://www.feeh.sa/web/image/product.product/1553/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1553/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:10.287528+00:00",
+   "fetched_at": "2026-12-19T08:20:43.619451+00:00",
    "price_sar": 360.08,
    "tax_included": true
   },
@@ -9883,11 +9883,11 @@
    "sku": "FH-HS-LOGITECHG-G435-WLBT-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g435-lightspeed-wireless-bluetooth-white-headset-2374",
-   "image": "https://www.feeh.sa/web/image/product.product/2168/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/2168/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:13.692072+00:00",
+   "fetched_at": "2026-12-19T08:20:48.069603+00:00",
    "price_sar": 260.87,
    "tax_included": true
   },
@@ -9902,11 +9902,11 @@
    "sku": "FH-HDS-HYPERX-CLOUD-III-WL-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/hyperx-cloud-iii-wireless-black-headset-472",
-   "image": "https://www.feeh.sa/web/image/product.product/470/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/470/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:16.840336+00:00",
+   "fetched_at": "2026-12-19T08:20:51.251085+00:00",
    "price_sar": 421.74,
    "tax_included": true
   },
@@ -9921,11 +9921,11 @@
    "sku": "FH-KB-REDRAGON-K630-RGB-60-RED",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/redragon-k630-dragonborn-rgb-60-wired-red-keyboard-1460",
-   "image": "https://www.feeh.sa/web/image/product.product/1359/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1359/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:19.428644+00:00",
+   "fetched_at": "2026-12-19T08:20:14.219598+00:00",
    "price_sar": 173.04,
    "tax_included": true
   },
@@ -9940,11 +9940,11 @@
    "sku": "FH-KB-LOGITECH-PROXTKL-WL-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-pro-x-tkl-lightspeed-tkl-wireless-white-keyboard-1715",
-   "image": "https://www.feeh.sa/web/image/product.product/1570/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1570/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:22.549674+00:00",
+   "fetched_at": "2026-12-19T08:20:17.511518+00:00",
    "price_sar": 573.91,
    "tax_included": true
   },
@@ -9959,11 +9959,11 @@
    "sku": "FH-KB-LOGITECH-PROXTKL-WL-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-pro-x-tkl-lightspeed-tkl-wireless-black-keyboard-1714",
-   "image": "https://www.feeh.sa/web/image/product.product/1569/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1569/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:25.035606+00:00",
+   "fetched_at": "2026-12-19T08:20:19.537206+00:00",
    "price_sar": 557.19,
    "tax_included": true
   },
@@ -9978,11 +9978,11 @@
    "sku": "FH-KB-LOGITECH-G915TKL-LP-WL",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g915-tkl-low-profile-tkl-wireless-keyboard-1882",
-   "image": "https://www.feeh.sa/web/image/product.product/1681/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1681/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:28.175005+00:00",
+   "fetched_at": "2026-12-19T08:20:53.921755+00:00",
    "price_sar": 565.22,
    "tax_included": true
   },
@@ -9997,11 +9997,11 @@
    "sku": "FH-KB-GLORIOUS-GMMKC-WHTICE-BRW-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/glorious-gmmk-compact-white-ice-brown-white-keyboard-1461",
-   "image": "https://www.feeh.sa/web/image/product.product/1360/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1360/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:31.379356+00:00",
+   "fetched_at": "2026-12-19T08:20:56.027429+00:00",
    "price_sar": 433.91,
    "tax_included": true
   },
@@ -10016,11 +10016,11 @@
    "sku": "FH-KEY-LOGITECH-K250-BT-NUM",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/fh-key-logitech-k250-bt-num-keyboard-logitech-k250-bluetooth-2406",
-   "image": "https://www.feeh.sa/web/image/product.product/2200/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/2200/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:33.858590+00:00",
+   "fetched_at": "2026-12-19T08:20:59.025234+00:00",
    "price_sar": 95.65,
    "tax_included": true
   },
@@ -10035,11 +10035,11 @@
    "sku": "FH-KB-LOGITECH-GPROX60-60-WL",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-pro-x-60-lightspeed-60-wireless-keyboard-1696",
-   "image": "https://www.feeh.sa/web/image/product.product/1551/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1551/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:37.439192+00:00",
+   "fetched_at": "2026-12-19T08:21:02.514394+00:00",
    "price_sar": 358.35,
    "tax_included": true
   },
@@ -10054,11 +10054,11 @@
    "sku": "FH-KB-LOGITECH-GPROX60-60-WL-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-pro-x-60-lightspeed-60-wireless-black-keyboard-1697",
-   "image": "https://www.feeh.sa/web/image/product.product/1552/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1552/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:40.553415+00:00",
+   "fetched_at": "2026-12-19T08:21:05.165737+00:00",
    "price_sar": 358.35,
    "tax_included": true
   },
@@ -10073,11 +10073,11 @@
    "sku": "FH-MOU-LOGITECH-M171-WL2.4G-USB",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/fh-mou-logitech-m171-wl2-4g-usb-mouse-logitech-m171-wireless-2-4ghz-2407",
-   "image": "https://www.feeh.sa/web/image/product.product/2201/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/2201/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:42.982373+00:00",
+   "fetched_at": "2026-12-19T08:21:08.326826+00:00",
    "price_sar": 43.48,
    "tax_included": true
   },
@@ -10092,11 +10092,11 @@
    "sku": "FH-MSE-LOGITECHG-G502LS-WL-RGB-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g502-lightspeed-wireless-rgb-black-mouse-1773",
-   "image": "https://www.feeh.sa/web/image/product.product/1629/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1629/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:46.320045+00:00",
+   "fetched_at": "2026-12-19T08:21:11.865117+00:00",
    "price_sar": 314.71,
    "tax_included": true
   },
@@ -10111,11 +10111,11 @@
    "sku": "FH-MSE-LOGITECHG-G502HERO-WRD-RGB",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g502-hero-wired-rgb-mouse-v2-1774",
-   "image": "https://www.feeh.sa/web/image/product.product/1630/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1630/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:49.908528+00:00",
+   "fetched_at": "2026-12-19T08:21:14.260643+00:00",
    "price_sar": 173.91,
    "tax_included": true
   },
@@ -10130,11 +10130,11 @@
    "sku": "FH-MSE-LOGITECHG-G502X-WRD-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g502-x-wired-white-mouse-1704",
-   "image": "https://www.feeh.sa/web/image/product.product/1559/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1559/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:55.568842+00:00",
+   "fetched_at": "2026-12-19T08:21:18.513020+00:00",
    "price_sar": 230.45,
    "tax_included": true
   },
@@ -10149,11 +10149,11 @@
    "sku": "FH-MSE-LOGITECHG-G502X-WRD-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g502-x-wired-black-mouse-1703",
-   "image": "https://www.feeh.sa/web/image/product.product/1558/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1558/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:58.270753+00:00",
+   "fetched_at": "2026-12-19T08:20:22.657071+00:00",
    "price_sar": 295.31,
    "tax_included": true
   },
@@ -10168,11 +10168,11 @@
    "sku": "FH-MSE-LOGITECHG-G203-WRD-RGB-BLU",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g203-wired-rgb-blue-mouse-1701",
-   "image": "https://www.feeh.sa/web/image/product.product/1556/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1556/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:01.357481+00:00",
+   "fetched_at": "2026-12-19T08:20:26.277965+00:00",
    "price_sar": 60.57,
    "tax_included": true
   },
@@ -10187,11 +10187,11 @@
    "sku": "FH-MSE-LOGITECHG-G203-WRD-RGB-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/logitech-g-g203-wired-rgb-white-mouse-1772",
-   "image": "https://www.feeh.sa/web/image/product.product/1628/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1628/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:04.418768+00:00",
+   "fetched_at": "2026-12-19T08:20:29.654615+00:00",
    "price_sar": 86.09,
    "tax_included": true
   },
@@ -10206,11 +10206,11 @@
    "sku": "FH-MON-ASUS-VG27AQML1A-W",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-tuf-gaming-vg27aqml1a-27in-qhd-260hz-white-monitor-541",
-   "image": "https://www.feeh.sa/web/image/product.product/539/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/539/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:08.007957+00:00",
+   "fetched_at": "2026-12-19T08:21:21.138818+00:00",
    "price_sar": 2173.91,
    "tax_included": true
   },
@@ -10225,11 +10225,11 @@
    "sku": "FH-MON-ASUS-VG279Q3A-W",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-tuf-gaming-vg279q3a-w-27in-fhd-white-monitor-1396",
-   "image": "https://www.feeh.sa/web/image/product.product/1294/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1294/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:10.303330+00:00",
+   "fetched_at": "2026-12-19T08:21:22.889684+00:00",
    "price_sar": 773.04,
    "tax_included": true
   },
@@ -10244,11 +10244,11 @@
    "sku": "FH-MON-ASUS-VG249QM1A",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-tuf-gaming-vg249qm1a-fhd-270hz-monitor-542",
-   "image": "https://www.feeh.sa/web/image/product.product/540/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/540/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:13.484156+00:00",
+   "fetched_at": "2026-12-19T08:21:26.733470+00:00",
    "price_sar": 1129.57,
    "tax_included": true
   },
@@ -10263,11 +10263,11 @@
    "sku": "FH-MON-ASUS-VG27AQM1A",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-tuf-gaming-vg27aqm1a-27in-2k-260hz-monitor-540",
-   "image": "https://www.feeh.sa/web/image/product.product/538/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/538/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:15.883265+00:00",
+   "fetched_at": "2026-12-19T08:21:29.508368+00:00",
    "price_sar": 1477.39,
    "tax_included": true
   },
@@ -10282,11 +10282,11 @@
    "sku": "FH-MON-ASUS-ROG-SWIFT-PG27AQDM-27-QHD-240HZ",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-rog-swift-pg27aqdm-27in-qhd-240hz-monitor-1402",
-   "image": "https://www.feeh.sa/web/image/product.product/1300/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1300/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:19.171919+00:00",
+   "fetched_at": "2026-12-19T08:21:32.977284+00:00",
    "price_sar": 3042.61,
    "tax_included": true
   },
@@ -10301,11 +10301,11 @@
    "sku": "FH-MON-ASUS-XG27UCS",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/asus-rog-strix-xg27ucs-27in-4k-160hz-monitor-536",
-   "image": "https://www.feeh.sa/web/image/product.product/534/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/534/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:23.160720+00:00",
+   "fetched_at": "2026-12-19T08:21:35.316380+00:00",
    "price_sar": 1913.04,
    "tax_included": true
   },
@@ -10320,11 +10320,11 @@
    "sku": "FH-MON-LG-ULTRAGEAR-27-FHD-IPS-200HZ-27G52B-B",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/lg-ultragear-27in-fhd-200hz-monitor-2410",
-   "image": "https://www.feeh.sa/web/image/product.product/2204/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/2204/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:25.613257+00:00",
+   "fetched_at": "2026-12-19T08:21:37.987950+00:00",
    "price_sar": 652.17,
    "tax_included": true
   },
@@ -10339,11 +10339,11 @@
    "sku": "FH-MON-MSI-MAG-244C-180HZ-CURVED",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/msi-mag-244c-180hz-curved-monitor-1914",
-   "image": "https://www.feeh.sa/web/image/product.product/1712/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/1712/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:28.852386+00:00",
+   "fetched_at": "2026-12-19T08:21:40.836678+00:00",
    "price_sar": 434.79,
    "tax_included": true
   },
@@ -10358,11 +10358,11 @@
    "sku": "FH-CHR-SPEAR-SGCH715-FOOTREST-BLK-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgch715-footrest-black-white-gaming-chair-650",
-   "image": "https://www.feeh.sa/web/image/product.product/648/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/648/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:31.360976+00:00",
+   "fetched_at": "2026-12-19T08:21:44.635297+00:00",
    "price_sar": 565.22,
    "tax_included": true
   },
@@ -10377,11 +10377,11 @@
    "sku": "FH-CHR-SPEAR-SGCE001-FR-BLK-RED",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgce001-footrest-black-red-gaming-chair-647",
-   "image": "https://www.feeh.sa/web/image/product.product/645/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/645/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:34.137449+00:00",
+   "fetched_at": "2026-12-19T08:21:47.309116+00:00",
    "price_sar": 304.35,
    "tax_included": true
   },
@@ -10396,11 +10396,11 @@
    "sku": "FH-CHR-SPEAR-SGCE001-FR-BLK-BLU",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgce001-footrest-black-blue-gaming-chair-648",
-   "image": "https://www.feeh.sa/web/image/product.product/646/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/646/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:36.970815+00:00",
+   "fetched_at": "2026-12-19T08:21:50.130738+00:00",
    "price_sar": 238.26,
    "tax_included": true
   },
@@ -10415,11 +10415,11 @@
    "sku": "FH-CHR-SPEAR-SGCH716-FR-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgch716-footrest-black-gaming-chair-652",
-   "image": "https://www.feeh.sa/web/image/product.product/650/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/650/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:40.137198+00:00",
+   "fetched_at": "2026-12-19T08:21:53.905021+00:00",
    "price_sar": 868.7,
    "tax_included": true
   },
@@ -10434,11 +10434,11 @@
    "sku": "FH-CHR-SPEAR-SGCH715-FR-BLK-GRY",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgch715-footrest-black-gray-gaming-chair-651",
-   "image": "https://www.feeh.sa/web/image/product.product/649/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/649/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:43.897457+00:00",
+   "fetched_at": "2026-12-19T08:21:55.846271+00:00",
    "price_sar": 652.17,
    "tax_included": true
   },
@@ -10453,11 +10453,11 @@
    "sku": "FH-CHR-SPEAR-SGCH708-FR-WHT-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgch708-footrest-white-black-gaming-chair-649",
-   "image": "https://www.feeh.sa/web/image/product.product/647/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/647/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:46.718385+00:00",
+   "fetched_at": "2026-12-19T08:21:59.769105+00:00",
    "price_sar": 547.83,
    "tax_included": true
   },
@@ -10472,11 +10472,11 @@
    "sku": "FH-CHR-SPEAR-SGCE001-FR-BLK",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgce001-footrest-black-gaming-chair-653",
-   "image": "https://www.feeh.sa/web/image/product.product/651/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/651/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:49.403890+00:00",
+   "fetched_at": "2026-12-19T08:22:02.392231+00:00",
    "price_sar": 373.91,
    "tax_included": true
   },
@@ -10491,11 +10491,11 @@
    "sku": "FH-CHR-SPEAR-SGCE001-CLASS2-FOOTREST-BLK-WHT",
    "gtin": null,
    "url": "https://www.feeh.sa/shop/spear-sgce001-class-2-footrest-black-white-gaming-chair-646",
-   "image": "https://www.feeh.sa/web/image/product.product/644/image_1920?unique=751a785",
+   "image": "https://www.feeh.sa/web/image/product.product/644/image_1920?unique=09bf210",
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:52.434557+00:00",
+   "fetched_at": "2026-12-19T08:22:04.831124+00:00",
    "price_sar": 330.43,
    "tax_included": true
   },
@@ -10514,7 +10514,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:22.814649+00:00",
+   "fetched_at": "2026-12-19T08:22:15.844549+00:00",
    "price_sar": 173.91,
    "tax_included": true,
    "mpn": null
@@ -10524,7 +10524,7 @@
    "category": "gaming headset",
    "title": "هايبراكس كلاود 3 اس، سماعة رأس لاسلكية للألعاب، أحمر/ أسود",
    "brand": "هايبر اكس",
-   "price": 599.0,
+   "price": 389.0,
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "100437781",
@@ -10534,16 +10534,17 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:56.435938+00:00",
-   "price_sar": 599.0,
-   "tax_included": true
+   "fetched_at": "2026-12-19T08:20:15.012855+00:00",
+   "price_sar": 389.0,
+   "tax_included": true,
+   "mpn": "A59Z0AA"
   },
   {
    "store": "extra",
    "category": "gaming headset",
    "title": "هايبراكس كلاود 3 اس، سماعة رأس لاسلكية للألعاب، أسود",
    "brand": "هايبر اكس",
-   "price": 599.0,
+   "price": 389.0,
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "100437777",
@@ -10553,9 +10554,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:17:59.941716+00:00",
-   "price_sar": 599.0,
-   "tax_included": true
+   "fetched_at": "2026-12-19T08:20:16.299865+00:00",
+   "price_sar": 389.0,
+   "tax_included": true,
+   "mpn": "A59YZAA"
   },
   {
    "store": "extra",
@@ -10657,7 +10659,7 @@
    "category": "gaming keyboard",
    "title": "لوجيتك جي برو اكس لوحة مفاتيح للألعاب لاسلكية، بلوتوث، أبيض",
    "brand": "لوجتيك",
-   "price": 1099.0,
+   "price": 914.0,
    "currency": "SAR",
    "availability": "in_stock",
    "sku": "100390963",
@@ -10667,9 +10669,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:17.144267+00:00",
-   "price_sar": 1099.0,
-   "tax_included": true
+   "fetched_at": "2026-12-19T08:20:25.665197+00:00",
+   "price_sar": 914.0,
+   "tax_included": true,
+   "mpn": "920-012148"
   },
   {
    "store": "extra",
@@ -10686,9 +10689,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:21.431819+00:00",
+   "fetched_at": "2026-12-19T08:20:28.513467+00:00",
    "price_sar": 649.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "RZ03-04980100-R3M1"
   },
   {
    "store": "extra",
@@ -10724,9 +10728,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:28.736021+00:00",
+   "fetched_at": "2026-12-19T08:21:04.785431+00:00",
    "price_sar": 399.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "920-010806"
   },
   {
    "store": "extra",
@@ -10743,9 +10748,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:30.619175+00:00",
+   "fetched_at": "2026-12-19T08:21:07.764490+00:00",
    "price_sar": 399.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "55708"
   },
   {
    "store": "extra",
@@ -10762,9 +10768,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:36.183490+00:00",
+   "fetched_at": "2026-12-19T08:21:11.493428+00:00",
    "price_sar": 559.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "91Y91AA"
   },
   {
    "store": "extra",
@@ -10781,9 +10788,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:42.986562+00:00",
+   "fetched_at": "2026-12-19T08:21:13.931866+00:00",
    "price_sar": 181.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "9B002AA"
   },
   {
    "store": "extra",
@@ -10800,9 +10808,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:45.499615+00:00",
+   "fetched_at": "2026-12-19T08:21:17.150278+00:00",
    "price_sar": 569.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "910-007366"
   },
   {
    "store": "extra",
@@ -10819,9 +10828,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:48.602737+00:00",
+   "fetched_at": "2026-12-19T08:21:20.870706+00:00",
    "price_sar": 200.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "910-007374"
   },
   {
    "store": "extra",
@@ -10838,9 +10848,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:50.614254+00:00",
+   "fetched_at": "2026-12-19T08:21:22.995885+00:00",
    "price_sar": 599.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "910-007358"
   },
   {
    "store": "extra",
@@ -10876,9 +10887,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:18:58.111085+00:00",
+   "fetched_at": "2026-12-19T08:20:34.268411+00:00",
    "price_sar": 109.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "910-005798"
   },
   {
    "store": "extra",
@@ -10895,9 +10907,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:00.819046+00:00",
+   "fetched_at": "2026-12-19T08:21:29.053242+00:00",
    "price_sar": 108.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "GY51P83012"
   },
   {
    "store": "extra",
@@ -10914,9 +10927,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:03.538702+00:00",
+   "fetched_at": "2026-12-19T08:21:31.840599+00:00",
    "price_sar": 598.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "24GS50F-B"
   },
   {
    "store": "extra",
@@ -10971,9 +10985,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:13.455298+00:00",
+   "fetched_at": "2026-12-19T08:21:40.789535+00:00",
    "price_sar": 1499.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "32GS75Q-B"
   },
   {
    "store": "extra",
@@ -10990,9 +11005,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:16.390853+00:00",
+   "fetched_at": "2026-12-19T08:21:45.952305+00:00",
    "price_sar": 2100.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "9R181AS"
   },
   {
    "store": "extra",
@@ -11009,9 +11025,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:18.514482+00:00",
+   "fetched_at": "2026-12-19T08:21:47.365213+00:00",
    "price_sar": 489.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "94F44AS"
   },
   {
    "store": "extra",
@@ -11047,9 +11064,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:24.033239+00:00",
+   "fetched_at": "2026-12-19T08:21:53.220750+00:00",
    "price_sar": 999.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CODGB01"
   },
   {
    "store": "extra",
@@ -11066,9 +11084,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:27.707580+00:00",
+   "fetched_at": "2026-12-19T08:21:56.725472+00:00",
    "price_sar": 1299.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "AD18Y-06-B-PVC"
   },
   {
    "store": "extra",
@@ -11085,9 +11104,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:30.577197+00:00",
+   "fetched_at": "2026-12-19T08:21:59.601513+00:00",
    "price_sar": 1898.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "AD12YDC-L-01-E-PVC"
   },
   {
    "store": "extra",
@@ -11104,9 +11124,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:33.654471+00:00",
+   "fetched_at": "2026-12-19T08:22:03.234331+00:00",
    "price_sar": 999.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "DC002 Joker"
   },
   {
    "store": "extra",
@@ -11123,9 +11144,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:36.323306+00:00",
+   "fetched_at": "2026-12-19T08:22:05.570027+00:00",
    "price_sar": 588.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CRA-PR001-NR-H1"
   },
   {
    "store": "extra",
@@ -11142,9 +11164,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:39.006030+00:00",
+   "fetched_at": "2026-12-19T08:20:37.514176+00:00",
    "price_sar": 1039.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "GC-P132-N-F2-158"
   },
   {
    "store": "extra",
@@ -11161,9 +11184,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:42.327018+00:00",
+   "fetched_at": "2026-12-19T08:22:09.137333+00:00",
    "price_sar": 2069.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "MAS-I238S-N.N1-A3"
   },
   {
    "store": "extra",
@@ -11180,9 +11204,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:45.114639+00:00",
+   "fetched_at": "2026-12-19T08:22:11.536246+00:00",
    "price_sar": 105.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CFI-ZCT1/BLACK-FREE"
   },
   {
    "store": "extra",
@@ -11199,9 +11224,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:48.289038+00:00",
+   "fetched_at": "2026-12-19T08:20:40.580522+00:00",
    "price_sar": 345.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CFI-ZCT1/MS"
   },
   {
    "store": "extra",
@@ -11218,9 +11244,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:52.772647+00:00",
+   "fetched_at": "2026-12-19T08:20:43.683990+00:00",
    "price_sar": 389.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CFI-ZCT1/MB"
   },
   {
    "store": "extra",
@@ -11237,9 +11264,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:19:57.222868+00:00",
+   "fetched_at": "2026-12-19T08:20:48.382854+00:00",
    "price_sar": 389.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CFI-ZCT1/MB*"
   },
   {
    "store": "extra",
@@ -11256,9 +11284,10 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-17T04:20:00.100029+00:00",
+   "fetched_at": "2026-12-19T08:20:49.783314+00:00",
    "price_sar": 369.0,
-   "tax_included": true
+   "tax_included": true,
+   "mpn": "CFI-ZCT1/BLACK"
   },
   {
    "store": "extra",
@@ -11275,7 +11304,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:21:57.996382+00:00",
+   "fetched_at": "2026-12-19T08:22:14.593305+00:00",
    "price_sar": 310.0,
    "tax_included": true,
    "mpn": "981-000757"
@@ -11295,7 +11324,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:00.792355+00:00",
+   "fetched_at": "2026-12-19T08:20:53.131999+00:00",
    "price_sar": 349.0,
    "tax_included": true,
    "mpn": "981-000770"
@@ -11315,7 +11344,7 @@
    "rating": null,
    "reviews": null,
    "source_method": "json-ld",
-   "fetched_at": "2026-12-19T00:22:03.906107+00:00",
+   "fetched_at": "2026-12-19T08:22:18.006378+00:00",
    "price_sar": 1479.0,
    "tax_included": true,
    "mpn": "LC34G55TWWMXUE"
@@ -16839,6 +16868,86 @@
    "seller": "Extra Stores",
    "price_sar": 289.0,
    "tax_included": true
+  },
+  {
+   "store": "kanaa",
+   "category": "gaming headset",
+   "title": "Turtle Beach 600 Gen-2 Max Wireless Gaming Headset",
+   "brand": "Turtle Beach",
+   "price": 679.0,
+   "price_sar": 679.0,
+   "currency": "SAR",
+   "url": "https://thekanaa.com/en-sa/turtle-beach-600-gen-2-max-wireless-gaming-headset.html",
+   "image": "https://media.thekanaa.com/cloud/media/catalog/product/t/u/turtle_beach_teal_600_gen2_max_wireless_gaming_headset_1.jpg",
+   "availability": "in_stock",
+   "sku": "3171261140TTB1022739",
+   "mpn": null,
+   "gtin": null,
+   "tax_included": true,
+   "fetched_at": "2026-12-19T08:21:59.950190+00:00",
+   "source_method": "json-ld",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "store": "kanaa",
+   "category": "gaming keyboard",
+   "title": "Keychron B1 Pro Ultra-Slim 75% ZMK Custom Wireless Gaming Keyboard",
+   "brand": "Keychron",
+   "price": 199.0,
+   "price_sar": 199.0,
+   "currency": "SAR",
+   "url": "https://thekanaa.com/en-sa/keychron-b1-pro-ultra-slim-75-zmk-custom-wireless-gaming-keyboard.html",
+   "image": "https://media.thekanaa.com/cloud/media/catalog/product/k/e/keychron_b1_pro_ultra_slim_wireless_75percent_zmk_custom_keyboard_for_windows_and_mac_space_grey_1.jpg",
+   "availability": "in_stock",
+   "sku": "3171291143KYC1019379",
+   "mpn": null,
+   "gtin": null,
+   "tax_included": true,
+   "fetched_at": "2026-12-19T08:22:05.738684+00:00",
+   "source_method": "json-ld",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "store": "kanaa",
+   "category": "gaming chair",
+   "title": "DXRacer P132 Prince Series Gaming Chair",
+   "brand": "DXRacer Master",
+   "price": 1034.0,
+   "price_sar": 1034.0,
+   "currency": "SAR",
+   "url": "https://thekanaa.com/en-sa/dxracer-p132-prince-series-gaming-chair.html",
+   "image": "https://media.thekanaa.com/cloud/media/catalog/product/d/x/dxracer_p132_prince_series_gaming_chair_black_white_1.jpg",
+   "availability": "in_stock",
+   "sku": "3452811590DXR1019383",
+   "mpn": null,
+   "gtin": null,
+   "tax_included": true,
+   "fetched_at": "2026-12-19T08:22:12.975078+00:00",
+   "source_method": "json-ld",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "store": "feeh",
+   "category": "gaming mouse",
+   "title": "Gaming Mouse , Logitech G , G502 HERO , Wired , RGB",
+   "brand": "Logitech",
+   "price": 217.39,
+   "price_sar": 217.39,
+   "currency": "SAR",
+   "url": "https://www.feeh.sa/shop/logitech-g-g502-hero-wired-rgb-mouse-1710",
+   "image": "https://www.feeh.sa/web/image/product.product/1565/image_1920?unique=09bf210",
+   "availability": "out_of_stock",
+   "sku": "FH-MSE-LOGITECHG-G502HERO-WRD-RGB",
+   "mpn": null,
+   "gtin": null,
+   "tax_included": true,
+   "fetched_at": "2026-12-19T08:22:09.226172+00:00",
+   "source_method": "json-ld",
+   "rating": null,
+   "reviews": null
   }
  ],
  "report": {
@@ -17184,6 +17293,17 @@
      }
     ]
    }
+  },
+  "pull_trial_2026_12_19": {
+   "trial_only": true,
+   "jobs": 228,
+   "pulled": 223,
+   "accepted": 135,
+   "review": 86,
+   "rejected": 2,
+   "errors": 5,
+   "wall_s": 129.947,
+   "speedup": 5.28
   }
  },
  "matches_v2": [
@@ -17372,7 +17492,7 @@
      "currency": "SAR",
      "price_sar": 557.19,
      "url": "https://www.feeh.sa/shop/logitech-g-pro-x-tkl-lightspeed-tkl-wireless-black-keyboard-1714",
-     "image": "https://www.feeh.sa/web/image/product.product/1569/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1569/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -17515,7 +17635,7 @@
      "currency": "SAR",
      "price_sar": 573.91,
      "url": "https://www.feeh.sa/shop/logitech-g-pro-x-tkl-lightspeed-tkl-wireless-white-keyboard-1715",
-     "image": "https://www.feeh.sa/web/image/product.product/1570/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1570/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -17525,9 +17645,9 @@
     {
      "store": "extra",
      "title": "لوجيتك جي برو اكس لوحة مفاتيح للألعاب لاسلكية، بلوتوث، أبيض",
-     "price": 1099.0,
+     "price": 914.0,
      "currency": "SAR",
-     "price_sar": 1099.0,
+     "price_sar": 914.0,
      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/keyboard/logitech-g-pro-x-tkl-wireless-gaming-keyboard-lightspeed-wireless-up-to-50-hours-en-white/p/100390963",
      "image": "https://media.extra.com/s/aurora/100390963_800/LOGITECH-G-PRO-X-TKL-Wireless-Gaming-Keyboard%2C-Lightspeed-Wireless%2C-Up-To-50-Hours%2C-En%2C-White?locale=en-GB,ar-*,*&$Listing-Product-2x$",
      "rating": null,
@@ -17542,8 +17662,8 @@
     "extra"
    ],
    "cheaper_store": "feeh",
-   "saving_sar": 525.09,
-   "saving_pct": 48,
+   "saving_sar": 340.09,
+   "saving_pct": 37,
    "score": 0.86
   },
   {
@@ -18609,9 +18729,9 @@
     {
      "store": "extra",
      "title": "هايبراكس كلاود 3 اس، سماعة رأس لاسلكية للألعاب، أسود",
-     "price": 599.0,
+     "price": 389.0,
      "currency": "SAR",
-     "price_sar": 599.0,
+     "price_sar": 389.0,
      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/headset/hyperx-cloud-iii-s-wireless-gaming-headset-10mm-detachable-mic-2-4ghz-black/p/100437777",
      "image": "https://media.extra.com/s/aurora/100437777_800/HyperX-Cloud-III-S-Wireless-Gaming-Headset%2C-10mm-Detachable-Mic%2C-2-4GHz%2C-Black?locale=en-GB,ar-*,*&$Listing-Product-2x$",
      "rating": null,
@@ -18627,8 +18747,8 @@
     "extra"
    ],
    "cheaper_store": "amazon",
-   "saving_sar": 210.0,
-   "saving_pct": 35,
+   "saving_sar": 70.0,
+   "saving_pct": 15,
    "score": 0.45
   },
   {
@@ -18652,9 +18772,9 @@
     {
      "store": "extra",
      "title": "هايبراكس كلاود 3 اس، سماعة رأس لاسلكية للألعاب، أحمر/ أسود",
-     "price": 599.0,
+     "price": 389.0,
      "currency": "SAR",
-     "price_sar": 599.0,
+     "price_sar": 389.0,
      "url": "https://www.extra.com/ar-sa/computer/pc-gaming-accessories/headset/hyperx-cloud-iii-s-wireless-gaming-headset-10mm-detachable-mic-2-4ghz-red-and-black/p/100437781",
      "image": "https://media.extra.com/s/aurora/100437781_800/HyperX-Cloud-III-S-Wireless-Gaming-Headset%2C-10mm-Detachable-Mic%2C-2-4GHz%2C-Red-and-Black?locale=en-GB,ar-*,*&$Listing-Product-2x$",
      "rating": null,
@@ -18669,8 +18789,8 @@
     "extra"
    ],
    "cheaper_store": "amazon",
-   "saving_sar": 210.0,
-   "saving_pct": 35,
+   "saving_sar": 0.0,
+   "saving_pct": 0,
    "score": 0.43
   },
   {
@@ -18828,7 +18948,7 @@
    ],
    "cheaper_store": "extra",
    "saving_sar": 201.01,
-   "saving_pct": 36,
+   "saving_pct": 65,
    "score": 0.67
   },
   {
@@ -20745,7 +20865,7 @@
    ],
    "cheaper_store": "kanaa",
    "saving_sar": 88.0,
-   "saving_pct": 11,
+   "saving_pct": 23,
    "score": 0.64
   },
   {
@@ -20859,7 +20979,7 @@
      "currency": "SAR",
      "price_sar": 173.04,
      "url": "https://www.feeh.sa/shop/redragon-k630-dragonborn-rgb-60-wired-red-keyboard-1460",
-     "image": "https://www.feeh.sa/web/image/product.product/1359/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1359/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -20888,7 +21008,7 @@
    ],
    "cheaper_store": "amazon",
    "saving_sar": 83.0,
-   "saving_pct": 31,
+   "saving_pct": 41,
    "score": 0.77
   },
   {
@@ -21159,7 +21279,7 @@
      "currency": "SAR",
      "price_sar": 295.31,
      "url": "https://www.feeh.sa/shop/logitech-g-g502-x-wired-black-mouse-1703",
-     "image": "https://www.feeh.sa/web/image/product.product/1558/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1558/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -21518,7 +21638,7 @@
      "currency": "SAR",
      "price_sar": 60.57,
      "url": "https://www.feeh.sa/shop/logitech-g-g203-wired-rgb-blue-mouse-1701",
-     "image": "https://www.feeh.sa/web/image/product.product/1556/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1556/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -21547,7 +21667,7 @@
    ],
    "cheaper_store": "la3eb",
    "saving_sar": 54.0,
-   "saving_pct": 44,
+   "saving_pct": 50,
    "score": 0.8
   },
   {
@@ -23406,7 +23526,7 @@
      "currency": "SAR",
      "price_sar": 86.09,
      "url": "https://www.feeh.sa/shop/logitech-g-g203-wired-rgb-white-mouse-1772",
-     "image": "https://www.feeh.sa/web/image/product.product/1628/image_1920?unique=751a785",
+     "image": "https://www.feeh.sa/web/image/product.product/1628/image_1920?unique=09bf210",
      "rating": null,
      "reviews": null,
      "availability": "in_stock",
@@ -24366,7 +24486,7 @@
    ],
    "cheaper_store": "extra",
    "saving_sar": 10.0,
-   "saving_pct": 0,
+   "saving_pct": 3,
    "score": 0.95,
    "source": "find_match tool, strict + confidence>=0.75"
   },
@@ -25631,7 +25751,7 @@
    "source": "find_match + manual strict audit"
   }
  ],
- "updated_at": "2026-12-19T00:22:41.701543+00:00",
+ "updated_at": "2026-12-19T08:22:21.858521+00:00",
  "affiliate_disclosure": "روابط الشراء قد تكون روابط أفلييت: قد نحصل على عمولة عند الشراء عبرها دون أي تكلفة إضافية عليك. الأسعار كما رُصدت من المتاجر وقد تتغير؛ السعر النهائي عند إتمام الشراء.",
  "manual_match_review": {
   "date": "2026-12-17",
