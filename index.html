@@ -2390,6 +2390,35 @@ html[data-theme="dark"] .coupon-copy{background:#2E7D55;color:#FFFFFF;border-col
  .coupon-code{grid-area:code;justify-self:end}
 }
 
+
+/* ===== كرت مقارنة متجرين فقط + كل العروض أنيقة 2026-12-19 ===== */
+.versus-grid{align-items:stretch}
+.vs-card{height:100%;align-self:stretch}
+.vs-card .offer{min-height:86px;align-content:center}
+.vs-foot{margin-top:auto;min-height:1.5em}
+.vs-actions{margin-top:0}
+.vs-actions .btn{width:100%}
+.match-detail-offers{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.match-detail-offers .offer{border-radius:14px;padding:12px 14px;min-height:78px}
+.match-detail-offers .offer.cheapest{box-shadow:0 0 0 1px var(--green)}
+.match-detail-offers .o-store{font-size:15px}
+.match-detail-offers .o-price{font-size:22px}
+.match-detail-offers .buy{min-height:44px;min-width:84px}
+.match-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.match-summary .ms{border:1.5px solid var(--hair);border-radius:14px;padding:10px 12px;background:var(--card)}
+.match-summary .ms.win{border-color:var(--green);background:var(--green-bg)}
+.match-summary .ms b{display:block;font-size:19px}
+.match-summary .ms span{font-size:12.5px;color:var(--ink-2);font-weight:600}
+@media(max-width:640px){
+  .vs-card:not(.offers-open) .offer:not(.cheapest),
+  .vs-card:not(.offers-open) .vs-foot{display:flex}
+  .vs-card .vs-foot{display:block}
+  .vs-card .offer{min-height:78px}
+  .match-summary{grid-template-columns:1fr}
+  .match-detail-offers .offer{padding:11px 12px}
+  .match-detail-offers .o-price{font-size:20px}
+  .match-detail-offers .buy{min-width:76px}
+}
 </style>
 </head>
 <body>
@@ -3457,7 +3486,8 @@ function matchCard(m,idx){
   const pct=savingPct(offers);
   const model=modelLine({title:m.name,model:m.model});
   const barPct=Number.isFinite(pct)&&pct>0?Math.min(100,Math.max(6,pct)):6;
-  return '<article class="vs-card">'+
+  const shown=offers.length>2?[offers[0],offers[offers.length-1]]:offers;
+  return '<article class="vs-card" data-offer-count="'+offers.length+'">'+
     '<div class="vs-top" data-match-detail="'+(idx-1)+'" title="شاهد كل العروض مرتبة من الأرخص"><div class="ph vs-img">'+imgHtml(cheap,m.name)+'</div>'+
     '<div class="vs-head"><p class="vs-cat">'+esc(catName(m.category))+'</p>'+
     '<h3 class="vs-name">'+esc(m.name)+'</h3>'+
@@ -3465,9 +3495,9 @@ function matchCard(m,idx){
     '<p class="vs-diff"><span>توفّر <span class="num">'+fmtDiff(m.saving_sar)+'</span> ر.س عن الأغلى</span>'+
     (Number.isFinite(pct)&&pct>0?'<span class="pct num">-'+fmt(pct)+'٪</span>':"")+'</p>'+
     '<div class="save-bar" aria-hidden="true"><i style="width:'+barPct+'%"></i></div>'+
-    offers.map((o,i)=>offerHtml(o,i,offers)).join("")+
-    '<p class="vs-foot">نفس المنتج والموديل في كل عرض.</p>'+
-    '<div class="vs-actions">'+(offers.length>1?'<button class="btn vs-more-btn" type="button" data-vs-more="1" aria-expanded="false">قارن باقي المتاجر</button>':"")+'<button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض وقارن الأسعار</button></div></article>';
+    shown.map(o=>offerHtml(o,offers.indexOf(o),offers)).join("")+
+    '<p class="vs-foot">'+(offers.length>2?'الأرخص والأغلى هنا، و'+(offers.length-2)+' عرض آخر في كل العروض.':'نفس المنتج والموديل في كل عرض.')+'</p>'+
+    '<div class="vs-actions"><button class="btn" type="button" data-match-detail="'+(idx-1)+'">شاهد كل العروض ('+offers.length+')</button></div></article>';
 }
 function renderMatches(){
   const grid=$("versusGrid");
